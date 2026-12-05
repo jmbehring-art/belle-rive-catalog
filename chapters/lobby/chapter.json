@@ -1,7 +1,7 @@
 {
   "id": "lobby",
   "title": "Die Lobby",
-  "intro": "Tante Margot hat dir das Hotel Belle Rive vermacht – Staub, Spinnweben und ein Meerblick, der alles wieder gutmacht. Fangen wir mit der Lobby an!",
+  "intro": "Willkommen im Belle Rive, mein Kind! Ich weiß, es sieht furchtbar aus. Fangen wir mit der Lobby an – der erste Eindruck zählt!",
   "tasks": [
     {
       "id": "rug",
@@ -103,5 +103,6 @@
       ]
     }
   ],
-  "room": "room.jpg"
+  "room": "room.jpg",
+  "outro": "Wunderbar, mein Kind! So hat die Lobby ausgesehen, als ich jung war. Jetzt der Speisesaal – dort habe ich deinen Onkel kennengelernt."
 }

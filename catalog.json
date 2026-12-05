@@ -4,42 +4,47 @@
     {
       "id": "lobby",
       "title": "Die Lobby",
-      "version": 1,
+      "version": 2,
       "minApp": "0.1.0",
-      "builtin": true,
-      "hash": "2555929c3b5e7146"
+      "hash": "cc508208432d1815",
+      "first": 1,
+      "last": 15
     },
     {
       "id": "dining",
       "title": "Der Speisesaal",
-      "version": 1,
+      "version": 2,
       "minApp": "0.5.0",
-      "builtin": true,
-      "hash": "9a65cc11624e479b"
+      "hash": "ce7b008127fe58c2",
+      "first": 16,
+      "last": 31
     },
     {
       "id": "terrace",
       "title": "Die Terrasse",
-      "version": 1,
+      "version": 2,
       "minApp": "0.6.0",
-      "builtin": true,
-      "hash": "8a10c638366d6423"
+      "hash": "e9c3d31496a89529",
+      "first": 32,
+      "last": 47
     },
     {
       "id": "suite",
       "title": "Die Suite",
-      "version": 1,
+      "version": 2,
       "minApp": "0.6.0",
-      "builtin": true,
-      "hash": "92250350eb816030"
+      "hash": "755ac92b63ed745c",
+      "first": 48,
+      "last": 63
     },
     {
       "id": "ballroom",
       "title": "Der Ballsaal",
-      "version": 1,
+      "version": 2,
       "minApp": "0.6.0",
-      "builtin": true,
-      "hash": "ba4c4947311ac878"
+      "hash": "07c69eec60a47483",
+      "first": 64,
+      "last": 79
     }
   ]
 }
