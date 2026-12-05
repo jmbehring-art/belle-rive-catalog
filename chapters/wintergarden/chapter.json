@@ -7,37 +7,118 @@
     {
       "id": "glass",
       "title": "Glasdach reparieren",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "glass.png",
+          "x": 0.5,
+          "y": 0.02,
+          "w": 0.82,
+          "anchor": "top",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "palms",
       "title": "Palmen pflanzen",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "palms.png",
+          "x": 0.12,
+          "y": 0.8,
+          "w": 0.21,
+          "anchor": "bottom",
+          "z": 3
+        },
+        {
+          "img": "palms.png",
+          "x": 0.88,
+          "y": 0.8,
+          "w": 0.21,
+          "anchor": "bottom",
+          "z": 3,
+          "flip": true
+        }
+      ]
     },
     {
       "id": "orchids",
       "title": "Orchideen aufstellen",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "orchids.png",
+          "x": 0.72,
+          "y": 0.71,
+          "w": 0.15,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "birdcage",
       "title": "Vogelkäfig aufhängen",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "birdcage.png",
+          "x": 0.3,
+          "y": 0.2,
+          "w": 0.13,
+          "anchor": "top",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "wicker",
       "title": "Korbmöbel aufstellen",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "wicker.png",
+          "x": 0.46,
+          "y": 0.9,
+          "w": 0.48,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "fountain",
       "title": "Springbrunnen anschließen",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "fountain.png",
+          "x": 0.5,
+          "y": 0.65,
+          "w": 0.2,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "tiles",
       "title": "Fliesenboden verlegen",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "tiles.png",
+          "x": 0.5,
+          "y": 1.0,
+          "w": 1.25,
+          "anchor": "bottom",
+          "z": 1,
+          "h": 0.37
+        }
+      ]
     }
-  ]
+  ],
+  "room": "room.jpg"
 }

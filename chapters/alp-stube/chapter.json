@@ -1,0 +1,43 @@
+{
+  "id": "alp-stube",
+  "title": "Die Gaststube",
+  "intro": "Hier saßen früher Bergsteiger und Skifahrer bei heißer Schokolade beisammen.",
+  "outro": "Gemütlicher geht es nicht! Jetzt der Speisesaal mit dem großen Panoramafenster.",
+  "tasks": [
+    {
+      "id": "tables",
+      "title": "Holztische",
+      "cost": 8
+    },
+    {
+      "id": "stove",
+      "title": "Kachelofen",
+      "cost": 8
+    },
+    {
+      "id": "antlers",
+      "title": "Wandschmuck",
+      "cost": 3
+    },
+    {
+      "id": "lamp",
+      "title": "Hängelampe",
+      "cost": 5
+    },
+    {
+      "id": "cupboard",
+      "title": "Bauernschrank",
+      "cost": 5
+    },
+    {
+      "id": "bar",
+      "title": "Ausschank",
+      "cost": 5
+    },
+    {
+      "id": "curtains",
+      "title": "Vorhänge",
+      "cost": 3
+    }
+  ]
+}

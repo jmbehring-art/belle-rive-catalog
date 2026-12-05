@@ -1,0 +1,43 @@
+{
+  "id": "alp-hall",
+  "title": "Die Empfangshalle",
+  "intro": "Willkommen im Edelweiss! Meine alte Freundin Liesl ist zu alt für all die Arbeit. Hilfst du ihr?",
+  "outro": "Die Halle duftet wieder nach Zirbenholz! Liesl hat vor Freude geweint. Weiter zur Gaststube!",
+  "tasks": [
+    {
+      "id": "desk",
+      "title": "Empfangstresen",
+      "cost": 8
+    },
+    {
+      "id": "chandelier",
+      "title": "Geweihleuchter",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Läufer",
+      "cost": 3
+    },
+    {
+      "id": "bench",
+      "title": "Sitzbank",
+      "cost": 5
+    },
+    {
+      "id": "skis",
+      "title": "Ski-Ständer",
+      "cost": 5
+    },
+    {
+      "id": "stove",
+      "title": "Kachelofen",
+      "cost": 8
+    },
+    {
+      "id": "clock",
+      "title": "Kuckucksuhr",
+      "cost": 3
+    }
+  ]
+}

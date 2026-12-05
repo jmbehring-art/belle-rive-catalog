@@ -1,0 +1,43 @@
+{
+  "id": "alp-terrace",
+  "title": "Die Sonnenterrasse",
+  "intro": "Liegestühle in der Sonne, unten die Skipiste – das war früher der Treffpunkt der Riviera-Gäste im Winter!",
+  "outro": "Sonne, Schnee und heißer Punsch – herrlich! Aber die Skifahrer brauchen noch einen Skikeller.",
+  "tasks": [
+    {
+      "id": "loungers",
+      "title": "Liegestühle",
+      "cost": 9
+    },
+    {
+      "id": "umbrella",
+      "title": "Sonnenschirm",
+      "cost": 6
+    },
+    {
+      "id": "punch",
+      "title": "Punschstand",
+      "cost": 6
+    },
+    {
+      "id": "telescope",
+      "title": "Fernrohr",
+      "cost": 3
+    },
+    {
+      "id": "benches",
+      "title": "Holzbank",
+      "cost": 6
+    },
+    {
+      "id": "firs",
+      "title": "Tannen",
+      "cost": 6
+    },
+    {
+      "id": "lanterns",
+      "title": "Laternen",
+      "cost": 3
+    }
+  ]
+}

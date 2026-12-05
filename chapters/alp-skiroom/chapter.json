@@ -1,0 +1,43 @@
+{
+  "id": "alp-skiroom",
+  "title": "Der Skikeller",
+  "intro": "Ohne ordentlichen Skikeller kommt kein Skifahrer wieder.",
+  "outro": "Bretter gewachst, Schlitten repariert – die Gäste können kommen! Die Zirbensuite wartet.",
+  "tasks": [
+    {
+      "id": "racks",
+      "title": "Skiregal",
+      "cost": 9
+    },
+    {
+      "id": "sleds",
+      "title": "Schlitten",
+      "cost": 6
+    },
+    {
+      "id": "bench",
+      "title": "Wachsbank",
+      "cost": 6
+    },
+    {
+      "id": "boots",
+      "title": "Skischuhe",
+      "cost": 6
+    },
+    {
+      "id": "stove",
+      "title": "Ofen",
+      "cost": 6
+    },
+    {
+      "id": "lamp",
+      "title": "Grubenlampe",
+      "cost": 3
+    },
+    {
+      "id": "mat",
+      "title": "Fußmatte",
+      "cost": 3
+    }
+  ]
+}

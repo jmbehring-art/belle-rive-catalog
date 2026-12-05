@@ -1,0 +1,43 @@
+{
+  "id": "alp-tower",
+  "title": "Der Aussichtsturm",
+  "intro": "Ganz oben im Turm war früher eine kleine Sternwarte. Von hier sieht man bis Italien!",
+  "outro": "Das Edelweiss leuchtet wieder! Liesl dankt dir von Herzen. Und Tante Margot hat schon einen neuen Brief aus Venedig …",
+  "tasks": [
+    {
+      "id": "telescope",
+      "title": "Teleskop",
+      "cost": 9
+    },
+    {
+      "id": "globe",
+      "title": "Himmelsglobus",
+      "cost": 6
+    },
+    {
+      "id": "desk",
+      "title": "Kartentisch",
+      "cost": 6
+    },
+    {
+      "id": "armchair",
+      "title": "Sessel",
+      "cost": 6
+    },
+    {
+      "id": "bookshelf",
+      "title": "Bücherregal",
+      "cost": 6
+    },
+    {
+      "id": "lamp",
+      "title": "Sternenlampe",
+      "cost": 3
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 3
+    }
+  ]
+}

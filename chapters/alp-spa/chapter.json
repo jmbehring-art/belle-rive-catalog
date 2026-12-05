@@ -1,0 +1,43 @@
+{
+  "id": "alp-spa",
+  "title": "Das Thermalbad",
+  "intro": "Unter dem Hotel sprudelt eine warme Quelle. Liesls Vater hat hier ein Bad gebaut.",
+  "outro": "Dampf, Wärme und Blick auf den Schnee – das ist Erholung! Nur noch der Aussichtsturm.",
+  "tasks": [
+    {
+      "id": "water",
+      "title": "Wasser",
+      "cost": 9
+    },
+    {
+      "id": "loungers",
+      "title": "Ruheliegen",
+      "cost": 6
+    },
+    {
+      "id": "plants",
+      "title": "Farne",
+      "cost": 3
+    },
+    {
+      "id": "lamp",
+      "title": "Wandlampe",
+      "cost": 3
+    },
+    {
+      "id": "towels",
+      "title": "Handtuchregal",
+      "cost": 6
+    },
+    {
+      "id": "fountain",
+      "title": "Löwenbrunnen",
+      "cost": 6
+    },
+    {
+      "id": "ladder",
+      "title": "Poolleiter",
+      "cost": 3
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "alp-dining",
+  "title": "Der Panoramasaal",
+  "intro": "Der berühmte Panoramasaal! Von hier sieht man drei Gletscher.",
+  "outro": "Ein Abendessen mit Gletscherblick – die Gäste werden begeistert sein! Raus auf die Sonnenterrasse!",
+  "tasks": [
+    {
+      "id": "tables",
+      "title": "Gedeckter Tisch",
+      "cost": 8
+    },
+    {
+      "id": "chandelier",
+      "title": "Kronleuchter",
+      "cost": 5
+    },
+    {
+      "id": "buffet",
+      "title": "Kuchenbuffet",
+      "cost": 8
+    },
+    {
+      "id": "piano",
+      "title": "Klavier",
+      "cost": 5
+    },
+    {
+      "id": "curtains",
+      "title": "Vorhänge",
+      "cost": 3
+    },
+    {
+      "id": "plants",
+      "title": "Zimmertanne",
+      "cost": 3
+    },
+    {
+      "id": "floor",
+      "title": "Parkett",
+      "cost": 5
+    }
+  ]
+}

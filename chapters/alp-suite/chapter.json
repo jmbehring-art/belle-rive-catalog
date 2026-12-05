@@ -1,0 +1,43 @@
+{
+  "id": "alp-suite",
+  "title": "Die Zirbensuite",
+  "intro": "Die Zirbensuite war immer Liesls ganzer Stolz. Hier hat sogar einmal eine Kaiserin übernachtet!",
+  "outro": "Ein Traum aus Zirbenholz! Jetzt fehlt nur noch das Thermalbad.",
+  "tasks": [
+    {
+      "id": "bed",
+      "title": "Himmelbett",
+      "cost": 9
+    },
+    {
+      "id": "wardrobe",
+      "title": "Schrank",
+      "cost": 6
+    },
+    {
+      "id": "armchair",
+      "title": "Ohrensessel",
+      "cost": 6
+    },
+    {
+      "id": "fireplace",
+      "title": "Kamin",
+      "cost": 6
+    },
+    {
+      "id": "rug",
+      "title": "Fell",
+      "cost": 3
+    },
+    {
+      "id": "curtains",
+      "title": "Vorhänge",
+      "cost": 3
+    },
+    {
+      "id": "lamp",
+      "title": "Deckenlampe",
+      "cost": 3
+    }
+  ]
+}

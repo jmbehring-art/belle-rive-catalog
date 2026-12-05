@@ -5,6 +5,11 @@
       "id": "bellerive",
       "title": "Hotel Belle Rive",
       "place": "An der Riviera"
+    },
+    {
+      "id": "edelweiss",
+      "title": "Berghotel Edelweiss",
+      "place": "In den Alpen"
     }
   ],
   "chapters": [
@@ -71,10 +76,10 @@
     {
       "id": "wintergarden",
       "title": "Der Wintergarten",
-      "version": 1,
+      "version": 2,
       "minApp": "0.10.0",
       "hotel": "bellerive",
-      "hash": "8208c960efae5e50",
+      "hash": "cc662102f10c8a99",
       "first": 241,
       "last": 280
     },
@@ -87,6 +92,86 @@
       "hash": "209b9e8db5e7500c",
       "first": 281,
       "last": 320
+    },
+    {
+      "id": "alp-hall",
+      "title": "Die Empfangshalle",
+      "version": 1,
+      "minApp": "0.10.0",
+      "hotel": "edelweiss",
+      "hash": "ddb3f240607ac614",
+      "first": 321,
+      "last": 360
+    },
+    {
+      "id": "alp-stube",
+      "title": "Die Gaststube",
+      "version": 1,
+      "minApp": "0.10.0",
+      "hotel": "edelweiss",
+      "hash": "2a170bd78020020a",
+      "first": 361,
+      "last": 400
+    },
+    {
+      "id": "alp-dining",
+      "title": "Der Panoramasaal",
+      "version": 1,
+      "minApp": "0.10.0",
+      "hotel": "edelweiss",
+      "hash": "b19d59566276f093",
+      "first": 401,
+      "last": 440
+    },
+    {
+      "id": "alp-terrace",
+      "title": "Die Sonnenterrasse",
+      "version": 1,
+      "minApp": "0.10.0",
+      "hotel": "edelweiss",
+      "hash": "7b9fe1e7bde6267e",
+      "first": 441,
+      "last": 480
+    },
+    {
+      "id": "alp-skiroom",
+      "title": "Der Skikeller",
+      "version": 1,
+      "minApp": "0.10.0",
+      "hotel": "edelweiss",
+      "hash": "62abc61e658ce23c",
+      "first": 481,
+      "last": 520
+    },
+    {
+      "id": "alp-suite",
+      "title": "Die Zirbensuite",
+      "version": 1,
+      "minApp": "0.10.0",
+      "hotel": "edelweiss",
+      "hash": "38deff80871ba265",
+      "first": 521,
+      "last": 560
+    },
+    {
+      "id": "alp-spa",
+      "title": "Das Thermalbad",
+      "version": 1,
+      "minApp": "0.10.0",
+      "hotel": "edelweiss",
+      "hash": "8f47197a2f14a5dd",
+      "first": 561,
+      "last": 600
+    },
+    {
+      "id": "alp-tower",
+      "title": "Der Aussichtsturm",
+      "version": 1,
+      "minApp": "0.10.0",
+      "hotel": "edelweiss",
+      "hash": "989f18b95b299cf9",
+      "first": 601,
+      "last": 640
     }
   ]
 }
