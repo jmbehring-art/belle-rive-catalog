@@ -110,5 +110,14 @@
       ]
     }
   ],
-  "room": "room.jpg"
+  "room": "room.jpg",
+  "tiles": "skins/edelweiss/tiles/",
+  "tileNames": [
+    "Äpfel",
+    "Kacheln",
+    "Strohsterne",
+    "Tannen",
+    "Bergkristalle",
+    "Lebkuchenherzen"
+  ]
 }

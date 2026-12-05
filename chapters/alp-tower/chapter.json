@@ -39,5 +39,14 @@
       "title": "Teppich",
       "cost": 3
     }
+  ],
+  "tiles": "skins/edelweiss/tiles/",
+  "tileNames": [
+    "Äpfel",
+    "Kacheln",
+    "Strohsterne",
+    "Tannen",
+    "Bergkristalle",
+    "Lebkuchenherzen"
   ]
 }
