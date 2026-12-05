@@ -7,7 +7,26 @@
     {
       "id": "tables",
       "title": "Holztische",
-      "cost": 8
+      "cost": 8,
+      "art": [
+        {
+          "img": "tables.png",
+          "x": 0.27,
+          "y": 1.0,
+          "w": 0.4,
+          "anchor": "bottom",
+          "z": 5
+        },
+        {
+          "img": "tables.png",
+          "x": 0.8,
+          "y": 1.0,
+          "w": 0.36,
+          "anchor": "bottom",
+          "z": 5,
+          "flip": true
+        }
+      ]
     },
     {
       "id": "stove",

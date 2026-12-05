@@ -111,10 +111,10 @@
     {
       "id": "alp-stube",
       "title": "Die Gaststube",
-      "version": 4,
+      "version": 5,
       "minApp": "0.10.0",
       "hotel": "edelweiss",
-      "hash": "ea665e454fe48e7c",
+      "hash": "38f6256e626bc7bf",
       "first": 361,
       "last": 400
     },
