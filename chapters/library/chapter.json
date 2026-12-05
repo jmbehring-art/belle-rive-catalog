@@ -7,37 +7,117 @@
     {
       "id": "shelves",
       "title": "Bücherregale aufbauen",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "shelves.png",
+          "x": 0.1,
+          "y": 0.65,
+          "w": 0.21,
+          "anchor": "bottom",
+          "z": 3
+        },
+        {
+          "img": "shelves.png",
+          "x": 0.9,
+          "y": 0.65,
+          "w": 0.21,
+          "anchor": "bottom",
+          "z": 3,
+          "flip": true
+        }
+      ]
     },
     {
       "id": "fireplace",
       "title": "Kamin reinigen",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "fireplace.png",
+          "x": 0.5,
+          "y": 0.64,
+          "w": 0.33,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "armchairs",
       "title": "Lesesessel aufstellen",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "armchairs.png",
+          "x": 0.52,
+          "y": 0.88,
+          "w": 0.52,
+          "anchor": "bottom",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "globe",
       "title": "Globus aufpolieren",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "globe.png",
+          "x": 0.8,
+          "y": 0.8,
+          "w": 0.17,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "ladder",
       "title": "Bibliotheksleiter anbringen",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "ladder.png",
+          "x": 0.22,
+          "y": 0.68,
+          "w": 0.1,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "lamps",
       "title": "Leselampen aufstellen",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "lamps.png",
+          "x": 0.24,
+          "y": 0.84,
+          "w": 0.11,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "rug",
       "title": "Perserteppich auslegen",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "rug.png",
+          "x": 0.5,
+          "y": 0.98,
+          "w": 0.92,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     }
-  ]
+  ],
+  "room": "room.jpg"
 }

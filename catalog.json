@@ -61,10 +61,10 @@
     {
       "id": "library",
       "title": "Die Bibliothek",
-      "version": 1,
+      "version": 2,
       "minApp": "0.10.0",
       "hotel": "bellerive",
-      "hash": "adf65acbfa56bcf0",
+      "hash": "382dd492c5e548a5",
       "first": 201,
       "last": 240
     },
