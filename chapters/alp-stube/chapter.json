@@ -12,41 +12,110 @@
     {
       "id": "stove",
       "title": "Kachelofen",
-      "cost": 8
+      "cost": 8,
+      "art": [
+        {
+          "img": "stove.png",
+          "x": 0.15,
+          "y": 0.82,
+          "w": 0.3,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "antlers",
       "title": "Wandschmuck",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "antlers.png",
+          "x": 0.15,
+          "y": 0.25,
+          "w": 0.24,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "lamp",
       "title": "Hängelampe",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "lamp.png",
+          "x": 0.3,
+          "y": 0.2,
+          "w": 0.1,
+          "anchor": "top",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "cupboard",
       "title": "Bauernschrank",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "cupboard.png",
+          "x": 0.9,
+          "y": 0.8,
+          "w": 0.2,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "bar",
       "title": "Ausschank",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "bar.png",
+          "x": 0.6,
+          "y": 0.88,
+          "w": 0.44,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "curtains",
       "title": "Vorhänge",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "curtains.png",
+          "x": 0.485,
+          "y": 0.31,
+          "w": 0.3,
+          "anchor": "top",
+          "z": 2
+        },
+        {
+          "img": "curtains.png",
+          "x": 0.77,
+          "y": 0.31,
+          "w": 0.3,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     }
   ],
   "tiles": "skins/edelweiss/tiles/",
   "tileNames": [
-    "Äpfel",
-    "Kacheln",
+    "Rosen",
+    "Schachteln",
     "Strohsterne",
     "Tannen",
     "Bergkristalle",
     "Lebkuchenherzen"
-  ]
+  ],
+  "room": "room.jpg"
 }
