@@ -1,0 +1,53 @@
+{
+  "id": "east-pool",
+  "title": "Das Schwimmbad",
+  "intro": "Willkommen zurück zu Hause! Das Belle Rive ist ausgebucht – wir brauchen einen neuen Flügel. Und als Erstes ein Schwimmbad!",
+  "outro": "Ein Pool mit Meerblick! Die Gäste sind begeistert. Jetzt der Weinkeller.",
+  "tasks": [
+    {
+      "id": "water",
+      "title": "Wasser",
+      "cost": 9
+    },
+    {
+      "id": "loungers",
+      "title": "Liegen",
+      "cost": 6
+    },
+    {
+      "id": "diving",
+      "title": "Sprungbrett",
+      "cost": 6
+    },
+    {
+      "id": "plants",
+      "title": "Palmen",
+      "cost": 3
+    },
+    {
+      "id": "bar",
+      "title": "Poolbar",
+      "cost": 6
+    },
+    {
+      "id": "lifebuoy",
+      "title": "Rettungsring",
+      "cost": 3
+    },
+    {
+      "id": "lamps",
+      "title": "Lampen",
+      "cost": 3
+    }
+  ],
+  "story": [
+    {
+      "img": "story1.jpg",
+      "text": "Endlich wieder zu Hause im Belle Rive!"
+    },
+    {
+      "img": "story2.jpg",
+      "text": "Das Hotel ist ausgebucht – Zeit für einen neuen Flügel!"
+    }
+  ]
+}

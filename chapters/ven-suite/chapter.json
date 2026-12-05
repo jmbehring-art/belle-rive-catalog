@@ -1,0 +1,43 @@
+{
+  "id": "ven-suite",
+  "title": "Die Dogensuite",
+  "intro": "Die Suite des Dogen – die schönste im ganzen Palazzo.",
+  "outro": "Königlich! Die Gäste werden sich wie Dogen fühlen. Fehlt noch die Küche.",
+  "tasks": [
+    {
+      "id": "bed",
+      "title": "Himmelbett",
+      "cost": 9
+    },
+    {
+      "id": "vanity",
+      "title": "Frisiertisch",
+      "cost": 6
+    },
+    {
+      "id": "chandelier",
+      "title": "Leuchter",
+      "cost": 3
+    },
+    {
+      "id": "wardrobe",
+      "title": "Schrank",
+      "cost": 6
+    },
+    {
+      "id": "chaise",
+      "title": "Chaiselongue",
+      "cost": 6
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 3
+    },
+    {
+      "id": "curtains",
+      "title": "Vorhänge",
+      "cost": 3
+    }
+  ]
+}

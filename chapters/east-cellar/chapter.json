@@ -1,0 +1,43 @@
+{
+  "id": "east-cellar",
+  "title": "Der Weinkeller",
+  "intro": "Onkel Henri hatte hier unten seine Lieblingsweine. Mal sehen, was noch da ist!",
+  "outro": "Was für ein Keller! Die Weinprobe kann kommen. Weiter zum Bootshaus.",
+  "tasks": [
+    {
+      "id": "racks",
+      "title": "Weinregale",
+      "cost": 10
+    },
+    {
+      "id": "barrels",
+      "title": "Fässer",
+      "cost": 7
+    },
+    {
+      "id": "table",
+      "title": "Probiertisch",
+      "cost": 7
+    },
+    {
+      "id": "chandelier",
+      "title": "Leuchter",
+      "cost": 3
+    },
+    {
+      "id": "chairs",
+      "title": "Stühle",
+      "cost": 3
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 3
+    },
+    {
+      "id": "lamp",
+      "title": "Laterne",
+      "cost": 3
+    }
+  ]
+}

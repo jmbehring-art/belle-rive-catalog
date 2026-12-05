@@ -1,0 +1,43 @@
+{
+  "id": "ven-garden",
+  "title": "Der Innenhof",
+  "intro": "Ein Garten mitten in Venedig – Biancas geheimes Paradies.",
+  "outro": "Der Palazzo Aurora erstrahlt! Bianca dankt dir von Herzen. Und weißt du was? Zu Hause im Belle Rive wird es eng …",
+  "tasks": [
+    {
+      "id": "well",
+      "title": "Brunnen",
+      "cost": 9
+    },
+    {
+      "id": "roses",
+      "title": "Rosenspalier",
+      "cost": 6
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 6
+    },
+    {
+      "id": "lemons",
+      "title": "Zitronenbäume",
+      "cost": 3
+    },
+    {
+      "id": "statue",
+      "title": "Statue",
+      "cost": 6
+    },
+    {
+      "id": "table",
+      "title": "Tisch",
+      "cost": 3
+    },
+    {
+      "id": "lights",
+      "title": "Lichterkette",
+      "cost": 3
+    }
+  ]
+}

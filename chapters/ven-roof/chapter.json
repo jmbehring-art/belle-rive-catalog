@@ -1,0 +1,43 @@
+{
+  "id": "ven-roof",
+  "title": "Die Dachterrasse",
+  "intro": "Die Altana! Von hier sieht man ganz Venedig.",
+  "outro": "Ein Sonnenuntergang über Venedig – ich könnte weinen vor Glück. Jetzt die Gondelgarage!",
+  "tasks": [
+    {
+      "id": "pergola",
+      "title": "Pergola",
+      "cost": 9
+    },
+    {
+      "id": "loungers",
+      "title": "Liegestühle",
+      "cost": 6
+    },
+    {
+      "id": "table",
+      "title": "Tisch",
+      "cost": 6
+    },
+    {
+      "id": "lanterns",
+      "title": "Laternen",
+      "cost": 3
+    },
+    {
+      "id": "plants",
+      "title": "Blumenkübel",
+      "cost": 3
+    },
+    {
+      "id": "telescope",
+      "title": "Fernrohr",
+      "cost": 3
+    },
+    {
+      "id": "umbrella",
+      "title": "Sonnenschirm",
+      "cost": 6
+    }
+  ]
+}

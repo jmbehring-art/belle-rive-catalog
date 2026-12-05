@@ -1,0 +1,57 @@
+{
+  "id": "ven-hall",
+  "title": "Die Eingangshalle",
+  "intro": "Ciao! Signora Bianca, eine alte Tanzpartnerin von mir, führt den Palazzo Aurora. Das Wasser hat ihm übel mitgespielt.",
+  "outro": "Die Halle glänzt wie früher! Jetzt der Ballsaal mit den Spiegeln.",
+  "tasks": [
+    {
+      "id": "desk",
+      "title": "Empfangstisch",
+      "cost": 9
+    },
+    {
+      "id": "chandelier",
+      "title": "Murano-Leuchter",
+      "cost": 6
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 3
+    },
+    {
+      "id": "lion",
+      "title": "Löwenstatue",
+      "cost": 6
+    },
+    {
+      "id": "plants",
+      "title": "Zitronenbaum",
+      "cost": 3
+    },
+    {
+      "id": "bench",
+      "title": "Samtbank",
+      "cost": 6
+    },
+    {
+      "id": "mask",
+      "title": "Maskenwand",
+      "cost": 3
+    }
+  ],
+  "story": [
+    {
+      "img": "story1.jpg",
+      "text": "Post aus Venedig: Signora Bianca bittet um Hilfe für ihren Palazzo."
+    },
+    {
+      "img": "story2.jpg",
+      "text": "Mit der Gondel durch die Kanäle."
+    },
+    {
+      "img": "story3.jpg",
+      "text": "Der Palazzo Aurora – verblasst, aber voller Zauber."
+    }
+  ]
+}

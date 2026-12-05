@@ -1,0 +1,43 @@
+{
+  "id": "ven-library",
+  "title": "Die Kanalbibliothek",
+  "intro": "Bianca liest am liebsten mit Blick aufs Wasser.",
+  "outro": "Bücher, Kanal und ein Glas Wein – perfekt! Und jetzt hinauf auf die Dachterrasse.",
+  "tasks": [
+    {
+      "id": "shelves",
+      "title": "Bücherregal",
+      "cost": 9
+    },
+    {
+      "id": "desk",
+      "title": "Schreibtisch",
+      "cost": 6
+    },
+    {
+      "id": "armchair",
+      "title": "Sessel",
+      "cost": 6
+    },
+    {
+      "id": "lamp",
+      "title": "Leselampe",
+      "cost": 3
+    },
+    {
+      "id": "globe",
+      "title": "Globus",
+      "cost": 3
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 3
+    },
+    {
+      "id": "fountain",
+      "title": "Wandbrunnen",
+      "cost": 6
+    }
+  ]
+}

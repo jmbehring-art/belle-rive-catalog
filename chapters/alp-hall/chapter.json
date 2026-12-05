@@ -119,5 +119,19 @@
     "Tannen",
     "Bergkristalle",
     "Lebkuchenherzen"
+  ],
+  "story": [
+    {
+      "img": "story1.jpg",
+      "text": "Ein Brief aus den Bergen: Liesl, Tante Margots Freundin, schafft ihr Hotel nicht mehr allein."
+    },
+    {
+      "img": "story2.jpg",
+      "text": "Mit dem Nachtzug geht es hinauf in die Alpen."
+    },
+    {
+      "img": "story3.jpg",
+      "text": "Das Berghotel Edelweiss – verschneit, verlassen, aber wunderschön."
+    }
   ]
 }

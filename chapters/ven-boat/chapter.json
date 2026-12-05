@@ -1,0 +1,43 @@
+{
+  "id": "ven-boat",
+  "title": "Die Gondelgarage",
+  "intro": "Ohne Gondel kommt hier niemand an!",
+  "outro": "Die Gondeln sind bereit! Die Gäste werden stilecht vorfahren. Jetzt die Suiten.",
+  "tasks": [
+    {
+      "id": "gondola",
+      "title": "Gondel",
+      "cost": 10
+    },
+    {
+      "id": "poles",
+      "title": "Pfähle",
+      "cost": 3
+    },
+    {
+      "id": "lamps",
+      "title": "Laternen",
+      "cost": 3
+    },
+    {
+      "id": "oars",
+      "title": "Ruder",
+      "cost": 3
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 7
+    },
+    {
+      "id": "flowers",
+      "title": "Blumenkasten",
+      "cost": 3
+    },
+    {
+      "id": "crates",
+      "title": "Kisten",
+      "cost": 7
+    }
+  ]
+}

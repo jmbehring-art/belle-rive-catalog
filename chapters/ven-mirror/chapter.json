@@ -1,0 +1,43 @@
+{
+  "id": "ven-mirror",
+  "title": "Der Spiegelsaal",
+  "intro": "Hier tanzten wir beim Karneval bis zum Morgengrauen …",
+  "outro": "Hunderte Lichter in den Spiegeln! Weiter in die Bibliothek mit dem Blick auf den Kanal.",
+  "tasks": [
+    {
+      "id": "chandeliers",
+      "title": "Kronleuchter",
+      "cost": 9
+    },
+    {
+      "id": "mirrors",
+      "title": "Spiegel",
+      "cost": 6
+    },
+    {
+      "id": "floor",
+      "title": "Marmorboden",
+      "cost": 6
+    },
+    {
+      "id": "piano",
+      "title": "Cembalo",
+      "cost": 6
+    },
+    {
+      "id": "sofa",
+      "title": "Sofa",
+      "cost": 6
+    },
+    {
+      "id": "candles",
+      "title": "Kandelaber",
+      "cost": 3
+    },
+    {
+      "id": "curtains",
+      "title": "Vorhänge",
+      "cost": 3
+    }
+  ]
+}

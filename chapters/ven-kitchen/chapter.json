@@ -1,0 +1,43 @@
+{
+  "id": "ven-kitchen",
+  "title": "Die Küche",
+  "intro": "Bianca kocht die beste Pasta der Lagune – wenn die Küche wieder läuft.",
+  "outro": "Es duftet nach Basilikum und Tomaten! Jetzt nur noch der Garten im Innenhof.",
+  "tasks": [
+    {
+      "id": "stove",
+      "title": "Herd",
+      "cost": 10
+    },
+    {
+      "id": "table",
+      "title": "Arbeitstisch",
+      "cost": 7
+    },
+    {
+      "id": "shelf",
+      "title": "Geschirrregal",
+      "cost": 7
+    },
+    {
+      "id": "copper",
+      "title": "Kupfertöpfe",
+      "cost": 3
+    },
+    {
+      "id": "herbs",
+      "title": "Kräuter",
+      "cost": 3
+    },
+    {
+      "id": "wine",
+      "title": "Weinregal",
+      "cost": 3
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 3
+    }
+  ]
+}

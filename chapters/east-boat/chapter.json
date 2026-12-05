@@ -1,0 +1,43 @@
+{
+  "id": "east-boat",
+  "title": "Das Bootshaus",
+  "intro": "Mit einem Segelboot zum Picknick in die Bucht – das wäre doch was!",
+  "outro": "Die Boote liegen bereit! Fehlt nur noch der Spielsalon für Regentage.",
+  "tasks": [
+    {
+      "id": "sailboat",
+      "title": "Segelboot",
+      "cost": 9
+    },
+    {
+      "id": "canoe",
+      "title": "Kanu",
+      "cost": 6
+    },
+    {
+      "id": "ropes",
+      "title": "Taue",
+      "cost": 3
+    },
+    {
+      "id": "lamps",
+      "title": "Laternen",
+      "cost": 3
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 6
+    },
+    {
+      "id": "flags",
+      "title": "Wimpel",
+      "cost": 3
+    },
+    {
+      "id": "shelf",
+      "title": "Regal",
+      "cost": 6
+    }
+  ]
+}

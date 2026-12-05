@@ -10,6 +10,11 @@
       "id": "edelweiss",
       "title": "Berghotel Edelweiss",
       "place": "In den Alpen"
+    },
+    {
+      "id": "aurora",
+      "title": "Palazzo Aurora",
+      "place": "In Venedig"
     }
   ],
   "chapters": [
@@ -96,10 +101,10 @@
     {
       "id": "alp-hall",
       "title": "Die Empfangshalle",
-      "version": 4,
+      "version": 5,
       "minApp": "0.10.0",
       "hotel": "edelweiss",
-      "hash": "6cf35c36bcdaefa6",
+      "hash": "d99997792650decc",
       "first": 321,
       "last": 360
     },
@@ -172,6 +177,126 @@
       "hash": "2838e125ae85400c",
       "first": 601,
       "last": 640
+    },
+    {
+      "id": "ven-hall",
+      "title": "Die Eingangshalle",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "aurora",
+      "hash": "6e626896584dbd9e",
+      "first": 641,
+      "last": 680
+    },
+    {
+      "id": "ven-mirror",
+      "title": "Der Spiegelsaal",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "aurora",
+      "hash": "d1dbaa42b5082c53",
+      "first": 681,
+      "last": 720
+    },
+    {
+      "id": "ven-library",
+      "title": "Die Kanalbibliothek",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "aurora",
+      "hash": "e15fa075f16654ae",
+      "first": 721,
+      "last": 760
+    },
+    {
+      "id": "ven-roof",
+      "title": "Die Dachterrasse",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "aurora",
+      "hash": "37317021884cb75e",
+      "first": 761,
+      "last": 800
+    },
+    {
+      "id": "ven-boat",
+      "title": "Die Gondelgarage",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "aurora",
+      "hash": "a4deb3556a60bfe9",
+      "first": 801,
+      "last": 840
+    },
+    {
+      "id": "ven-suite",
+      "title": "Die Dogensuite",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "aurora",
+      "hash": "8a121d09dc25742a",
+      "first": 841,
+      "last": 880
+    },
+    {
+      "id": "ven-kitchen",
+      "title": "Die Küche",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "aurora",
+      "hash": "1af6fc3de7fc2ee1",
+      "first": 881,
+      "last": 920
+    },
+    {
+      "id": "ven-garden",
+      "title": "Der Innenhof",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "aurora",
+      "hash": "003a4790736a7582",
+      "first": 921,
+      "last": 960
+    },
+    {
+      "id": "east-pool",
+      "title": "Das Schwimmbad",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "bellerive",
+      "hash": "7e23aec4195e9b9f",
+      "first": 961,
+      "last": 1000
+    },
+    {
+      "id": "east-cellar",
+      "title": "Der Weinkeller",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "bellerive",
+      "hash": "c38ca9189283fcec",
+      "first": 1001,
+      "last": 1040
+    },
+    {
+      "id": "east-boat",
+      "title": "Das Bootshaus",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "bellerive",
+      "hash": "a981b23afa67fd50",
+      "first": 1041,
+      "last": 1080
+    },
+    {
+      "id": "east-salon",
+      "title": "Der Spielsalon",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "bellerive",
+      "hash": "05ba10bc4716718f",
+      "first": 1081,
+      "last": 1120
     }
   ]
 }

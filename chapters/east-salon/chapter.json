@@ -1,0 +1,43 @@
+{
+  "id": "east-salon",
+  "title": "Der Spielsalon",
+  "intro": "Billard, Karten und Musik – für die Regentage.",
+  "outro": "Der Ostflügel ist fertig! Was für ein Erfolg, mein Kind. Ah – Post aus Marrakesch …",
+  "tasks": [
+    {
+      "id": "billiard",
+      "title": "Billardtisch",
+      "cost": 9
+    },
+    {
+      "id": "cards",
+      "title": "Kartentisch",
+      "cost": 6
+    },
+    {
+      "id": "gramophone",
+      "title": "Grammophon",
+      "cost": 3
+    },
+    {
+      "id": "bar",
+      "title": "Hausbar",
+      "cost": 6
+    },
+    {
+      "id": "lamp",
+      "title": "Billardlampe",
+      "cost": 3
+    },
+    {
+      "id": "armchairs",
+      "title": "Clubsessel",
+      "cost": 6
+    },
+    {
+      "id": "darts",
+      "title": "Dartscheibe",
+      "cost": 3
+    }
+  ]
+}
