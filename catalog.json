@@ -101,10 +101,10 @@
     {
       "id": "alp-hall",
       "title": "Die Empfangshalle",
-      "version": 5,
+      "version": 6,
       "minApp": "0.10.0",
       "hotel": "edelweiss",
-      "hash": "d99997792650decc",
+      "hash": "4b776899df632dac",
       "first": 321,
       "last": 360
     },
