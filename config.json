@@ -25,5 +25,57 @@
       "shuffle": 1
     }
   },
-  "speaker": "Tante Margot"
+  "speaker": "Tante Margot",
+  "daily": {
+    "coins": [
+      20,
+      25,
+      30,
+      35,
+      40,
+      50,
+      60
+    ]
+  },
+  "weekly": {
+    "tasks": [
+      {
+        "type": "color",
+        "color": 0,
+        "count": 300,
+        "text": "Sammle 300 Rosen"
+      },
+      {
+        "type": "crate",
+        "count": 80,
+        "text": "Zerbrich 80 Kisten"
+      },
+      {
+        "type": "color",
+        "color": 2,
+        "count": 300,
+        "text": "Sammle 300 Sterne"
+      },
+      {
+        "type": "ice",
+        "count": 80,
+        "text": "Brich 80-mal Eis auf"
+      },
+      {
+        "type": "color",
+        "color": 5,
+        "count": 250,
+        "text": "Sammle 250 Muscheln"
+      },
+      {
+        "type": "carpet",
+        "count": 100,
+        "text": "Reinige 100 Teppichfelder"
+      }
+    ],
+    "reward": {
+      "coins": 150,
+      "booster": "bomb"
+    }
+  }
 }
