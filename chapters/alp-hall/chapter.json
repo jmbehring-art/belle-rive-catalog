@@ -7,37 +7,108 @@
     {
       "id": "desk",
       "title": "Empfangstresen",
-      "cost": 8
+      "cost": 8,
+      "art": [
+        {
+          "img": "desk.png",
+          "x": 0.52,
+          "y": 0.93,
+          "w": 0.42,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "chandelier",
       "title": "Geweihleuchter",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "chandelier.png",
+          "x": 0.5,
+          "y": 0.16,
+          "w": 0.32,
+          "anchor": "top",
+          "z": 8
+        }
+      ]
     },
     {
       "id": "rug",
       "title": "Läufer",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "rug.png",
+          "x": 0.5,
+          "y": 0.99,
+          "w": 0.56,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "bench",
       "title": "Sitzbank",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "bench.png",
+          "x": 0.84,
+          "y": 0.9,
+          "w": 0.3,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "skis",
       "title": "Ski-Ständer",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "skis.png",
+          "x": 0.88,
+          "y": 0.74,
+          "w": 0.15,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "stove",
       "title": "Kachelofen",
-      "cost": 8
+      "cost": 8,
+      "art": [
+        {
+          "img": "stove.png",
+          "x": 0.14,
+          "y": 0.82,
+          "w": 0.27,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "clock",
       "title": "Kuckucksuhr",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "clock.png",
+          "x": 0.1,
+          "y": 0.27,
+          "w": 0.13,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     }
-  ]
+  ],
+  "room": "room.jpg"
 }

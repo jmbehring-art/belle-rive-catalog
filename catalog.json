@@ -86,20 +86,20 @@
     {
       "id": "beachbar",
       "title": "Die Strandbar",
-      "version": 3,
+      "version": 4,
       "minApp": "0.10.0",
       "hotel": "bellerive",
-      "hash": "184735d7ea556c11",
+      "hash": "c77064783d9fbb60",
       "first": 281,
       "last": 320
     },
     {
       "id": "alp-hall",
       "title": "Die Empfangshalle",
-      "version": 2,
+      "version": 3,
       "minApp": "0.10.0",
       "hotel": "edelweiss",
-      "hash": "ddd51cc5395c8f1d",
+      "hash": "30680259c6998b7e",
       "first": 321,
       "last": 360
     },
