@@ -1,0 +1,42 @@
+{
+  "id": "ballroom",
+  "title": "Der Ballsaal",
+  "intro": "Das große Finale: Der Ballsaal! Wenn hier wieder getanzt wird, ist das Belle Rive zurück.",
+  "tasks": [
+    {
+      "id": "dancefloor",
+      "title": "Tanzparkett verlegen",
+      "cost": 2
+    },
+    {
+      "id": "stagecurtain",
+      "title": "Bühnenvorhang aufhängen",
+      "cost": 2
+    },
+    {
+      "id": "chandeliers",
+      "title": "Kronleuchter aufhängen",
+      "cost": 2
+    },
+    {
+      "id": "palms",
+      "title": "Palmen aufstellen",
+      "cost": 1
+    },
+    {
+      "id": "bar",
+      "title": "Champagnerbar aufbauen",
+      "cost": 3
+    },
+    {
+      "id": "gramophone",
+      "title": "Grammophon aufziehen",
+      "cost": 1
+    },
+    {
+      "id": "band",
+      "title": "Die Band einladen",
+      "cost": 3
+    }
+  ]
+}

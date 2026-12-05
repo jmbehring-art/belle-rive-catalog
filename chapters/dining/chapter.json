@@ -1,0 +1,15 @@
+{
+  "id": "dining",
+  "title": "Der Speisesaal",
+  "intro": "Die Lobby glänzt! Jetzt der Speisesaal – hier sollen die Gäste bald wieder mit Meerblick dinieren.",
+  "room": "room.jpg",
+  "tasks": [
+    { "id": "floor", "title": "Parkett abschleifen und polieren", "cost": 2, "art": [{ "img": "floor.png", "x": 0.5, "y": 1.0, "w": 1.5, "h": 0.425, "anchor": "bottom", "z": 1 }] },
+    { "id": "paintings", "title": "Gemälde aufhängen", "cost": 1, "art": [{ "img": "paintings.png", "x": 0.315, "y": 0.385, "w": 0.075, "anchor": "top", "z": 2 }, { "img": "paintings.png", "x": 0.685, "y": 0.385, "w": 0.075, "anchor": "top", "z": 2, "flip": true }] },
+    { "id": "buffet", "title": "Buffet aufbauen", "cost": 2, "art": [{ "img": "buffet.png", "x": 0.5, "y": 0.66, "w": 0.4, "anchor": "bottom", "z": 3 }] },
+    { "id": "chandelier", "title": "Zwei Kronleuchter aufhängen", "cost": 2, "art": [{ "img": "chandelier.png", "x": 0.375, "y": 0.06, "w": 0.2, "anchor": "top", "z": 8 }, { "img": "chandelier.png", "x": 0.625, "y": 0.06, "w": 0.2, "anchor": "top", "z": 8 }] },
+    { "id": "flowers", "title": "Blumenschmuck aufstellen", "cost": 1, "art": [{ "img": "flowers.png", "x": 0.1, "y": 0.72, "w": 0.15, "anchor": "bottom", "z": 4 }, { "img": "flowers.png", "x": 0.9, "y": 0.72, "w": 0.15, "anchor": "bottom", "z": 4, "flip": true }] },
+    { "id": "tables", "title": "Tische eindecken", "cost": 3, "art": [{ "img": "tables.png", "x": 0.25, "y": 0.8, "w": 0.34, "anchor": "bottom", "z": 5 }, { "img": "tables.png", "x": 0.75, "y": 0.8, "w": 0.34, "anchor": "bottom", "z": 5 }, { "img": "tables.png", "x": 0.3, "y": 0.99, "w": 0.4, "anchor": "bottom", "z": 6 }] },
+    { "id": "piano", "title": "Flügel stimmen", "cost": 3, "art": [{ "img": "piano.png", "x": 0.74, "y": 1.0, "w": 0.46, "anchor": "bottom", "z": 7 }] }
+  ]
+}

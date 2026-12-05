@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "chapters": [
+    {
+      "id": "lobby",
+      "title": "Die Lobby",
+      "version": 1,
+      "minApp": "0.1.0",
+      "builtin": true,
+      "hash": "2555929c3b5e7146"
+    },
+    {
+      "id": "dining",
+      "title": "Der Speisesaal",
+      "version": 1,
+      "minApp": "0.5.0",
+      "builtin": true,
+      "hash": "9a65cc11624e479b"
+    },
+    {
+      "id": "terrace",
+      "title": "Die Terrasse",
+      "version": 1,
+      "minApp": "0.6.0",
+      "builtin": true,
+      "hash": "8a10c638366d6423"
+    },
+    {
+      "id": "suite",
+      "title": "Die Suite",
+      "version": 1,
+      "minApp": "0.6.0",
+      "builtin": true,
+      "hash": "92250350eb816030"
+    },
+    {
+      "id": "ballroom",
+      "title": "Der Ballsaal",
+      "version": 1,
+      "minApp": "0.6.0",
+      "builtin": true,
+      "hash": "ba4c4947311ac878"
+    }
+  ]
+}

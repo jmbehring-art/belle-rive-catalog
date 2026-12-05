@@ -1,0 +1,42 @@
+{
+  "id": "suite",
+  "title": "Die Suite",
+  "intro": "Die ersten Gäste haben gebucht! Die schönste Suite mit Balkon zum Meer muss bis zu ihrer Ankunft fertig sein.",
+  "tasks": [
+    {
+      "id": "rug",
+      "title": "Teppich auslegen",
+      "cost": 1
+    },
+    {
+      "id": "bed",
+      "title": "Himmelbett aufbauen",
+      "cost": 3
+    },
+    {
+      "id": "curtains",
+      "title": "Vorhänge aufhängen",
+      "cost": 2
+    },
+    {
+      "id": "wardrobe",
+      "title": "Kleiderschrank aufarbeiten",
+      "cost": 2
+    },
+    {
+      "id": "vanity",
+      "title": "Frisiertisch einrichten",
+      "cost": 2
+    },
+    {
+      "id": "armchair",
+      "title": "Leseecke gestalten",
+      "cost": 2
+    },
+    {
+      "id": "lamp",
+      "title": "Deckenlampe anbringen",
+      "cost": 2
+    }
+  ]
+}

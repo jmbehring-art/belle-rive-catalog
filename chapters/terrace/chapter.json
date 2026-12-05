@@ -1,0 +1,42 @@
+{
+  "id": "terrace",
+  "title": "Die Terrasse",
+  "intro": "Drinnen glänzt alles – jetzt geht es nach draußen! Auf der Terrasse sollen die Gäste bald mit Blick aufs Meer Limonade trinken.",
+  "tasks": [
+    {
+      "id": "awning",
+      "title": "Markise anbringen",
+      "cost": 2
+    },
+    {
+      "id": "loungers",
+      "title": "Liegestühle und Sonnenschirm",
+      "cost": 2
+    },
+    {
+      "id": "bistro",
+      "title": "Bistrotische aufstellen",
+      "cost": 2
+    },
+    {
+      "id": "lemons",
+      "title": "Zitronenbäumchen pflanzen",
+      "cost": 1
+    },
+    {
+      "id": "fountain",
+      "title": "Brunnen reparieren",
+      "cost": 3
+    },
+    {
+      "id": "trolley",
+      "title": "Getränkewagen bestücken",
+      "cost": 2
+    },
+    {
+      "id": "lights",
+      "title": "Lichterketten aufhängen",
+      "cost": 2
+    }
+  ]
+}
