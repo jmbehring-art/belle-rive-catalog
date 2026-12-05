@@ -1,50 +1,92 @@
 {
   "version": 1,
+  "hotels": [
+    {
+      "id": "bellerive",
+      "title": "Hotel Belle Rive",
+      "place": "An der Riviera"
+    }
+  ],
   "chapters": [
     {
       "id": "lobby",
       "title": "Die Lobby",
-      "version": 2,
+      "version": 3,
       "minApp": "0.1.0",
-      "hash": "cc508208432d1815",
+      "hotel": "bellerive",
+      "hash": "e9642f73db7c58a3",
       "first": 1,
-      "last": 15
+      "last": 40
     },
     {
       "id": "dining",
       "title": "Der Speisesaal",
-      "version": 2,
+      "version": 3,
       "minApp": "0.5.0",
-      "hash": "ce7b008127fe58c2",
-      "first": 16,
-      "last": 31
+      "hotel": "bellerive",
+      "hash": "831e2e003f1c1254",
+      "first": 41,
+      "last": 80
     },
     {
       "id": "terrace",
       "title": "Die Terrasse",
-      "version": 2,
+      "version": 3,
       "minApp": "0.6.0",
-      "hash": "e9c3d31496a89529",
-      "first": 32,
-      "last": 47
+      "hotel": "bellerive",
+      "hash": "b79d8c2b05b26914",
+      "first": 81,
+      "last": 120
     },
     {
       "id": "suite",
       "title": "Die Suite",
-      "version": 2,
+      "version": 3,
       "minApp": "0.6.0",
-      "hash": "755ac92b63ed745c",
-      "first": 48,
-      "last": 63
+      "hotel": "bellerive",
+      "hash": "44f08b41849642f7",
+      "first": 121,
+      "last": 160
     },
     {
       "id": "ballroom",
       "title": "Der Ballsaal",
-      "version": 2,
+      "version": 3,
       "minApp": "0.6.0",
-      "hash": "07c69eec60a47483",
-      "first": 64,
-      "last": 79
+      "hotel": "bellerive",
+      "hash": "754c9af97ffc04c3",
+      "first": 161,
+      "last": 200
+    },
+    {
+      "id": "library",
+      "title": "Die Bibliothek",
+      "version": 1,
+      "minApp": "0.10.0",
+      "hotel": "bellerive",
+      "hash": "adf65acbfa56bcf0",
+      "first": 201,
+      "last": 240
+    },
+    {
+      "id": "wintergarden",
+      "title": "Der Wintergarten",
+      "version": 1,
+      "minApp": "0.10.0",
+      "hotel": "bellerive",
+      "hash": "8208c960efae5e50",
+      "first": 241,
+      "last": 280
+    },
+    {
+      "id": "beachbar",
+      "title": "Die Strandbar",
+      "version": 1,
+      "minApp": "0.10.0",
+      "hotel": "bellerive",
+      "hash": "209b9e8db5e7500c",
+      "first": 281,
+      "last": 320
     }
   ]
 }

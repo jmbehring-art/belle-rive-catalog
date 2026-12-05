@@ -1,0 +1,29 @@
+{
+  "toolPrice": {
+    "hammer": 60,
+    "broom": 90,
+    "shuffle": 40
+  },
+  "extraMoves": 5,
+  "extraPrice": 80,
+  "coins": {
+    "win": 20,
+    "hardWin": 40,
+    "perMove": 2
+  },
+  "rewardEvery": 3,
+  "rewardCycle": [
+    "rocket",
+    "bomb",
+    "prism"
+  ],
+  "start": {
+    "coins": 100,
+    "tools": {
+      "hammer": 1,
+      "broom": 1,
+      "shuffle": 1
+    }
+  },
+  "speaker": "Tante Margot"
+}

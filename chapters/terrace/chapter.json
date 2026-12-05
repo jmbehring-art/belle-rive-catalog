@@ -6,38 +6,117 @@
     {
       "id": "awning",
       "title": "Markise anbringen",
-      "cost": 2
+      "cost": 5,
+      "art": [
+        {
+          "img": "awning.png",
+          "x": 0.5,
+          "y": 0.2,
+          "w": 0.78,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "loungers",
       "title": "Liegestühle und Sonnenschirm",
-      "cost": 2
+      "cost": 5,
+      "art": [
+        {
+          "img": "loungers.png",
+          "x": 0.28,
+          "y": 1.0,
+          "w": 0.52,
+          "anchor": "bottom",
+          "z": 7
+        }
+      ]
     },
     {
       "id": "bistro",
       "title": "Bistrotische aufstellen",
-      "cost": 2
+      "cost": 5,
+      "art": [
+        {
+          "img": "bistro.png",
+          "x": 0.77,
+          "y": 0.91,
+          "w": 0.34,
+          "anchor": "bottom",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "lemons",
       "title": "Zitronenbäumchen pflanzen",
-      "cost": 1
+      "cost": 3,
+      "art": [
+        {
+          "img": "lemons.png",
+          "x": 0.1,
+          "y": 0.73,
+          "w": 0.18,
+          "anchor": "bottom",
+          "z": 4
+        },
+        {
+          "img": "lemons.png",
+          "x": 0.9,
+          "y": 0.73,
+          "w": 0.18,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "fountain",
       "title": "Brunnen reparieren",
-      "cost": 3
+      "cost": 8,
+      "art": [
+        {
+          "img": "fountain.png",
+          "x": 0.55,
+          "y": 0.8,
+          "w": 0.38,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "trolley",
       "title": "Getränkewagen bestücken",
-      "cost": 2
+      "cost": 5,
+      "art": [
+        {
+          "img": "trolley.png",
+          "x": 0.24,
+          "y": 0.75,
+          "w": 0.2,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "lights",
       "title": "Lichterketten aufhängen",
-      "cost": 2
+      "cost": 5,
+      "art": [
+        {
+          "img": "lights.png",
+          "x": 0.5,
+          "y": 0.34,
+          "w": 0.84,
+          "anchor": "top",
+          "z": 3
+        }
+      ]
     }
   ],
-  "outro": "Limonade im Schatten und der Blick aufs Meer – genau so! Die ersten Gäste haben übrigens schon angefragt. Sie brauchen ein Zimmer."
+  "outro": "Limonade im Schatten und der Blick aufs Meer – genau so! Die ersten Gäste haben übrigens schon angefragt. Sie brauchen ein Zimmer.",
+  "room": "room.jpg"
 }

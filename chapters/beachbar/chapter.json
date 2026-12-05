@@ -1,0 +1,43 @@
+{
+  "id": "beachbar",
+  "title": "Die Strandbar",
+  "intro": "Das Beste zum Schluss: unten am Strand stand einmal die berühmteste Bar der Riviera.",
+  "outro": "Das Belle Rive ist vollständig! Ich bin so stolz auf dich. Aber … ich habe da einen Brief von einer alten Freundin aus den Bergen bekommen …",
+  "tasks": [
+    {
+      "id": "deck",
+      "title": "Holzsteg bauen",
+      "cost": 5
+    },
+    {
+      "id": "counter",
+      "title": "Bartheke aufstellen",
+      "cost": 5
+    },
+    {
+      "id": "stools",
+      "title": "Barhocker aufstellen",
+      "cost": 5
+    },
+    {
+      "id": "umbrellas",
+      "title": "Sonnenschirme aufspannen",
+      "cost": 5
+    },
+    {
+      "id": "lanterns",
+      "title": "Laternen aufhängen",
+      "cost": 5
+    },
+    {
+      "id": "boat",
+      "title": "Ruderboot anbinden",
+      "cost": 5
+    },
+    {
+      "id": "sign",
+      "title": "Leuchtschild anbringen",
+      "cost": 5
+    }
+  ]
+}

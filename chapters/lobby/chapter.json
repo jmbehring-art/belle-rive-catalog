@@ -6,7 +6,7 @@
     {
       "id": "rug",
       "title": "Art-déco-Teppich auslegen",
-      "cost": 1,
+      "cost": 4,
       "art": [
         {
           "img": "rug.png",
@@ -21,7 +21,7 @@
     {
       "id": "desk",
       "title": "Empfangstresen aufarbeiten",
-      "cost": 1,
+      "cost": 4,
       "art": [
         {
           "img": "desk.png",
@@ -36,7 +36,7 @@
     {
       "id": "chandelier",
       "title": "Kronleuchter aufhängen",
-      "cost": 2,
+      "cost": 8,
       "art": [
         {
           "img": "chandelier.png",
@@ -51,7 +51,7 @@
     {
       "id": "sofa",
       "title": "Samtsofas aufstellen",
-      "cost": 2,
+      "cost": 8,
       "art": [
         {
           "img": "sofa.png",
@@ -66,7 +66,7 @@
     {
       "id": "palms",
       "title": "Palmen in Messingtöpfen",
-      "cost": 1,
+      "cost": 4,
       "art": [
         {
           "img": "palms.png",
@@ -90,7 +90,7 @@
     {
       "id": "door",
       "title": "Drehtür reparieren",
-      "cost": 3,
+      "cost": 11,
       "art": [
         {
           "img": "door.png",

@@ -1,0 +1,43 @@
+{
+  "id": "library",
+  "title": "Die Bibliothek",
+  "intro": "Hier hat dein Onkel abends Zeitung gelesen und Pfeife geraucht. Jetzt ist alles voller Staub und Mottenlöcher.",
+  "outro": "Ein Ort zum Träumen! Die Gäste werden hier ganze Nachmittage verbringen. Und weißt du, was als Nächstes kommt? Der Wintergarten!",
+  "tasks": [
+    {
+      "id": "shelves",
+      "title": "Bücherregale aufbauen",
+      "cost": 5
+    },
+    {
+      "id": "fireplace",
+      "title": "Kamin reinigen",
+      "cost": 5
+    },
+    {
+      "id": "armchairs",
+      "title": "Lesesessel aufstellen",
+      "cost": 5
+    },
+    {
+      "id": "globe",
+      "title": "Globus aufpolieren",
+      "cost": 5
+    },
+    {
+      "id": "ladder",
+      "title": "Bibliotheksleiter anbringen",
+      "cost": 5
+    },
+    {
+      "id": "lamps",
+      "title": "Leselampen aufstellen",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Perserteppich auslegen",
+      "cost": 5
+    }
+  ]
+}

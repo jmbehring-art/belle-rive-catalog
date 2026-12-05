@@ -6,38 +6,109 @@
     {
       "id": "rug",
       "title": "Teppich auslegen",
-      "cost": 1
+      "cost": 3,
+      "art": [
+        {
+          "img": "rug.png",
+          "x": 0.5,
+          "y": 0.98,
+          "w": 0.82,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "bed",
       "title": "Himmelbett aufbauen",
-      "cost": 3
+      "cost": 8,
+      "art": [
+        {
+          "img": "bed.png",
+          "x": 0.44,
+          "y": 0.93,
+          "w": 0.62,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "curtains",
       "title": "Vorhänge aufhängen",
-      "cost": 2
+      "cost": 5,
+      "art": [
+        {
+          "img": "curtains.png",
+          "x": 0.5,
+          "y": 0.25,
+          "w": 0.52,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "wardrobe",
       "title": "Kleiderschrank aufarbeiten",
-      "cost": 2
+      "cost": 5,
+      "art": [
+        {
+          "img": "wardrobe.png",
+          "x": 0.14,
+          "y": 0.79,
+          "w": 0.25,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "vanity",
       "title": "Frisiertisch einrichten",
-      "cost": 2
+      "cost": 5,
+      "art": [
+        {
+          "img": "vanity.png",
+          "x": 0.86,
+          "y": 0.77,
+          "w": 0.25,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "armchair",
       "title": "Leseecke gestalten",
-      "cost": 2
+      "cost": 5,
+      "art": [
+        {
+          "img": "armchair.png",
+          "x": 0.85,
+          "y": 1.0,
+          "w": 0.3,
+          "anchor": "bottom",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "lamp",
       "title": "Deckenlampe anbringen",
-      "cost": 2
+      "cost": 5,
+      "art": [
+        {
+          "img": "lamp.png",
+          "x": 0.5,
+          "y": 0.11,
+          "w": 0.15,
+          "anchor": "top",
+          "z": 8
+        }
+      ]
     }
   ],
-  "outro": "Die Suite ist bezaubernd. Die Gäste werden sich wie Filmstars fühlen. Jetzt fehlt nur noch das Herz des Hotels: der Ballsaal."
+  "outro": "Die Suite ist bezaubernd. Die Gäste werden sich wie Filmstars fühlen. Jetzt fehlt nur noch das Herz des Hotels: der Ballsaal.",
+  "room": "room.jpg"
 }

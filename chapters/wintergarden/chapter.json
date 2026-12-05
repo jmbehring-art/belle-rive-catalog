@@ -1,0 +1,43 @@
+{
+  "id": "wintergarden",
+  "title": "Der Wintergarten",
+  "intro": "Früher wuchsen hier Orchideen und Palmen bis unters Glasdach. Ein paar Scheiben sind zerbrochen, aber das kriegen wir hin!",
+  "outro": "Wie ein kleiner Dschungel unter Glas – herrlich! Jetzt fehlt nur noch eines: die Strandbar unten am Wasser.",
+  "tasks": [
+    {
+      "id": "glass",
+      "title": "Glasdach reparieren",
+      "cost": 5
+    },
+    {
+      "id": "palms",
+      "title": "Palmen pflanzen",
+      "cost": 5
+    },
+    {
+      "id": "orchids",
+      "title": "Orchideen aufstellen",
+      "cost": 5
+    },
+    {
+      "id": "birdcage",
+      "title": "Vogelkäfig aufhängen",
+      "cost": 5
+    },
+    {
+      "id": "wicker",
+      "title": "Korbmöbel aufstellen",
+      "cost": 5
+    },
+    {
+      "id": "fountain",
+      "title": "Springbrunnen anschließen",
+      "cost": 5
+    },
+    {
+      "id": "tiles",
+      "title": "Fliesenboden verlegen",
+      "cost": 5
+    }
+  ]
+}

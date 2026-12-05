@@ -7,12 +7,12 @@
     {
       "id": "floor",
       "title": "Parkett abschleifen und polieren",
-      "cost": 2,
+      "cost": 5,
       "art": [
         {
           "img": "floor.png",
           "x": 0.5,
-          "y": 1.0,
+          "y": 1,
           "w": 1.5,
           "h": 0.425,
           "anchor": "bottom",
@@ -23,7 +23,7 @@
     {
       "id": "paintings",
       "title": "Gemälde aufhängen",
-      "cost": 1,
+      "cost": 3,
       "art": [
         {
           "img": "paintings.png",
@@ -47,7 +47,7 @@
     {
       "id": "buffet",
       "title": "Buffet aufbauen",
-      "cost": 2,
+      "cost": 5,
       "art": [
         {
           "img": "buffet.png",
@@ -62,7 +62,7 @@
     {
       "id": "chandelier",
       "title": "Kronleuchter aufhängen",
-      "cost": 2,
+      "cost": 5,
       "art": [
         {
           "img": "chandelier.png",
@@ -77,7 +77,7 @@
     {
       "id": "flowers",
       "title": "Blumenschmuck aufstellen",
-      "cost": 1,
+      "cost": 3,
       "art": [
         {
           "img": "flowers.png",
@@ -101,7 +101,7 @@
     {
       "id": "tables",
       "title": "Tische eindecken",
-      "cost": 3,
+      "cost": 8,
       "art": [
         {
           "img": "tables.png",
@@ -132,12 +132,12 @@
     {
       "id": "piano",
       "title": "Flügel stimmen",
-      "cost": 3,
+      "cost": 8,
       "art": [
         {
           "img": "piano.png",
           "x": 0.74,
-          "y": 1.0,
+          "y": 1,
           "w": 0.46,
           "anchor": "bottom",
           "z": 7
