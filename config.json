@@ -93,5 +93,163 @@
       75
     ],
     "boosterEvery": 7
-  }
+  },
+  "medals": [
+    {
+      "kind": "day",
+      "title": "Tageseifer",
+      "text": "Siege an einem Tag",
+      "icon": "☀️",
+      "steps": [
+        10,
+        20,
+        30
+      ],
+      "coins": [
+        50,
+        100,
+        200
+      ]
+    },
+    {
+      "kind": "week",
+      "title": "Wochenmarathon",
+      "text": "Siege in einer Woche",
+      "icon": "🏃",
+      "steps": [
+        50,
+        70,
+        90,
+        120
+      ],
+      "coins": [
+        100,
+        150,
+        250,
+        400
+      ],
+      "booster": "bomb"
+    },
+    {
+      "kind": "streak",
+      "title": "Treue",
+      "text": "Tage in Folge gespielt",
+      "icon": "🔥",
+      "steps": [
+        3,
+        7,
+        14,
+        30
+      ],
+      "coins": [
+        50,
+        100,
+        200,
+        500
+      ]
+    },
+    {
+      "kind": "total",
+      "title": "Meilenstein",
+      "text": "Level insgesamt geschafft",
+      "icon": "🏆",
+      "steps": [
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "coins": [
+        50,
+        100,
+        200,
+        400,
+        1000
+      ],
+      "booster": "prism"
+    },
+    {
+      "kind": "hard",
+      "title": "Schwere Brocken",
+      "text": "schwere Level geschafft",
+      "icon": "💪",
+      "steps": [
+        5,
+        20,
+        50
+      ],
+      "coins": [
+        80,
+        160,
+        320
+      ]
+    },
+    {
+      "kind": "timed",
+      "title": "Gegen die Uhr",
+      "text": "Zeit-Level geschafft",
+      "icon": "⏱",
+      "steps": [
+        5,
+        20
+      ],
+      "coins": [
+        80,
+        200
+      ]
+    },
+    {
+      "kind": "rooms",
+      "title": "Innenarchitektin",
+      "text": "Räume fertig eingerichtet",
+      "icon": "🛋",
+      "steps": [
+        1,
+        5,
+        10,
+        20
+      ],
+      "coins": [
+        50,
+        150,
+        300,
+        600
+      ]
+    },
+    {
+      "kind": "saver",
+      "title": "Sparfuchs",
+      "text": "Siege mit 10 oder mehr übrigen Zügen",
+      "icon": "🦊",
+      "steps": [
+        1,
+        10,
+        25
+      ],
+      "coins": [
+        40,
+        120,
+        250
+      ]
+    },
+    {
+      "kind": "rush",
+      "title": "Schnellspiel-Ass",
+      "text": "Steine in einem Schnellspiel",
+      "icon": "⚡",
+      "steps": [
+        400,
+        600,
+        800,
+        1000
+      ],
+      "coins": [
+        50,
+        120,
+        250,
+        500
+      ]
+    }
+  ]
 }
