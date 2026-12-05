@@ -7,27 +7,77 @@
     {
       "id": "deck",
       "title": "Holzsteg bauen",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "deck.png",
+          "x": 0.34,
+          "y": 0.8,
+          "w": 0.7,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "counter",
       "title": "Bartheke aufstellen",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "counter.png",
+          "x": 0.36,
+          "y": 0.7,
+          "w": 0.44,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "stools",
       "title": "Barhocker aufstellen",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "stools.png",
+          "x": 0.38,
+          "y": 0.82,
+          "w": 0.34,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "umbrellas",
       "title": "Sonnenschirme aufspannen",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "umbrellas.png",
+          "x": 0.8,
+          "y": 0.92,
+          "w": 0.3,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "lanterns",
       "title": "Laternen aufhängen",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "lanterns.png",
+          "x": 0.36,
+          "y": 0.3,
+          "w": 0.5,
+          "anchor": "top",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "boat",
@@ -39,5 +89,6 @@
       "title": "Leuchtschild anbringen",
       "cost": 5
     }
-  ]
+  ],
+  "room": "room.jpg"
 }

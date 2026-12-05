@@ -86,10 +86,10 @@
     {
       "id": "beachbar",
       "title": "Die Strandbar",
-      "version": 1,
+      "version": 2,
       "minApp": "0.10.0",
       "hotel": "bellerive",
-      "hash": "209b9e8db5e7500c",
+      "hash": "188ceba713887c9c",
       "first": 281,
       "last": 320
     },
