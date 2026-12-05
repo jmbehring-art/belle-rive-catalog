@@ -81,5 +81,17 @@
   "update": {
     "text": "Es gibt neue RÃ¤ume und Hotels! DafÃ¼r braucht es eine neue Version der App."
   },
-  "hintPrice": 15
+  "hintPrice": 15,
+  "dayStreak": {
+    "coins": [
+      10,
+      15,
+      20,
+      30,
+      40,
+      50,
+      75
+    ],
+    "boosterEvery": 7
+  }
 }
