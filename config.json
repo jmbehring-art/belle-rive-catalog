@@ -77,5 +77,8 @@
       "coins": 150,
       "booster": "bomb"
     }
+  },
+  "update": {
+    "text": "Es gibt neue Räume und Hotels! Dafür braucht es eine neue Version der App."
   }
 }
