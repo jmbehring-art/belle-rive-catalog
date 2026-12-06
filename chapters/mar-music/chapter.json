@@ -1,0 +1,44 @@
+{
+  "id": "mar-music",
+  "title": "Der Musiksalon",
+  "intro": "Leïlas Mann spielte Oud, und abends wurde getanzt.",
+  "outro": "Musik füllt das Riad! Fehlt nur noch der Orangengarten.",
+  "tasks": [
+    {
+      "id": "instruments",
+      "title": "Instrumente",
+      "cost": 3
+    },
+    {
+      "id": "divan",
+      "title": "Diwan",
+      "cost": 2
+    },
+    {
+      "id": "lamps",
+      "title": "Laternen",
+      "cost": 1
+    },
+    {
+      "id": "curtains",
+      "title": "Vorhänge",
+      "cost": 1
+    },
+    {
+      "id": "gramophone",
+      "title": "Grammophon",
+      "cost": 1
+    },
+    {
+      "id": "table",
+      "title": "Tisch",
+      "cost": 2
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 2
+    }
+  ],
+  "tiles": "skins/yasmina/tiles/"
+}

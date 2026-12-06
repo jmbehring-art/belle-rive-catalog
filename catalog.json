@@ -18,6 +18,18 @@
       "title": "Palazzo Aurora",
       "place": "In Venedig",
       "exterior": "hotels/aurora/exterior.jpg"
+    },
+    {
+      "id": "yasmina",
+      "title": "Riad Yasmina",
+      "place": "In Marrakesch",
+      "exterior": "hotels/yasmina/exterior.jpg"
+    },
+    {
+      "id": "melange",
+      "title": "Grand Hotel Melange",
+      "place": "In Wien",
+      "exterior": "hotels/melange/exterior.jpg"
     }
   ],
   "chapters": [
@@ -124,10 +136,10 @@
     {
       "id": "alp-dining",
       "title": "Der Panoramasaal",
-      "version": 5,
+      "version": 6,
       "minApp": "0.10.0",
       "hotel": "edelweiss",
-      "hash": "3b2668a6f4476400",
+      "hash": "e44bcd5e486cb99d",
       "first": 401,
       "last": 440
     },
@@ -300,6 +312,106 @@
       "hash": "547e4d483ba18409",
       "first": 1081,
       "last": 1120
+    },
+    {
+      "id": "mar-court",
+      "title": "Der Innenhof",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "yasmina",
+      "hash": "bf2eaba651f88e3a",
+      "first": 1121,
+      "last": 1155
+    },
+    {
+      "id": "mar-salon",
+      "title": "Der Teesalon",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "yasmina",
+      "hash": "7e6029763ffed64a",
+      "first": 1161,
+      "last": 1194
+    },
+    {
+      "id": "mar-hammam",
+      "title": "Das Hammam",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "yasmina",
+      "hash": "a60822d3e54b2cc0",
+      "first": 1201,
+      "last": 1236
+    },
+    {
+      "id": "mar-roof",
+      "title": "Die Dachterrasse",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "yasmina",
+      "hash": "16d247001dc9153c",
+      "first": 1241,
+      "last": 1265
+    },
+    {
+      "id": "mar-kitchen",
+      "title": "Die Küche",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "yasmina",
+      "hash": "df9581abc97e8a89",
+      "first": 1281,
+      "last": 1307
+    },
+    {
+      "id": "mar-suite",
+      "title": "Die Sultanssuite",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "yasmina",
+      "hash": "1dcd7bdc879cf04f",
+      "first": 1321,
+      "last": 1356
+    },
+    {
+      "id": "mar-music",
+      "title": "Der Musiksalon",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "yasmina",
+      "hash": "af48d15f15e8bb6d",
+      "first": 1361,
+      "last": 1390
+    },
+    {
+      "id": "mar-garden",
+      "title": "Der Orangengarten",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "yasmina",
+      "hash": "cae25722108e7c0e",
+      "first": 1401,
+      "last": 1439
+    },
+    {
+      "id": "wie-hall",
+      "title": "Die Marmorhalle",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "melange",
+      "hash": "30a455c950b0d911",
+      "first": 1441,
+      "last": 1479
+    },
+    {
+      "id": "wie-cafe",
+      "title": "Das Kaffeehaus",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "melange",
+      "hash": "b9befefc237cfe9f",
+      "first": 1481,
+      "last": 1516
     }
   ]
 }

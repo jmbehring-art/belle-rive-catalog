@@ -1,0 +1,44 @@
+{
+  "id": "mar-garden",
+  "title": "Der Orangengarten",
+  "intro": "Zum Schluss Leïlas Lieblingsort: der Garten mit den Orangenbäumen.",
+  "outro": "Das Riad Yasmina blüht! Leïla hat mir ein Rezeptbuch geschenkt. Und jetzt … ein Telegramm aus Wien!",
+  "tasks": [
+    {
+      "id": "trees",
+      "title": "Orangenbäume",
+      "cost": 3
+    },
+    {
+      "id": "channel",
+      "title": "Wasserlauf",
+      "cost": 2
+    },
+    {
+      "id": "pavilion",
+      "title": "Pavillon",
+      "cost": 2
+    },
+    {
+      "id": "roses",
+      "title": "Rosenbeet",
+      "cost": 1
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 1
+    },
+    {
+      "id": "birds",
+      "title": "Vogelkäfig",
+      "cost": 1
+    },
+    {
+      "id": "lanterns",
+      "title": "Laternen",
+      "cost": 1
+    }
+  ],
+  "tiles": "skins/yasmina/tiles/"
+}

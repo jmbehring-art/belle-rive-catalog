@@ -1,0 +1,58 @@
+{
+  "id": "wie-hall",
+  "title": "Die Marmorhalle",
+  "intro": "Servus! Baronin Trude, meine alte Tanzlehrerin, kämpft mit ihrem Grand Hotel Melange.",
+  "outro": "Glanz und Gloria! Jetzt das Kaffeehaus – das Herz von Wien.",
+  "tasks": [
+    {
+      "id": "desk",
+      "title": "Empfang",
+      "cost": 3
+    },
+    {
+      "id": "chandelier",
+      "title": "Kronleuchter",
+      "cost": 2
+    },
+    {
+      "id": "carpet",
+      "title": "Läufer",
+      "cost": 1
+    },
+    {
+      "id": "sofa",
+      "title": "Sofa",
+      "cost": 2
+    },
+    {
+      "id": "palms",
+      "title": "Palmen",
+      "cost": 1
+    },
+    {
+      "id": "clock",
+      "title": "Standuhr",
+      "cost": 1
+    },
+    {
+      "id": "statue",
+      "title": "Statue",
+      "cost": 1
+    }
+  ],
+  "story": [
+    {
+      "img": "story1.jpg",
+      "text": "Ein Telegramm aus Wien: Baronin Trude braucht Hilfe!"
+    },
+    {
+      "img": "story2.jpg",
+      "text": "Mit dem Luxuszug nach Wien."
+    },
+    {
+      "img": "story3.jpg",
+      "text": "Das Grand Hotel Melange – im Schnee, aber voller Erinnerungen."
+    }
+  ],
+  "tiles": "skins/melange/tiles/"
+}

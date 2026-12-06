@@ -1,0 +1,44 @@
+{
+  "id": "wie-cafe",
+  "title": "Das Kaffeehaus",
+  "intro": "Ein Wiener Hotel ohne Kaffeehaus? Undenkbar, sagt Trude.",
+  "outro": "Melange, Zeitung und Strudel – herrlich! Jetzt der Walzersaal.",
+  "tasks": [
+    {
+      "id": "tables",
+      "title": "Kaffeehaustisch",
+      "cost": 3
+    },
+    {
+      "id": "counter",
+      "title": "Kuchenvitrine",
+      "cost": 2
+    },
+    {
+      "id": "papers",
+      "title": "Zeitungshalter",
+      "cost": 1
+    },
+    {
+      "id": "lamp",
+      "title": "Leuchter",
+      "cost": 1
+    },
+    {
+      "id": "sofa",
+      "title": "Sitzbank",
+      "cost": 2
+    },
+    {
+      "id": "coffee",
+      "title": "Kaffeemaschine",
+      "cost": 1
+    },
+    {
+      "id": "plants",
+      "title": "Palme",
+      "cost": 1
+    }
+  ],
+  "tiles": "skins/melange/tiles/"
+}

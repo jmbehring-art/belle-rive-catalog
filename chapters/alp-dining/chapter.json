@@ -7,37 +7,133 @@
     {
       "id": "tables",
       "title": "Gedeckter Tisch",
-      "cost": 8
+      "cost": 8,
+      "art": [
+        {
+          "img": "tables.png",
+          "x": 0.4,
+          "y": 0.99,
+          "w": 0.44,
+          "anchor": "bottom",
+          "z": 6
+        },
+        {
+          "img": "tables.png",
+          "x": 0.82,
+          "y": 0.96,
+          "w": 0.34,
+          "anchor": "bottom",
+          "z": 5,
+          "flip": true
+        }
+      ]
     },
     {
       "id": "chandelier",
       "title": "Kronleuchter",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "chandelier.png",
+          "x": 0.29,
+          "y": 0.1,
+          "w": 0.18,
+          "anchor": "top",
+          "z": 8
+        },
+        {
+          "img": "chandelier.png",
+          "x": 0.69,
+          "y": 0.1,
+          "w": 0.18,
+          "anchor": "top",
+          "z": 8
+        }
+      ]
     },
     {
       "id": "buffet",
       "title": "Kuchenbuffet",
-      "cost": 8
+      "cost": 8,
+      "art": [
+        {
+          "img": "buffet.png",
+          "x": 0.5,
+          "y": 0.7,
+          "w": 0.46,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "piano",
       "title": "Klavier",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "piano.png",
+          "x": 0.15,
+          "y": 0.82,
+          "w": 0.32,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "curtains",
       "title": "Vorhänge",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "curtain_l.png",
+          "x": 0.2,
+          "y": 0.19,
+          "w": 0.2,
+          "anchor": "top",
+          "z": 2
+        },
+        {
+          "img": "curtain_r.png",
+          "x": 0.8,
+          "y": 0.19,
+          "w": 0.2,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "plants",
       "title": "Zimmertanne",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "plants.png",
+          "x": 0.87,
+          "y": 0.78,
+          "w": 0.2,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "floor",
       "title": "Parkett",
-      "cost": 5
+      "cost": 5,
+      "art": [
+        {
+          "img": "floor.png",
+          "x": 0.5,
+          "y": 1.0,
+          "w": 1.5,
+          "anchor": "bottom",
+          "z": 1,
+          "h": 0.37
+        }
+      ]
     }
   ],
   "tiles": "skins/edelweiss/tiles/",
@@ -48,5 +144,6 @@
     "Tannen",
     "Bergkristalle",
     "Lebkuchenherzen"
-  ]
+  ],
+  "room": "room.jpg"
 }

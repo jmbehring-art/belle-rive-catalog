@@ -1,0 +1,44 @@
+{
+  "id": "mar-salon",
+  "title": "Der Teesalon",
+  "intro": "Ohne Tee keine Gastfreundschaft, sagt Leïla.",
+  "outro": "Herrlich – Minztee und Mandelgebäck! Jetzt das Hammam.",
+  "tasks": [
+    {
+      "id": "sofas",
+      "title": "Diwane",
+      "cost": 3
+    },
+    {
+      "id": "tea",
+      "title": "Teeservice",
+      "cost": 1
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 2
+    },
+    {
+      "id": "table",
+      "title": "Tisch",
+      "cost": 2
+    },
+    {
+      "id": "pouffes",
+      "title": "Sitzkissen",
+      "cost": 1
+    },
+    {
+      "id": "screen",
+      "title": "Paravent",
+      "cost": 2
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 1
+    }
+  ],
+  "tiles": "skins/yasmina/tiles/"
+}

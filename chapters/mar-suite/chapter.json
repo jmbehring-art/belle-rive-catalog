@@ -1,0 +1,44 @@
+{
+  "id": "mar-suite",
+  "title": "Die Sultanssuite",
+  "intro": "Hier hat einmal ein echter Pascha geschlafen.",
+  "outro": "Wie aus Tausendundeiner Nacht! Jetzt der Musiksalon.",
+  "tasks": [
+    {
+      "id": "bed",
+      "title": "Himmelbett",
+      "cost": 3
+    },
+    {
+      "id": "chest",
+      "title": "Truhe",
+      "cost": 1
+    },
+    {
+      "id": "lamp",
+      "title": "Leuchter",
+      "cost": 1
+    },
+    {
+      "id": "mirror",
+      "title": "Spiegel",
+      "cost": 2
+    },
+    {
+      "id": "pouffe",
+      "title": "Sitzbank",
+      "cost": 2
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 1
+    },
+    {
+      "id": "vase",
+      "title": "Vase",
+      "cost": 1
+    }
+  ],
+  "tiles": "skins/yasmina/tiles/"
+}

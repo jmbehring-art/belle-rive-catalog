@@ -1,0 +1,44 @@
+{
+  "id": "wie-ballroom",
+  "title": "Der Walzersaal",
+  "intro": "Hier lernte ich bei Trude den Walzer!",
+  "outro": "Eins, zwei, drei – der Saal tanzt wieder! Jetzt die Konditorei.",
+  "tasks": [
+    {
+      "id": "floor",
+      "title": "Parkett",
+      "cost": 2
+    },
+    {
+      "id": "chandeliers",
+      "title": "Kronleuchter",
+      "cost": 3
+    },
+    {
+      "id": "orchestra",
+      "title": "Orchester",
+      "cost": 2
+    },
+    {
+      "id": "chairs",
+      "title": "Stühle",
+      "cost": 1
+    },
+    {
+      "id": "curtains",
+      "title": "Vorhänge",
+      "cost": 1
+    },
+    {
+      "id": "flowers",
+      "title": "Blumen",
+      "cost": 1
+    },
+    {
+      "id": "buffet",
+      "title": "Buffet",
+      "cost": 2
+    }
+  ],
+  "tiles": "skins/melange/tiles/"
+}

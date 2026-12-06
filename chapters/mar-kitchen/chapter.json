@@ -1,0 +1,44 @@
+{
+  "id": "mar-kitchen",
+  "title": "Die Küche",
+  "intro": "Leïlas Tajines sind berühmt bis nach Paris.",
+  "outro": "Couscous für hundert Gäste – kein Problem mehr! Jetzt die Sultanssuite.",
+  "tasks": [
+    {
+      "id": "tajines",
+      "title": "Tajines",
+      "cost": 3
+    },
+    {
+      "id": "spices",
+      "title": "Gewürze",
+      "cost": 2
+    },
+    {
+      "id": "table",
+      "title": "Arbeitstisch",
+      "cost": 2
+    },
+    {
+      "id": "copper",
+      "title": "Kupfertöpfe",
+      "cost": 1
+    },
+    {
+      "id": "shelf",
+      "title": "Regal",
+      "cost": 2
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 1
+    },
+    {
+      "id": "sacks",
+      "title": "Säcke",
+      "cost": 1
+    }
+  ],
+  "tiles": "skins/yasmina/tiles/"
+}
