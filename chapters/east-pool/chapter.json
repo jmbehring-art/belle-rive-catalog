@@ -7,37 +7,116 @@
     {
       "id": "water",
       "title": "Wasser",
-      "cost": 9
+      "cost": 9,
+      "art": [
+        {
+          "img": "water.png",
+          "x": 0.5,
+          "y": 0.815,
+          "w": 1.0,
+          "h": 0.2,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "loungers",
       "title": "Liegen",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "loungers.png",
+          "x": 0.27,
+          "y": 0.99,
+          "w": 0.44,
+          "anchor": "bottom",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "diving",
       "title": "Sprungbrett",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "diving.png",
+          "x": 0.8,
+          "y": 0.66,
+          "w": 0.3,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "plants",
       "title": "Palmen",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "plants.png",
+          "x": 0.12,
+          "y": 0.62,
+          "w": 0.22,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "bar",
       "title": "Poolbar",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "bar.png",
+          "x": 0.8,
+          "y": 0.99,
+          "w": 0.32,
+          "anchor": "bottom",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "lifebuoy",
       "title": "Rettungsring",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "lifebuoy.png",
+          "x": 0.9,
+          "y": 0.37,
+          "w": 0.12,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "lamps",
       "title": "Lampen",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "lamps.png",
+          "x": 0.393,
+          "y": 0.3,
+          "w": 0.07,
+          "anchor": "top",
+          "z": 2
+        },
+        {
+          "img": "lamps.png",
+          "x": 0.607,
+          "y": 0.3,
+          "w": 0.07,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     }
   ],
   "story": [
@@ -49,5 +128,6 @@
       "img": "story2.jpg",
       "text": "Das Hotel ist ausgebucht – Zeit für einen neuen Flügel!"
     }
-  ]
+  ],
+  "room": "room.jpg"
 }

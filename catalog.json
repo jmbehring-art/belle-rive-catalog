@@ -288,10 +288,10 @@
     {
       "id": "east-pool",
       "title": "Das Schwimmbad",
-      "version": 1,
+      "version": 2,
       "minApp": "0.14.0",
       "hotel": "bellerive-east",
-      "hash": "7e23aec4195e9b9f",
+      "hash": "282cd2040d100137",
       "first": 961,
       "last": 1000
     },
