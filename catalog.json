@@ -176,10 +176,10 @@
     {
       "id": "alp-spa",
       "title": "Das Thermalbad",
-      "version": 5,
+      "version": 6,
       "minApp": "0.10.0",
       "hotel": "edelweiss",
-      "hash": "0a1075816874f759",
+      "hash": "ef7346d5d2035b77",
       "first": 561,
       "last": 600
     },
