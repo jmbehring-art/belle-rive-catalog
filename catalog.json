@@ -208,10 +208,10 @@
     {
       "id": "ven-hall",
       "title": "Die Eingangshalle",
-      "version": 3,
+      "version": 4,
       "minApp": "0.14.0",
       "hotel": "aurora",
-      "hash": "b4a887cfe26ad88c",
+      "hash": "4476042a006678ef",
       "first": 641,
       "last": 680
     },
