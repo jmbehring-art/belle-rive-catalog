@@ -218,10 +218,10 @@
     {
       "id": "ven-mirror",
       "title": "Der Spiegelsaal",
-      "version": 2,
+      "version": 3,
       "minApp": "0.14.0",
       "hotel": "aurora",
-      "hash": "232dcd33ec3ad597",
+      "hash": "587dfffa7d23c700",
       "first": 681,
       "last": 720
     },
