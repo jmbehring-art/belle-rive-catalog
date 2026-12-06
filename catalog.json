@@ -156,10 +156,10 @@
     {
       "id": "alp-skiroom",
       "title": "Der Skikeller",
-      "version": 5,
+      "version": 6,
       "minApp": "0.10.0",
       "hotel": "edelweiss",
-      "hash": "73096c822610f77f",
+      "hash": "ffdd99d16bb413e2",
       "first": 481,
       "last": 520
     },

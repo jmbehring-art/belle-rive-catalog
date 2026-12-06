@@ -7,37 +7,107 @@
     {
       "id": "racks",
       "title": "Skiregal",
-      "cost": 9
+      "cost": 9,
+      "art": [
+        {
+          "img": "racks.png",
+          "x": 0.42,
+          "y": 0.73,
+          "w": 0.46,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "sleds",
       "title": "Schlitten",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "sleds.png",
+          "x": 0.24,
+          "y": 0.99,
+          "w": 0.32,
+          "anchor": "bottom",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "bench",
       "title": "Wachsbank",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "bench.png",
+          "x": 0.52,
+          "y": 0.87,
+          "w": 0.4,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "boots",
       "title": "Skischuhe",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "boots.png",
+          "x": 0.83,
+          "y": 0.97,
+          "w": 0.26,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "stove",
       "title": "Ofen",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "stove.png",
+          "x": 0.13,
+          "y": 0.82,
+          "w": 0.23,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "lamp",
       "title": "Grubenlampe",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "lamp.png",
+          "x": 0.45,
+          "y": 0.0,
+          "w": 0.11,
+          "anchor": "top",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "mat",
       "title": "Fußmatte",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "mat.png",
+          "x": 0.52,
+          "y": 1.0,
+          "w": 0.55,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     }
   ],
   "tiles": "skins/edelweiss/tiles/",
@@ -48,5 +118,6 @@
     "Tannen",
     "Bergkristalle",
     "Lebkuchenherzen"
-  ]
+  ],
+  "room": "room.jpg"
 }
