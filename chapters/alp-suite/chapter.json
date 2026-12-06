@@ -7,37 +7,107 @@
     {
       "id": "bed",
       "title": "Himmelbett",
-      "cost": 9
+      "cost": 9,
+      "art": [
+        {
+          "img": "bed.png",
+          "x": 0.42,
+          "y": 0.95,
+          "w": 0.52,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "wardrobe",
       "title": "Schrank",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "wardrobe.png",
+          "x": 0.11,
+          "y": 0.79,
+          "w": 0.21,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "armchair",
       "title": "Ohrensessel",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "armchair.png",
+          "x": 0.83,
+          "y": 0.99,
+          "w": 0.3,
+          "anchor": "bottom",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "fireplace",
       "title": "Kamin",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "fireplace.png",
+          "x": 0.88,
+          "y": 0.77,
+          "w": 0.24,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "rug",
       "title": "Fell",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "rug.png",
+          "x": 0.5,
+          "y": 0.98,
+          "w": 0.6,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "curtains",
       "title": "Vorhänge",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "curtains.png",
+          "x": 0.5,
+          "y": 0.3,
+          "w": 0.6,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "lamp",
       "title": "Deckenlampe",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "lamp.png",
+          "x": 0.49,
+          "y": 0.16,
+          "w": 0.2,
+          "anchor": "top",
+          "z": 8
+        }
+      ]
     }
   ],
   "tiles": "skins/edelweiss/tiles/",
@@ -48,5 +118,6 @@
     "Tannen",
     "Bergkristalle",
     "Lebkuchenherzen"
-  ]
+  ],
+  "room": "room.jpg"
 }

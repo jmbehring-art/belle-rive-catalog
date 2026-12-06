@@ -166,10 +166,10 @@
     {
       "id": "alp-suite",
       "title": "Die Zirbensuite",
-      "version": 5,
+      "version": 6,
       "minApp": "0.10.0",
       "hotel": "edelweiss",
-      "hash": "19e976637ffbad59",
+      "hash": "7c742533193ee8ea",
       "first": 521,
       "last": 560
     },
