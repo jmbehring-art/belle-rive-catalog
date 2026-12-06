@@ -30,6 +30,18 @@
       "title": "Grand Hotel Melange",
       "place": "In Wien",
       "exterior": "hotels/melange/exterior.jpg"
+    },
+    {
+      "id": "bellerive-east",
+      "title": "Belle Rive – Der Ostflügel",
+      "place": "An der Riviera",
+      "exterior": "hotels/bellerive/east.jpg"
+    },
+    {
+      "id": "bellerive-garden",
+      "title": "Belle Rive – Der Garten",
+      "place": "An der Riviera",
+      "exterior": "hotels/bellerive/garden.jpg"
     }
   ],
   "chapters": [
@@ -278,9 +290,7 @@
       "title": "Das Schwimmbad",
       "version": 1,
       "minApp": "0.14.0",
-      "hotel": "bellerive",
-      "section": "Der Ostflügel",
-      "exterior": "hotels/bellerive/east.jpg",
+      "hotel": "bellerive-east",
       "hash": "7e23aec4195e9b9f",
       "first": 961,
       "last": 1000
@@ -290,7 +300,7 @@
       "title": "Der Weinkeller",
       "version": 1,
       "minApp": "0.14.0",
-      "hotel": "bellerive",
+      "hotel": "bellerive-east",
       "hash": "c38ca9189283fcec",
       "first": 1001,
       "last": 1040
@@ -300,7 +310,7 @@
       "title": "Das Bootshaus",
       "version": 1,
       "minApp": "0.14.0",
-      "hotel": "bellerive",
+      "hotel": "bellerive-east",
       "hash": "a981b23afa67fd50",
       "first": 1041,
       "last": 1080
@@ -308,10 +318,10 @@
     {
       "id": "east-salon",
       "title": "Der Spielsalon",
-      "version": 2,
+      "version": 3,
       "minApp": "0.14.0",
-      "hotel": "bellerive",
-      "hash": "547e4d483ba18409",
+      "hotel": "bellerive-east",
+      "hash": "af14a9d6a8b8c8b5",
       "first": 1081,
       "last": 1120
     },
@@ -480,9 +490,7 @@
       "title": "Der Rosengarten",
       "version": 1,
       "minApp": "0.14.0",
-      "hotel": "bellerive",
-      "section": "Der Garten",
-      "exterior": "hotels/bellerive/garden.jpg",
+      "hotel": "bellerive-garden",
       "hash": "1c74b0536d57da64",
       "first": 1761,
       "last": 1800
@@ -492,7 +500,7 @@
       "title": "Der Pavillon",
       "version": 1,
       "minApp": "0.14.0",
-      "hotel": "bellerive",
+      "hotel": "bellerive-garden",
       "hash": "54d69a1939f1faca",
       "first": 1801,
       "last": 1840
@@ -502,7 +510,7 @@
       "title": "Die Orangerie",
       "version": 1,
       "minApp": "0.14.0",
-      "hotel": "bellerive",
+      "hotel": "bellerive-garden",
       "hash": "bab249bf62517d4a",
       "first": 1841,
       "last": 1880
@@ -510,10 +518,10 @@
     {
       "id": "garden-tennis",
       "title": "Der Tennisplatz",
-      "version": 1,
+      "version": 2,
       "minApp": "0.14.0",
-      "hotel": "bellerive",
-      "hash": "381f1f5ef4366f6e",
+      "hotel": "bellerive-garden",
+      "hash": "fcd5d6e97792afd6",
       "first": 1881,
       "last": 1920
     }
