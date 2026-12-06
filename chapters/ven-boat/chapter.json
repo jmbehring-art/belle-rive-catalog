@@ -39,5 +39,14 @@
       "title": "Kisten",
       "cost": 7
     }
+  ],
+  "tiles": "skins/aurora/tiles/",
+  "tileNames": [
+    "Murano-Perlen",
+    "Mosaikfliesen",
+    "Goldsterne",
+    "Glasprismen",
+    "Harlekin-Rauten",
+    "Glasherzen"
   ]
 }

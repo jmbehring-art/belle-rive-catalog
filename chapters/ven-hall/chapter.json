@@ -53,5 +53,14 @@
       "img": "story3.jpg",
       "text": "Der Palazzo Aurora – verblasst, aber voller Zauber."
     }
+  ],
+  "tiles": "skins/aurora/tiles/",
+  "tileNames": [
+    "Murano-Perlen",
+    "Mosaikfliesen",
+    "Goldsterne",
+    "Glasprismen",
+    "Harlekin-Rauten",
+    "Glasherzen"
   ]
 }

@@ -39,5 +39,14 @@
       "title": "Lichterkette",
       "cost": 3
     }
+  ],
+  "tiles": "skins/aurora/tiles/",
+  "tileNames": [
+    "Murano-Perlen",
+    "Mosaikfliesen",
+    "Goldsterne",
+    "Glasprismen",
+    "Harlekin-Rauten",
+    "Glasherzen"
   ]
 }
