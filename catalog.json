@@ -228,10 +228,10 @@
     {
       "id": "ven-library",
       "title": "Die Kanalbibliothek",
-      "version": 2,
+      "version": 3,
       "minApp": "0.14.0",
       "hotel": "aurora",
-      "hash": "6f289c1d232c525e",
+      "hash": "aaf2f7abcb4882ac",
       "first": 721,
       "last": 760
     },

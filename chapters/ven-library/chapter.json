@@ -7,37 +7,120 @@
     {
       "id": "shelves",
       "title": "Bücherregal",
-      "cost": 9
+      "cost": 9,
+      "art": [
+        {
+          "img": "shelves.png",
+          "x": 0.11,
+          "y": 0.86,
+          "w": 0.22,
+          "h": 0.46,
+          "anchor": "bottom",
+          "z": 3
+        },
+        {
+          "img": "shelves.png",
+          "x": 0.89,
+          "y": 0.86,
+          "w": 0.22,
+          "h": 0.46,
+          "anchor": "bottom",
+          "z": 3,
+          "flip": true
+        }
+      ]
     },
     {
       "id": "desk",
       "title": "Schreibtisch",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "desk.png",
+          "x": 0.5,
+          "y": 0.84,
+          "w": 0.44,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "armchair",
       "title": "Sessel",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "armchair.png",
+          "x": 0.3,
+          "y": 0.99,
+          "w": 0.32,
+          "anchor": "bottom",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "lamp",
       "title": "Leselampe",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "lamp.png",
+          "x": 0.27,
+          "y": 0.76,
+          "w": 0.08,
+          "h": 0.2,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "globe",
       "title": "Globus",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "globe.png",
+          "x": 0.74,
+          "y": 0.99,
+          "w": 0.24,
+          "anchor": "bottom",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "rug.png",
+          "x": 0.5,
+          "y": 0.9,
+          "w": 0.72,
+          "h": 0.13,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "fountain",
       "title": "Wandbrunnen",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "fountain.png",
+          "x": 0.73,
+          "y": 0.62,
+          "w": 0.12,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     }
   ],
   "tiles": "skins/aurora/tiles/",
@@ -48,5 +131,6 @@
     "Glasprismen",
     "Harlekin-Rauten",
     "Glasherzen"
-  ]
+  ],
+  "room": "room.jpg"
 }
