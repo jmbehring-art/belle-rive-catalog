@@ -258,10 +258,10 @@
     {
       "id": "ven-suite",
       "title": "Die Dogensuite",
-      "version": 2,
+      "version": 3,
       "minApp": "0.14.0",
       "hotel": "aurora",
-      "hash": "5550adc0cbd3b5bd",
+      "hash": "53ecfe9fabbe6f44",
       "first": 841,
       "last": 880
     },
