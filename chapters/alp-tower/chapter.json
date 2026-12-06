@@ -7,37 +7,107 @@
     {
       "id": "telescope",
       "title": "Teleskop",
-      "cost": 9
+      "cost": 9,
+      "art": [
+        {
+          "img": "telescope.png",
+          "x": 0.66,
+          "y": 0.78,
+          "w": 0.24,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "globe",
       "title": "Himmelsglobus",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "globe.png",
+          "x": 0.14,
+          "y": 0.8,
+          "w": 0.2,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "desk",
       "title": "Kartentisch",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "desk.png",
+          "x": 0.44,
+          "y": 0.84,
+          "w": 0.3,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "armchair",
       "title": "Sessel",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "armchair.png",
+          "x": 0.24,
+          "y": 0.99,
+          "w": 0.32,
+          "anchor": "bottom",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "bookshelf",
       "title": "Bücherregal",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "bookshelf.png",
+          "x": 0.88,
+          "y": 0.77,
+          "w": 0.26,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "lamp",
       "title": "Sternenlampe",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "lamp.png",
+          "x": 0.8,
+          "y": 0.99,
+          "w": 0.15,
+          "anchor": "bottom",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "rug.png",
+          "x": 0.5,
+          "y": 0.97,
+          "w": 0.7,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     }
   ],
   "tiles": "skins/edelweiss/tiles/",
@@ -48,5 +118,6 @@
     "Tannen",
     "Bergkristalle",
     "Lebkuchenherzen"
-  ]
+  ],
+  "room": "room.jpg"
 }

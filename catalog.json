@@ -186,10 +186,10 @@
     {
       "id": "alp-tower",
       "title": "Der Aussichtsturm",
-      "version": 5,
+      "version": 6,
       "minApp": "0.10.0",
       "hotel": "edelweiss",
-      "hash": "2838e125ae85400c",
+      "hash": "0f1af08a6e752630",
       "first": 601,
       "last": 640
     },
