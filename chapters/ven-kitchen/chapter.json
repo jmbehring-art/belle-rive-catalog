@@ -7,37 +7,107 @@
     {
       "id": "stove",
       "title": "Herd",
-      "cost": 10
+      "cost": 10,
+      "art": [
+        {
+          "img": "stove.png",
+          "x": 0.38,
+          "y": 0.69,
+          "w": 0.36,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "table",
       "title": "Arbeitstisch",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "table.png",
+          "x": 0.5,
+          "y": 0.92,
+          "w": 0.52,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "shelf",
       "title": "Geschirrregal",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "shelf.png",
+          "x": 0.715,
+          "y": 0.56,
+          "w": 0.22,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "copper",
       "title": "Kupfertöpfe",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "copper.png",
+          "x": 0.11,
+          "y": 0.33,
+          "w": 0.22,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "herbs",
       "title": "Kräuter",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "herbs.png",
+          "x": 0.15,
+          "y": 0.98,
+          "w": 0.24,
+          "anchor": "bottom",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "wine",
       "title": "Weinregal",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "wine.png",
+          "x": 0.86,
+          "y": 0.88,
+          "w": 0.26,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "lamp.png",
+          "x": 0.5,
+          "y": 0.07,
+          "w": 0.22,
+          "anchor": "top",
+          "z": 1
+        }
+      ]
     }
   ],
   "tiles": "skins/aurora/tiles/",
@@ -48,5 +118,6 @@
     "Glasprismen",
     "Harlekin-Rauten",
     "Glasherzen"
-  ]
+  ],
+  "room": "room.jpg"
 }

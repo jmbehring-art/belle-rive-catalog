@@ -268,10 +268,10 @@
     {
       "id": "ven-kitchen",
       "title": "Die Küche",
-      "version": 2,
+      "version": 3,
       "minApp": "0.14.0",
       "hotel": "aurora",
-      "hash": "52c1432fcd97c5db",
+      "hash": "ab27ebe8d1b8d653",
       "first": 881,
       "last": 920
     },
