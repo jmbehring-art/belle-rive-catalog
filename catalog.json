@@ -4,17 +4,20 @@
     {
       "id": "bellerive",
       "title": "Hotel Belle Rive",
-      "place": "An der Riviera"
+      "place": "An der Riviera",
+      "exterior": "hotels/bellerive/exterior.jpg"
     },
     {
       "id": "edelweiss",
       "title": "Berghotel Edelweiss",
-      "place": "In den Alpen"
+      "place": "In den Alpen",
+      "exterior": "hotels/edelweiss/exterior.jpg"
     },
     {
       "id": "aurora",
       "title": "Palazzo Aurora",
-      "place": "In Venedig"
+      "place": "In Venedig",
+      "exterior": "hotels/aurora/exterior.jpg"
     }
   ],
   "chapters": [
