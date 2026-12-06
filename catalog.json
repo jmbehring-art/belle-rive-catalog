@@ -238,10 +238,10 @@
     {
       "id": "ven-roof",
       "title": "Die Dachterrasse",
-      "version": 2,
+      "version": 3,
       "minApp": "0.14.0",
       "hotel": "aurora",
-      "hash": "21436dff6bee77a1",
+      "hash": "56fa9ce25f075327",
       "first": 761,
       "last": 800
     },
