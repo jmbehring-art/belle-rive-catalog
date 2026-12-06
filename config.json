@@ -272,5 +272,6 @@
       ],
       "booster": "prism"
     }
-  ]
+  ],
+  "fxSpeed": 0.5
 }
