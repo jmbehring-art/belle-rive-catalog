@@ -7,37 +7,37 @@
     {
       "id": "tent",
       "title": "Sonnensegel",
-      "cost": 3
+      "cost": 10
     },
     {
       "id": "loungers",
       "title": "Liegen",
-      "cost": 2
+      "cost": 7
     },
     {
       "id": "lanterns",
       "title": "Lichterkette",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "table",
       "title": "Tisch",
-      "cost": 2
+      "cost": 7
     },
     {
       "id": "plants",
       "title": "Kakteen",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "telescope",
       "title": "Fernrohr",
-      "cost": 1
+      "cost": 3
     }
   ],
   "tiles": "skins/yasmina/tiles/"

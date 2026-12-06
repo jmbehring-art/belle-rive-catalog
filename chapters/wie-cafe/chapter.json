@@ -7,37 +7,37 @@
     {
       "id": "tables",
       "title": "Kaffeehaustisch",
-      "cost": 3
+      "cost": 10
     },
     {
       "id": "counter",
       "title": "Kuchenvitrine",
-      "cost": 2
+      "cost": 7
     },
     {
       "id": "papers",
       "title": "Zeitungshalter",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "lamp",
       "title": "Leuchter",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "sofa",
       "title": "Sitzbank",
-      "cost": 2
+      "cost": 7
     },
     {
       "id": "coffee",
       "title": "Kaffeemaschine",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "plants",
       "title": "Palme",
-      "cost": 1
+      "cost": 3
     }
   ],
   "tiles": "skins/melange/tiles/"

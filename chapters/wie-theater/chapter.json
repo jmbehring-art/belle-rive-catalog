@@ -1,0 +1,44 @@
+{
+  "id": "wie-theater",
+  "title": "Der Theatersalon",
+  "intro": "Trude war einmal Tänzerin an der Oper. Sie hat ein eigenes Theaterzimmer!",
+  "outro": "Bravo! Vorhang auf für die Gäste! Jetzt die Kaisersuite.",
+  "tasks": [
+    {
+      "id": "curtain",
+      "title": "Bühnenvorhang",
+      "cost": 10
+    },
+    {
+      "id": "seats",
+      "title": "Sitzreihe",
+      "cost": 7
+    },
+    {
+      "id": "lamps",
+      "title": "Rampenlicht",
+      "cost": 3
+    },
+    {
+      "id": "piano",
+      "title": "Flügel",
+      "cost": 7
+    },
+    {
+      "id": "costumes",
+      "title": "Kostüme",
+      "cost": 3
+    },
+    {
+      "id": "chandelier",
+      "title": "Leuchter",
+      "cost": 3
+    },
+    {
+      "id": "posters",
+      "title": "Bilderrahmen",
+      "cost": 3
+    }
+  ],
+  "tiles": "skins/melange/tiles/"
+}

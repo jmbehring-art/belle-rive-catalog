@@ -1,0 +1,44 @@
+{
+  "id": "wie-patisserie",
+  "title": "Die Konditorei",
+  "intro": "Sachertorte, Apfelstrudel, Kaiserschmarrn – Trude backt alles selbst.",
+  "outro": "Es duftet nach Vanille und Schokolade! Jetzt der Theatersalon.",
+  "tasks": [
+    {
+      "id": "oven",
+      "title": "Backofen",
+      "cost": 10
+    },
+    {
+      "id": "cakes",
+      "title": "Torten",
+      "cost": 7
+    },
+    {
+      "id": "counter",
+      "title": "Arbeitstisch",
+      "cost": 7
+    },
+    {
+      "id": "moulds",
+      "title": "Backformen",
+      "cost": 3
+    },
+    {
+      "id": "shelf",
+      "title": "Regal",
+      "cost": 3
+    },
+    {
+      "id": "mixer",
+      "title": "Rührschüssel",
+      "cost": 3
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 3
+    }
+  ],
+  "tiles": "skins/melange/tiles/"
+}

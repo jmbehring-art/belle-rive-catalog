@@ -7,37 +7,37 @@
     {
       "id": "pool",
       "title": "Becken",
-      "cost": 3
+      "cost": 10
     },
     {
       "id": "towels",
       "title": "Handtücher",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "benches",
       "title": "Steinbank",
-      "cost": 2
+      "cost": 7
     },
     {
       "id": "fountain",
       "title": "Wasserbecken",
-      "cost": 2
+      "cost": 7
     },
     {
       "id": "lanterns",
       "title": "Laternen",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "plants",
       "title": "Palme",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "bucket",
       "title": "Kupfereimer",
-      "cost": 1
+      "cost": 3
     }
   ],
   "tiles": "skins/yasmina/tiles/"

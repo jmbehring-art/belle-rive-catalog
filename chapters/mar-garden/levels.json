@@ -37,5 +37,6 @@
   {"id":1436,"moves":28,"colors":5,"layout":["##.....##","#.......#","WWIWWWIWW","...I.I...","....I....","...I.I...","..I...I..",".I.....I.","#.......#"],"goals":[{"type":"vase","count":7},{"type":"ice","count":11}]},
   {"id":1437,"moves":14,"colors":5,"layout":[".........",".........","...VVV...","...VVV...",".........","LLLLLLLLL",".........","........."],"goals":[{"type":"vase","count":6},{"type":"cage","count":9}]},
   {"id":1438,"moves":24,"colors":5,"layout":["##.....##","#.II.II.#","..II.II..","..II.II..","..VV.VV..",".MVMMMVM.","#.......#","##.....##"],"goals":[{"type":"moss","count":5},{"type":"vase","count":6},{"type":"ice","count":12}]},
-  {"id":1439,"moves":15,"colors":5,"layout":["##.....##","#IIIIIII#",".........","IIIIIIIII",".........",".........",".........","#.......#"],"goals":[{"type":"ice","count":16},{"type":"color","color":0,"count":30}]}
+  {"id":1439,"moves":15,"colors":5,"layout":["##.....##","#IIIIIII#",".........","IIIIIIIII",".........",".........",".........","#.......#"],"goals":[{"type":"ice","count":16},{"type":"color","color":0,"count":30}]},
+  {"id":1440,"moves":28,"colors":6,"layout":[".........",".........",".........","#.......#","#VTVTVTV#","#TTTTTTT#","TVTVT.T.T",".T.T.T.T.","T.T.T.T.T"],"goals":[{"type":"vase","count":6},{"type":"carpet","count":24}],"hard":true}
 ]

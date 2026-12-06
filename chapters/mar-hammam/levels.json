@@ -34,5 +34,9 @@
   {"id":1233,"moves":26,"colors":6,"layout":["#.......#",".........","...DDD...",".VVDDDVV.",".V.DDD.V.","...DDD...",".........",".........","#.......#"],"goals":[{"type":"crate","count":12},{"type":"vase","count":6}]},
   {"id":1234,"moves":32,"colors":6,"layout":["#.......#",".........",".VV#V#VV.","LVTTTTT.L","..T...T..","L.T...T.L","..TTTTT..",".L.....L.","...LLL..."],"goals":[{"type":"vase","count":6},{"type":"carpet","count":14},{"type":"cage","count":9}]},
   {"id":1235,"moves":19,"colors":5,"layout":["##.....##","#.......#",".........","LLLLLLLLL",".........",".........","#.......#","##.....##"],"goals":[{"type":"cage","count":9},{"type":"color","color":1,"count":25}]},
-  {"id":1236,"moves":12,"colors":5,"layout":["##.....##","#.......#","..V...V..","...V.V...","....V....",".....V...",".........","#.......#"],"goals":[{"type":"vase","count":6}]}
+  {"id":1236,"moves":12,"colors":5,"layout":["##.....##","#.......#","..V...V..","...V.V...","....V....",".....V...",".........","#.......#"],"goals":[{"type":"vase","count":6}]},
+  {"id":1237,"moves":17,"colors":6,"layout":[".........",".........","..C...C..","..TTTTT..","..T.C.T..","..TC.CT..",".MMMMMT..",".C.....C.","C.......C"],"goals":[{"type":"crate","count":9},{"type":"moss","count":5},{"type":"carpet","count":10}],"time":70},
+  {"id":1238,"moves":16,"colors":5,"layout":["........","...##...","...DDD..","...DDD..","...DDD..","...DDD..","........","...##...","..#..#.."],"goals":[{"type":"crate","count":12}]},
+  {"id":1239,"moves":14,"colors":5,"layout":["#.......#",".T..T..T.","TT.....TT",".T.T.T.T.","T.T...T.T",".IIIIIII.",".IIIIIII.","#II....T#"],"goals":[{"type":"ice","count":16},{"type":"carpet","count":16}]},
+  {"id":1240,"moves":23,"colors":6,"layout":[".K.....K.",".........",".TTTTTTT.",".T.T.T.T.",".T.....T.",".T.....T.",".T.....T.",".TTTTTTT.","........."],"goals":[{"type":"carpet","count":24},{"type":"suitcase","count":2}],"hard":true}
 ]

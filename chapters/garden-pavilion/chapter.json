@@ -1,0 +1,43 @@
+{
+  "id": "garden-pavilion",
+  "title": "Der Pavillon",
+  "intro": "Im Pavillon gab es früher Musik am Sonntag.",
+  "outro": "Musik im Grünen! Jetzt die Orangerie.",
+  "tasks": [
+    {
+      "id": "pavilion",
+      "title": "Pavillon",
+      "cost": 10
+    },
+    {
+      "id": "chairs",
+      "title": "Stühle",
+      "cost": 3
+    },
+    {
+      "id": "band",
+      "title": "Musikanten",
+      "cost": 7
+    },
+    {
+      "id": "bunting",
+      "title": "Wimpel",
+      "cost": 3
+    },
+    {
+      "id": "table",
+      "title": "Limonadentisch",
+      "cost": 7
+    },
+    {
+      "id": "flowers",
+      "title": "Blumenkübel",
+      "cost": 3
+    },
+    {
+      "id": "lamps",
+      "title": "Laternen",
+      "cost": 3
+    }
+  ]
+}

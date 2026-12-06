@@ -1,0 +1,53 @@
+{
+  "id": "garden-rose",
+  "title": "Der Rosengarten",
+  "intro": "Willkommen zu Hause, mein Kind! Die Gäste wünschen sich einen Garten. Fangen wir mit Rosen an!",
+  "outro": "Der Duft! Genau wie früher. Weiter zum Pavillon.",
+  "tasks": [
+    {
+      "id": "roses",
+      "title": "Rosenbeete",
+      "cost": 10
+    },
+    {
+      "id": "arch",
+      "title": "Rosenbogen",
+      "cost": 7
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 3
+    },
+    {
+      "id": "fountain",
+      "title": "Brunnen",
+      "cost": 7
+    },
+    {
+      "id": "statue",
+      "title": "Statue",
+      "cost": 3
+    },
+    {
+      "id": "lanterns",
+      "title": "Laternen",
+      "cost": 3
+    },
+    {
+      "id": "cart",
+      "title": "Gartenkarren",
+      "cost": 3
+    }
+  ],
+  "story": [
+    {
+      "img": "story1.jpg",
+      "text": "Endlich wieder zu Hause!"
+    },
+    {
+      "img": "story2.jpg",
+      "text": "Die Gäste wünschen sich einen Garten."
+    }
+  ]
+}

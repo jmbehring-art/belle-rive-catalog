@@ -1,0 +1,44 @@
+{
+  "id": "garden-tennis",
+  "title": "Der Tennisplatz",
+  "intro": "Tennis ist der letzte Schrei! Die Gäste wollen spielen.",
+  "outro": "Der Garten ist fertig! Das Belle Rive war nie schöner. Ich bin unendlich stolz auf dich. Und weißt du was? Am Rhein gibt es da ein Schloss …",
+  "tasks": [
+    {
+      "id": "court",
+      "title": "Tennisplatz",
+      "cost": 10
+    },
+    {
+      "id": "net",
+      "title": "Netz",
+      "cost": 7
+    },
+    {
+      "id": "umpire",
+      "title": "Schiedsrichterstuhl",
+      "cost": 3
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 3
+    },
+    {
+      "id": "pavilion",
+      "title": "Clubhaus",
+      "cost": 7
+    },
+    {
+      "id": "balls",
+      "title": "Ballkorb",
+      "cost": 3
+    },
+    {
+      "id": "drinks",
+      "title": "Getränke",
+      "cost": 3
+    }
+  ],
+  "exterior": "hotels/bellerive/garden.jpg"
+}

@@ -7,37 +7,37 @@
     {
       "id": "tajines",
       "title": "Tajines",
-      "cost": 3
+      "cost": 9
     },
     {
       "id": "spices",
       "title": "Gewürze",
-      "cost": 2
+      "cost": 6
     },
     {
       "id": "table",
       "title": "Arbeitstisch",
-      "cost": 2
+      "cost": 6
     },
     {
       "id": "copper",
       "title": "Kupfertöpfe",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "shelf",
       "title": "Regal",
-      "cost": 2
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "sacks",
       "title": "Säcke",
-      "cost": 1
+      "cost": 3
     }
   ],
   "tiles": "skins/yasmina/tiles/"

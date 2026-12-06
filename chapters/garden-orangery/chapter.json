@@ -1,0 +1,43 @@
+{
+  "id": "garden-orangery",
+  "title": "Die Orangerie",
+  "intro": "Onkel Henri liebte seine Zitronen und Orangen.",
+  "outro": "Wie ein Stück Süden unter Glas! Jetzt nur noch der Tennisplatz.",
+  "tasks": [
+    {
+      "id": "trees",
+      "title": "Orangenbäume",
+      "cost": 11
+    },
+    {
+      "id": "table",
+      "title": "Teetisch",
+      "cost": 7
+    },
+    {
+      "id": "chairs",
+      "title": "Korbstühle",
+      "cost": 4
+    },
+    {
+      "id": "plants",
+      "title": "Pflanzen",
+      "cost": 4
+    },
+    {
+      "id": "fountain",
+      "title": "Wandbrunnen",
+      "cost": 4
+    },
+    {
+      "id": "cart",
+      "title": "Gießkannen",
+      "cost": 4
+    },
+    {
+      "id": "birdcage",
+      "title": "Vogelkäfig",
+      "cost": 4
+    }
+  ]
+}

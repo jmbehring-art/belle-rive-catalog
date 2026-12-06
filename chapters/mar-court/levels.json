@@ -33,5 +33,10 @@
   {"id":1152,"moves":17,"colors":5,"layout":[".........",".........","CCCCCCCCC","...LLL...","...LLL...","...LLL...","...L.....","........."],"goals":[{"type":"crate","count":9},{"type":"cage","count":10}]},
   {"id":1153,"moves":16,"colors":5,"layout":["##.....##","#..L.L..#",".........",".........",".........","L.......L",".........","#L.....L#","##.L.L.##"],"goals":[{"type":"cage","count":8},{"type":"color","color":2,"count":25}]},
   {"id":1154,"moves":25,"colors":5,"layout":[".........",".........",".#L...L#.","...L.L...","#.J.J.J.#",".J.J.J.J.","#.J.J.J.#",".J.J...L.","L..#.#..L"],"goals":[{"type":"ice","count":24},{"type":"cage","count":7}]},
-  {"id":1155,"moves":15,"colors":6,"layout":[".KK.K..K.",".........","..G...G..","#..G.G..#","#...G...#","#....G..#",".........","........."],"goals":[{"type":"suitcase","count":4},{"type":"gift","count":6}]}
+  {"id":1155,"moves":15,"colors":6,"layout":[".KK.K..K.",".........","..G...G..","#..G.G..#","#...G...#","#....G..#",".........","........."],"goals":[{"type":"suitcase","count":4},{"type":"gift","count":6}]},
+  {"id":1156,"moves":19,"colors":5,"layout":[".........",".#.....#.","..#...#..","..TTTTT..","..T...T..","..T...T..",".VV#V#VV.",".V.....T.",".T.....T."],"goals":[{"type":"vase","count":6},{"type":"carpet","count":12}]},
+  {"id":1157,"moves":12,"colors":5,"layout":[".........",".........","...III...","...III...","L.LILIL.L",".L.LIL.L.","L..III...","...III...","........."],"goals":[{"type":"ice","count":15},{"type":"cage","count":10}]},
+  {"id":1158,"moves":36,"colors":5,"layout":[".KK###.K.","....#....","TTTTTTTTT","..WTTTW..",".LLLTLLL.",".LWTWTWL.",".L.TTT.L.","...TWT...","....W...."],"goals":[{"type":"vase","count":7},{"type":"carpet","count":20},{"type":"suitcase","count":3},{"type":"cage","count":10}]},
+  {"id":1159,"moves":12,"colors":5,"layout":["#K.....K#",".........",".T.TTT.T.","...TTT...",".VTTTTTV.",".VVTTTVV.",".GTTTTTG.",".GGTTTGG.","#.......#"],"goals":[{"type":"vase","count":6},{"type":"carpet","count":24},{"type":"suitcase","count":2},{"type":"gift","count":6}]},
+  {"id":1160,"moves":21,"colors":6,"layout":["##....##","#I....I#","II....II","II....II","........","........",".LLLLLL.","#LLLL..#","##....##"],"goals":[{"type":"ice","count":10},{"type":"cage","count":10}],"hard":true}
 ]

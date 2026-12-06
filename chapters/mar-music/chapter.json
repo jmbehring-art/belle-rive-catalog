@@ -7,37 +7,37 @@
     {
       "id": "instruments",
       "title": "Instrumente",
-      "cost": 3
+      "cost": 9
     },
     {
       "id": "divan",
       "title": "Diwan",
-      "cost": 2
+      "cost": 6
     },
     {
       "id": "lamps",
       "title": "Laternen",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "curtains",
       "title": "Vorhänge",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "gramophone",
       "title": "Grammophon",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "table",
       "title": "Tisch",
-      "cost": 2
+      "cost": 6
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 2
+      "cost": 6
     }
   ],
   "tiles": "skins/yasmina/tiles/"

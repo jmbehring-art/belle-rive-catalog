@@ -1,0 +1,44 @@
+{
+  "id": "wie-music",
+  "title": "Das Musikzimmer",
+  "intro": "Hier hat angeblich ein berühmter Walzerkönig komponiert!",
+  "outro": "Was für ein Klang! Fehlt nur noch der Dachgarten.",
+  "tasks": [
+    {
+      "id": "piano",
+      "title": "Flügel",
+      "cost": 10
+    },
+    {
+      "id": "harp",
+      "title": "Harfe",
+      "cost": 7
+    },
+    {
+      "id": "stands",
+      "title": "Notenständer",
+      "cost": 3
+    },
+    {
+      "id": "sofa",
+      "title": "Sofa",
+      "cost": 7
+    },
+    {
+      "id": "busts",
+      "title": "Büsten",
+      "cost": 3
+    },
+    {
+      "id": "lamp",
+      "title": "Leuchter",
+      "cost": 3
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 3
+    }
+  ],
+  "tiles": "skins/melange/tiles/"
+}

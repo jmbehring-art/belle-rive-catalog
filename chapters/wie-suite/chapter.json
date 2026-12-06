@@ -1,0 +1,44 @@
+{
+  "id": "wie-suite",
+  "title": "Die Kaisersuite",
+  "intro": "Die Kaisersuite – ganz in Gold und Seide.",
+  "outro": "Eines Kaisers würdig! Jetzt das Musikzimmer.",
+  "tasks": [
+    {
+      "id": "bed",
+      "title": "Himmelbett",
+      "cost": 10
+    },
+    {
+      "id": "wardrobe",
+      "title": "Schrank",
+      "cost": 7
+    },
+    {
+      "id": "desk",
+      "title": "Sekretär",
+      "cost": 3
+    },
+    {
+      "id": "sofa",
+      "title": "Chaiselongue",
+      "cost": 7
+    },
+    {
+      "id": "chandelier",
+      "title": "Leuchter",
+      "cost": 3
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 3
+    },
+    {
+      "id": "stove",
+      "title": "Kachelofen",
+      "cost": 3
+    }
+  ],
+  "tiles": "skins/melange/tiles/"
+}

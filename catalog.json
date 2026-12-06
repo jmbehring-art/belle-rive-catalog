@@ -146,10 +146,10 @@
     {
       "id": "alp-terrace",
       "title": "Die Sonnenterrasse",
-      "version": 5,
+      "version": 6,
       "minApp": "0.10.0",
       "hotel": "edelweiss",
-      "hash": "09d2a9b10406c876",
+      "hash": "b2760d44895b01d0",
       "first": 441,
       "last": 480
     },
@@ -316,102 +316,202 @@
     {
       "id": "mar-court",
       "title": "Der Innenhof",
-      "version": 1,
+      "version": 2,
       "minApp": "0.14.0",
       "hotel": "yasmina",
-      "hash": "bf2eaba651f88e3a",
+      "hash": "5fb3b8c5a451bc63",
       "first": 1121,
-      "last": 1155
+      "last": 1160
     },
     {
       "id": "mar-salon",
       "title": "Der Teesalon",
-      "version": 1,
+      "version": 2,
       "minApp": "0.14.0",
       "hotel": "yasmina",
-      "hash": "7e6029763ffed64a",
+      "hash": "3cc2babd4902a663",
       "first": 1161,
-      "last": 1194
+      "last": 1200
     },
     {
       "id": "mar-hammam",
       "title": "Das Hammam",
-      "version": 1,
+      "version": 2,
       "minApp": "0.14.0",
       "hotel": "yasmina",
-      "hash": "a60822d3e54b2cc0",
+      "hash": "3e5eb3ba22923025",
       "first": 1201,
-      "last": 1236
+      "last": 1240
     },
     {
       "id": "mar-roof",
       "title": "Die Dachterrasse",
-      "version": 1,
+      "version": 2,
       "minApp": "0.14.0",
       "hotel": "yasmina",
-      "hash": "16d247001dc9153c",
+      "hash": "fdab226a33fc8273",
       "first": 1241,
-      "last": 1265
+      "last": 1280
     },
     {
       "id": "mar-kitchen",
       "title": "Die Küche",
-      "version": 1,
+      "version": 2,
       "minApp": "0.14.0",
       "hotel": "yasmina",
-      "hash": "df9581abc97e8a89",
+      "hash": "b67aab49197ca859",
       "first": 1281,
-      "last": 1307
+      "last": 1320
     },
     {
       "id": "mar-suite",
       "title": "Die Sultanssuite",
-      "version": 1,
+      "version": 2,
       "minApp": "0.14.0",
       "hotel": "yasmina",
-      "hash": "1dcd7bdc879cf04f",
+      "hash": "353a733faa58b179",
       "first": 1321,
-      "last": 1356
+      "last": 1360
     },
     {
       "id": "mar-music",
       "title": "Der Musiksalon",
-      "version": 1,
+      "version": 2,
       "minApp": "0.14.0",
       "hotel": "yasmina",
-      "hash": "af48d15f15e8bb6d",
+      "hash": "0ef667bac24c2a7b",
       "first": 1361,
-      "last": 1390
+      "last": 1400
     },
     {
       "id": "mar-garden",
       "title": "Der Orangengarten",
-      "version": 1,
+      "version": 2,
       "minApp": "0.14.0",
       "hotel": "yasmina",
-      "hash": "cae25722108e7c0e",
+      "hash": "a584df2565ec20c4",
       "first": 1401,
-      "last": 1439
+      "last": 1440
     },
     {
       "id": "wie-hall",
       "title": "Die Marmorhalle",
-      "version": 1,
+      "version": 2,
       "minApp": "0.14.0",
       "hotel": "melange",
-      "hash": "30a455c950b0d911",
+      "hash": "e0a69a342d047fcd",
       "first": 1441,
-      "last": 1479
+      "last": 1480
     },
     {
       "id": "wie-cafe",
       "title": "Das Kaffeehaus",
+      "version": 2,
+      "minApp": "0.14.0",
+      "hotel": "melange",
+      "hash": "bc847c425bc3d2d6",
+      "first": 1481,
+      "last": 1520
+    },
+    {
+      "id": "wie-ballroom",
+      "title": "Der Walzersaal",
       "version": 1,
       "minApp": "0.14.0",
       "hotel": "melange",
-      "hash": "b9befefc237cfe9f",
-      "first": 1481,
-      "last": 1516
+      "hash": "706a7e6985806eb3",
+      "first": 1521,
+      "last": 1560
+    },
+    {
+      "id": "wie-patisserie",
+      "title": "Die Konditorei",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "melange",
+      "hash": "7606cd530d99ca95",
+      "first": 1561,
+      "last": 1600
+    },
+    {
+      "id": "wie-theater",
+      "title": "Der Theatersalon",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "melange",
+      "hash": "6a4daf718a961aab",
+      "first": 1601,
+      "last": 1640
+    },
+    {
+      "id": "wie-suite",
+      "title": "Die Kaisersuite",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "melange",
+      "hash": "43d7617a8d41eb2c",
+      "first": 1641,
+      "last": 1680
+    },
+    {
+      "id": "wie-music",
+      "title": "Das Musikzimmer",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "melange",
+      "hash": "7be108899a0c4ec7",
+      "first": 1681,
+      "last": 1720
+    },
+    {
+      "id": "wie-roof",
+      "title": "Der Dachgarten",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "melange",
+      "hash": "2dcc4f576d6e35bc",
+      "first": 1721,
+      "last": 1760
+    },
+    {
+      "id": "garden-rose",
+      "title": "Der Rosengarten",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "bellerive",
+      "hash": "1c74b0536d57da64",
+      "first": 1761,
+      "last": 1800
+    },
+    {
+      "id": "garden-pavilion",
+      "title": "Der Pavillon",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "bellerive",
+      "hash": "54d69a1939f1faca",
+      "first": 1801,
+      "last": 1840
+    },
+    {
+      "id": "garden-orangery",
+      "title": "Die Orangerie",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "bellerive",
+      "hash": "bab249bf62517d4a",
+      "first": 1841,
+      "last": 1880
+    },
+    {
+      "id": "garden-tennis",
+      "title": "Der Tennisplatz",
+      "version": 1,
+      "minApp": "0.14.0",
+      "hotel": "bellerive",
+      "hash": "381f1f5ef4366f6e",
+      "first": 1881,
+      "last": 1920
     }
   ]
 }

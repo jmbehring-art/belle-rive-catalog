@@ -7,37 +7,37 @@
     {
       "id": "sofas",
       "title": "Diwane",
-      "cost": 3
+      "cost": 9
     },
     {
       "id": "tea",
       "title": "Teeservice",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 2
+      "cost": 6
     },
     {
       "id": "table",
       "title": "Tisch",
-      "cost": 2
+      "cost": 6
     },
     {
       "id": "pouffes",
       "title": "Sitzkissen",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "screen",
       "title": "Paravent",
-      "cost": 2
+      "cost": 6
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 1
+      "cost": 3
     }
   ],
   "tiles": "skins/yasmina/tiles/"

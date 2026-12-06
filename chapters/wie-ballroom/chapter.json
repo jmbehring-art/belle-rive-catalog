@@ -7,37 +7,37 @@
     {
       "id": "floor",
       "title": "Parkett",
-      "cost": 2
+      "cost": 6
     },
     {
       "id": "chandeliers",
       "title": "Kronleuchter",
-      "cost": 3
+      "cost": 9
     },
     {
       "id": "orchestra",
       "title": "Orchester",
-      "cost": 2
+      "cost": 6
     },
     {
       "id": "chairs",
       "title": "Stühle",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "curtains",
       "title": "Vorhänge",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "flowers",
       "title": "Blumen",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "buffet",
       "title": "Buffet",
-      "cost": 2
+      "cost": 6
     }
   ],
   "tiles": "skins/melange/tiles/"

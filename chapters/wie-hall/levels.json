@@ -37,5 +37,6 @@
   {"id":1476,"moves":17,"colors":6,"layout":["##K.K.##","#.V..V.#","...MMM..","..GMMG..","..G..G..","..G..G..",".V.VV.V.","........","#......#"],"goals":[{"type":"moss","count":5},{"type":"vase","count":6},{"type":"suitcase","count":2},{"type":"gift","count":6}]},
   {"id":1477,"moves":12,"colors":5,"layout":["...###...","VVVV#VV..",".........",".........","GGGGGG...",".........","..CC.CC..","..CC.CC..","..CC.CC.."],"goals":[{"type":"crate","count":12},{"type":"vase","count":6},{"type":"gift","count":6}],"time":52},
   {"id":1478,"moves":13,"colors":6,"layout":["#.......#",".........",".........",".........",".........",".VVVVVV..",".........","#.......#"],"goals":[{"type":"vase","count":6}]},
-  {"id":1479,"moves":19,"colors":6,"layout":["........","........","..G..G..","...GG...","...##...","..G..G..","........","........","........"],"goals":[{"type":"gift","count":6},{"type":"color","color":1,"count":35}]}
+  {"id":1479,"moves":19,"colors":6,"layout":["........","........","..G..G..","...GG...","...##...","..G..G..","........","........","........"],"goals":[{"type":"gift","count":6},{"type":"color","color":1,"count":35}]},
+  {"id":1480,"moves":21,"colors":6,"layout":[".........",".........","TTT...TTT","TT.T.T.TT","TT..#..TT","TT.T.T.TT","..T...T..","........."],"goals":[{"type":"carpet","count":24},{"type":"color","color":4,"count":30}],"hard":true}
 ]

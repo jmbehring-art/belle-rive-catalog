@@ -7,37 +7,37 @@
     {
       "id": "trees",
       "title": "Orangenbäume",
-      "cost": 3
+      "cost": 10
     },
     {
       "id": "channel",
       "title": "Wasserlauf",
-      "cost": 2
+      "cost": 7
     },
     {
       "id": "pavilion",
       "title": "Pavillon",
-      "cost": 2
+      "cost": 7
     },
     {
       "id": "roses",
       "title": "Rosenbeet",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "birds",
       "title": "Vogelkäfig",
-      "cost": 1
+      "cost": 3
     },
     {
       "id": "lanterns",
       "title": "Laternen",
-      "cost": 1
+      "cost": 3
     }
   ],
   "tiles": "skins/yasmina/tiles/"

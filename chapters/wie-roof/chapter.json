@@ -1,0 +1,44 @@
+{
+  "id": "wie-roof",
+  "title": "Der Dachgarten",
+  "intro": "Vom Dach sieht man den Dom und das Riesenrad.",
+  "outro": "Das Grand Hotel Melange glänzt! Trude tanzt vor Freude. Und jetzt … wird es Zeit, nach Hause zu kommen.",
+  "tasks": [
+    {
+      "id": "pergola",
+      "title": "Pergola",
+      "cost": 10
+    },
+    {
+      "id": "tables",
+      "title": "Tisch",
+      "cost": 7
+    },
+    {
+      "id": "lights",
+      "title": "Lichterkette",
+      "cost": 3
+    },
+    {
+      "id": "plants",
+      "title": "Blumenkübel",
+      "cost": 3
+    },
+    {
+      "id": "telescope",
+      "title": "Fernrohr",
+      "cost": 3
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 7
+    },
+    {
+      "id": "fountain",
+      "title": "Brunnen",
+      "cost": 3
+    }
+  ],
+  "tiles": "skins/melange/tiles/"
+}
