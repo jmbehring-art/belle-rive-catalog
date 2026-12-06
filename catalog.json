@@ -278,10 +278,10 @@
     {
       "id": "ven-garden",
       "title": "Der Innenhof",
-      "version": 2,
+      "version": 3,
       "minApp": "0.14.0",
       "hotel": "aurora",
-      "hash": "4275024cf39b3abd",
+      "hash": "9ec606c5d5460f3c",
       "first": 921,
       "last": 960
     },
