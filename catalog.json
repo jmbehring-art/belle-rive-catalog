@@ -248,10 +248,10 @@
     {
       "id": "ven-boat",
       "title": "Die Gondelgarage",
-      "version": 2,
+      "version": 3,
       "minApp": "0.14.0",
       "hotel": "aurora",
-      "hash": "8f72d137554ba5a5",
+      "hash": "1ca374ce2035f33f",
       "first": 801,
       "last": 840
     },
