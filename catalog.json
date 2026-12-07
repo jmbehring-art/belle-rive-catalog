@@ -308,10 +308,10 @@
     {
       "id": "east-boat",
       "title": "Das Bootshaus",
-      "version": 1,
+      "version": 2,
       "minApp": "0.14.0",
       "hotel": "bellerive-east",
-      "hash": "a981b23afa67fd50",
+      "hash": "76f8fdaf2dc00007",
       "first": 1041,
       "last": 1080
     },
