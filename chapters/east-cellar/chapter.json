@@ -7,37 +7,120 @@
     {
       "id": "racks",
       "title": "Weinregale",
-      "cost": 10
+      "cost": 10,
+      "art": [
+        {
+          "img": "racks.png",
+          "x": 0.12,
+          "y": 0.9,
+          "w": 0.24,
+          "h": 0.5,
+          "anchor": "bottom",
+          "z": 3
+        },
+        {
+          "img": "racks.png",
+          "x": 0.88,
+          "y": 0.9,
+          "w": 0.24,
+          "h": 0.5,
+          "anchor": "bottom",
+          "z": 3,
+          "flip": true
+        }
+      ]
     },
     {
       "id": "barrels",
       "title": "Fässer",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "barrels.png",
+          "x": 0.5,
+          "y": 0.75,
+          "w": 0.34,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "table",
       "title": "Probiertisch",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "table.png",
+          "x": 0.5,
+          "y": 0.96,
+          "w": 0.34,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "chandelier",
       "title": "Leuchter",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "chandelier.png",
+          "x": 0.5,
+          "y": 0.34,
+          "w": 0.26,
+          "anchor": "top",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "chairs",
       "title": "Stühle",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "chairs.png",
+          "x": 0.5,
+          "y": 0.88,
+          "w": 0.36,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "rug.png",
+          "x": 0.5,
+          "y": 0.98,
+          "w": 0.68,
+          "h": 0.13,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "lamp",
       "title": "Laterne",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "lamp.png",
+          "x": 0.82,
+          "y": 0.995,
+          "w": 0.17,
+          "anchor": "bottom",
+          "z": 6
+        }
+      ]
     }
-  ]
+  ],
+  "room": "room.jpg"
 }

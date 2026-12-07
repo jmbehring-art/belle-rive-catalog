@@ -298,10 +298,10 @@
     {
       "id": "east-cellar",
       "title": "Der Weinkeller",
-      "version": 1,
+      "version": 2,
       "minApp": "0.14.0",
       "hotel": "bellerive-east",
-      "hash": "c38ca9189283fcec",
+      "hash": "de8f42dc22c437f8",
       "first": 1001,
       "last": 1040
     },
