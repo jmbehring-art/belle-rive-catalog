@@ -7,37 +7,116 @@
     {
       "id": "fountain",
       "title": "Brunnen",
-      "cost": 10
+      "cost": 10,
+      "art": [
+        {
+          "img": "fountain.png",
+          "x": 0.5,
+          "y": 0.88,
+          "w": 0.4,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "lanterns",
       "title": "Laternen",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "lanterns.png",
+          "x": 0.29,
+          "y": 0.44,
+          "w": 0.07,
+          "anchor": "top",
+          "z": 2
+        },
+        {
+          "img": "lanterns.png",
+          "x": 0.71,
+          "y": 0.44,
+          "w": 0.07,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "cushions",
       "title": "Sitzecke",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "cushions.png",
+          "x": 0.5,
+          "y": 0.69,
+          "w": 0.32,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "plants",
       "title": "Orangenbäumchen",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "plants.png",
+          "x": 0.12,
+          "y": 0.84,
+          "w": 0.26,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "rug.png",
+          "x": 0.5,
+          "y": 1.0,
+          "w": 0.66,
+          "h": 0.11,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "table",
       "title": "Teetisch",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "table.png",
+          "x": 0.5,
+          "y": 0.99,
+          "w": 0.26,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "roses",
       "title": "Rosen",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "roses.png",
+          "x": 0.88,
+          "y": 0.84,
+          "w": 0.2,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     }
   ],
   "story": [
@@ -62,5 +141,6 @@
     "Minzblätter",
     "Amethyste",
     "Orangenherzen"
-  ]
+  ],
+  "room": "room.jpg"
 }
