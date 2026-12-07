@@ -9,9 +9,8 @@
   "goals": [{ "type": "color", "color": 0, "count": 20 }],
   "tutorial": [
     { "text": "Willkommen im Belle Rive! Schiebe die Rose nach oben – dann liegen drei Rosen in einer Reihe.", "swap": [3, 1, 3, 0] },
-    { "text": "Prima! Drei gleiche Steine verschwinden. Die Rosen fliegen nach oben zu deinem Ziel – sammle 20 Stück." },
-    { "text": "Jetzt unten: Schiebe die Rose nach unten. Vier in einer Reihe ergeben eine Rakete!", "swap": [2, 5, 2, 6] },
+    { "text": "Prima! Die Rosen fliegen nach oben zu deinem Ziel. Jetzt unten: Schiebe die Rose nach unten – vier in einer Reihe ergeben eine Rakete!", "swap": [2, 5, 2, 6] },
     { "text": "Eine Rakete! Tippe sie an – sie räumt eine ganze Spalte.", "tap": [2, 6] },
-    { "text": "Super! Sammle jetzt die restlichen Rosen. Unten siehst du, wie viele Züge du noch hast." }
+    { "text": "Super! Sammle jetzt die restlichen Rosen – oben rechts siehst du deine Züge." }
   ]
 }
