@@ -328,10 +328,10 @@
     {
       "id": "mar-court",
       "title": "Der Innenhof",
-      "version": 2,
+      "version": 3,
       "minApp": "0.14.0",
       "hotel": "yasmina",
-      "hash": "5fb3b8c5a451bc63",
+      "hash": "de9e77e349a99b57",
       "first": 1121,
       "last": 1160
     },
