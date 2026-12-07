@@ -273,5 +273,11 @@
       "booster": "prism"
     }
   ],
-  "fxSpeed": 0.5
+  "fxSpeed": 0.5,
+  "rush": {
+    "seconds": 90,
+    "perDay": 5,
+    "tilesPerCoin": 4,
+    "maxCoins": 80
+  }
 }
