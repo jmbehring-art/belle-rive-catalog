@@ -318,10 +318,10 @@
     {
       "id": "east-salon",
       "title": "Der Spielsalon",
-      "version": 3,
+      "version": 4,
       "minApp": "0.14.0",
       "hotel": "bellerive-east",
-      "hash": "af14a9d6a8b8c8b5",
+      "hash": "adb18535f3ddbee8",
       "first": 1081,
       "last": 1120
     },
