@@ -54,5 +54,13 @@
       "text": "Das Riad Yasmina – verborgen hinter einer schlichten Tür."
     }
   ],
-  "tiles": "skins/yasmina/tiles/"
+  "tiles": "skins/yasmina/tiles/",
+  "tileNames": [
+    "Granatäpfel",
+    "Kacheln",
+    "Laternen",
+    "Minzblätter",
+    "Amethyste",
+    "Orangenherzen"
+  ]
 }

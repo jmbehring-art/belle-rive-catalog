@@ -40,5 +40,13 @@
       "cost": 3
     }
   ],
-  "tiles": "skins/yasmina/tiles/"
+  "tiles": "skins/yasmina/tiles/",
+  "tileNames": [
+    "Granatäpfel",
+    "Kacheln",
+    "Laternen",
+    "Minzblätter",
+    "Amethyste",
+    "Orangenherzen"
+  ]
 }
