@@ -338,10 +338,10 @@
     {
       "id": "mar-salon",
       "title": "Der Teesalon",
-      "version": 3,
+      "version": 4,
       "minApp": "0.14.0",
       "hotel": "yasmina",
-      "hash": "5a4087b96c09ad33",
+      "hash": "39d81b2bdbe933e1",
       "first": 1161,
       "last": 1200
     },

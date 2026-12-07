@@ -7,37 +7,108 @@
     {
       "id": "sofas",
       "title": "Diwane",
-      "cost": 9
+      "cost": 9,
+      "art": [
+        {
+          "img": "sofas.png",
+          "x": 0.5,
+          "y": 0.86,
+          "w": 0.56,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "tea",
       "title": "Teeservice",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "tea.png",
+          "x": 0.5,
+          "y": 0.81,
+          "w": 0.22,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "lamp.png",
+          "x": 0.5,
+          "y": 0.14,
+          "w": 0.24,
+          "anchor": "top",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "table",
       "title": "Tisch",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "table.png",
+          "x": 0.5,
+          "y": 0.9,
+          "w": 0.32,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "pouffes",
       "title": "Sitzkissen",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "pouffes.png",
+          "x": 0.83,
+          "y": 0.995,
+          "w": 0.3,
+          "anchor": "bottom",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "screen",
       "title": "Paravent",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "screen.png",
+          "x": 0.13,
+          "y": 0.95,
+          "w": 0.3,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "rug.png",
+          "x": 0.5,
+          "y": 0.98,
+          "w": 0.72,
+          "h": 0.14,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     }
   ],
   "tiles": "skins/yasmina/tiles/",
@@ -48,5 +119,6 @@
     "Minzblätter",
     "Amethyste",
     "Orangenherzen"
-  ]
+  ],
+  "room": "room.jpg"
 }
