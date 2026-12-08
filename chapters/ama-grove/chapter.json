@@ -1,0 +1,52 @@
+{
+  "id": "ama-grove",
+  "title": "Der Zitronenhain",
+  "intro": "Die Zitronenbäume müssen gerettet werden!",
+  "outro": "Was für ein Duft! Weiter zur kleinen Bucht.",
+  "tasks": [
+    {
+      "id": "trees",
+      "title": "Zitronenbäume",
+      "cost": 5
+    },
+    {
+      "id": "ladder",
+      "title": "Leiter",
+      "cost": 5
+    },
+    {
+      "id": "cart",
+      "title": "Karren",
+      "cost": 5
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 5
+    },
+    {
+      "id": "well",
+      "title": "Brunnen",
+      "cost": 5
+    },
+    {
+      "id": "scarecrow",
+      "title": "Vogelscheuche",
+      "cost": 5
+    },
+    {
+      "id": "baskets",
+      "title": "Körbe",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/bellavista/tiles/",
+  "tileNames": [
+    "Tomaten",
+    "Majolika",
+    "Zitronensterne",
+    "Basilikum",
+    "Lavendel",
+    "Orangenherzen"
+  ]
+}

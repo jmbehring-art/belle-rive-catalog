@@ -1,0 +1,43 @@
+{
+  "id": "sta-garage",
+  "title": "Die Automobilgarage",
+  "intro": "Für Ausflüge stehen hier die Automobile bereit.",
+  "outro": "Der Bahnhof ist fertig! Gute Fahrt, mein Kind!",
+  "tasks": [
+    {
+      "id": "car",
+      "title": "Automobil",
+      "cost": 5
+    },
+    {
+      "id": "pump",
+      "title": "Zapfsäule",
+      "cost": 5
+    },
+    {
+      "id": "tools",
+      "title": "Werkzeug",
+      "cost": 5
+    },
+    {
+      "id": "tyres",
+      "title": "Reifen",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 5
+    },
+    {
+      "id": "bike",
+      "title": "Fahrrad",
+      "cost": 5
+    },
+    {
+      "id": "can",
+      "title": "Kanister",
+      "cost": 5
+    }
+  ]
+}

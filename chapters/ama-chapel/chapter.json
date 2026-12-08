@@ -1,0 +1,52 @@
+{
+  "id": "ama-chapel",
+  "title": "Die Felsenkapelle",
+  "intro": "Hier sollen sich Paare das Jawort geben.",
+  "outro": "Wie romantisch! Weiter in den Musiksalon.",
+  "tasks": [
+    {
+      "id": "bell",
+      "title": "Glocke",
+      "cost": 5
+    },
+    {
+      "id": "arch",
+      "title": "Blumenbogen",
+      "cost": 5
+    },
+    {
+      "id": "benches",
+      "title": "Bänke",
+      "cost": 5
+    },
+    {
+      "id": "candles",
+      "title": "Kerzen",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Blumen",
+      "cost": 5
+    },
+    {
+      "id": "mosaic",
+      "title": "Mosaik",
+      "cost": 5
+    },
+    {
+      "id": "doves",
+      "title": "Tauben",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/bellavista/tiles/",
+  "tileNames": [
+    "Tomaten",
+    "Majolika",
+    "Zitronensterne",
+    "Basilikum",
+    "Lavendel",
+    "Orangenherzen"
+  ]
+}

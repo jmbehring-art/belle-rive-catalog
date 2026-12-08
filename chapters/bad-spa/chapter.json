@@ -1,0 +1,43 @@
+{
+  "id": "bad-spa",
+  "title": "Der Ruheraum",
+  "intro": "Nach dem Baden ruhen sich die Gäste hier aus.",
+  "outro": "Das Badehaus ist fertig! Das wird ein Sommer, mein Kind!",
+  "tasks": [
+    {
+      "id": "loungers",
+      "title": "Liegen",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Pflanzen",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Teetisch",
+      "cost": 5
+    },
+    {
+      "id": "screen",
+      "title": "Paravent",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Matte",
+      "cost": 5
+    },
+    {
+      "id": "shell",
+      "title": "Muscheldeko",
+      "cost": 5
+    }
+  ]
+}

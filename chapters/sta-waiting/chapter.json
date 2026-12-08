@@ -1,0 +1,43 @@
+{
+  "id": "sta-waiting",
+  "title": "Der Wartesaal",
+  "intro": "Im Wartesaal gibt es Tee und Zeitungen.",
+  "outro": "Gemütlich! Weiter zum Bahnsteig.",
+  "tasks": [
+    {
+      "id": "armchairs",
+      "title": "Sessel",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Teetisch",
+      "cost": 5
+    },
+    {
+      "id": "stove",
+      "title": "Ofen",
+      "cost": 5
+    },
+    {
+      "id": "chandelier",
+      "title": "Leuchter",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Farn",
+      "cost": 5
+    },
+    {
+      "id": "rack",
+      "title": "Gepäckablage",
+      "cost": 5
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "par-fashion",
+  "title": "Die Modesuite",
+  "intro": "Hier sollen die Modeschöpfer ihre Kleider zeigen.",
+  "outro": "Très chic! Weiter in den Dachgarten.",
+  "tasks": [
+    {
+      "id": "mannequin",
+      "title": "Schneiderpuppe",
+      "cost": 5
+    },
+    {
+      "id": "mirror",
+      "title": "Spiegel",
+      "cost": 5
+    },
+    {
+      "id": "sofa",
+      "title": "Sofa",
+      "cost": 5
+    },
+    {
+      "id": "rack",
+      "title": "Kleiderstange",
+      "cost": 5
+    },
+    {
+      "id": "boxes",
+      "title": "Hutschachteln",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Nähtisch",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/lumiere/tiles/",
+  "tileNames": [
+    "Macarons",
+    "Metrofliesen",
+    "Sternbroschen",
+    "Türmchen",
+    "Flakons",
+    "Madeleines"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ama-cove",
+  "title": "Die kleine Bucht",
+  "intro": "Eine eigene Badebucht!",
+  "outro": "Herrlich zum Schwimmen! Weiter in die Kapelle.",
+  "tasks": [
+    {
+      "id": "boat",
+      "title": "Boot",
+      "cost": 5
+    },
+    {
+      "id": "umbrella",
+      "title": "Sonnenschirm",
+      "cost": 5
+    },
+    {
+      "id": "loungers",
+      "title": "Liegestühle",
+      "cost": 5
+    },
+    {
+      "id": "towels",
+      "title": "Handtücher",
+      "cost": 5
+    },
+    {
+      "id": "buoy",
+      "title": "Boje",
+      "cost": 5
+    },
+    {
+      "id": "basket",
+      "title": "Picknick",
+      "cost": 5
+    },
+    {
+      "id": "float",
+      "title": "Schwimmreifen",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/bellavista/tiles/",
+  "tileNames": [
+    "Tomaten",
+    "Majolika",
+    "Zitronensterne",
+    "Basilikum",
+    "Lavendel",
+    "Orangenherzen"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "sco-tower",
+  "title": "Die Turmsuite",
+  "intro": "Die Turmsuite – ein Märchenzimmer!",
+  "outro": "Glenmoor Castle erstrahlt! Lady Fiona spielt vor Freude Dudelsack.",
+  "tasks": [
+    {
+      "id": "bed",
+      "title": "Himmelbett",
+      "cost": 5
+    },
+    {
+      "id": "fireplace",
+      "title": "Kamin",
+      "cost": 5
+    },
+    {
+      "id": "chest",
+      "title": "Truhe",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Leuchter",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Fell",
+      "cost": 5
+    },
+    {
+      "id": "armchair",
+      "title": "Sessel",
+      "cost": 5
+    },
+    {
+      "id": "tapestry",
+      "title": "Wandteppich",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/glenmoor/tiles/",
+  "tileNames": [
+    "Knöpfe",
+    "Tartan-Kacheln",
+    "Goldsterne",
+    "Tannen",
+    "Disteln",
+    "Keksherzen"
+  ]
+}

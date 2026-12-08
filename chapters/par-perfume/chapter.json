@@ -1,0 +1,52 @@
+{
+  "id": "par-perfume",
+  "title": "Die Parfümerie",
+  "intro": "Madame Colette mischt ihre eigenen Düfte!",
+  "outro": "Wie das duftet! Weiter in den Salon der Künstler.",
+  "tasks": [
+    {
+      "id": "counter",
+      "title": "Ladentheke",
+      "cost": 5
+    },
+    {
+      "id": "shelf",
+      "title": "Regal",
+      "cost": 5
+    },
+    {
+      "id": "organ",
+      "title": "Duftorgel",
+      "cost": 5
+    },
+    {
+      "id": "flowers",
+      "title": "Blumen",
+      "cost": 5
+    },
+    {
+      "id": "mirror",
+      "title": "Spiegel",
+      "cost": 5
+    },
+    {
+      "id": "stool",
+      "title": "Hocker",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Leuchter",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/lumiere/tiles/",
+  "tileNames": [
+    "Macarons",
+    "Metrofliesen",
+    "Sternbroschen",
+    "Türmchen",
+    "Flakons",
+    "Madeleines"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "bad-cafe",
+  "title": "Das Strandcafé",
+  "intro": "Eis und Limonade für alle Badegäste!",
+  "outro": "Erfrischend! Jetzt zum Badesteg.",
+  "tasks": [
+    {
+      "id": "counter",
+      "title": "Theke",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Tischchen",
+      "cost": 5
+    },
+    {
+      "id": "lamps",
+      "title": "Lichterkette",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Palme",
+      "cost": 5
+    },
+    {
+      "id": "menu",
+      "title": "Tafel",
+      "cost": 5
+    },
+    {
+      "id": "bike",
+      "title": "Eiswagen",
+      "cost": 5
+    },
+    {
+      "id": "cushions",
+      "title": "Sitzsäcke",
+      "cost": 5
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "egy-roof",
+  "title": "Die Dachterrasse",
+  "intro": "Von hier oben sieht man die Pyramiden!",
+  "outro": "Ein Traum! Weiter in den Basar.",
+  "tasks": [
+    {
+      "id": "canopy",
+      "title": "Sonnensegel",
+      "cost": 5
+    },
+    {
+      "id": "cushions",
+      "title": "Sitzecke",
+      "cost": 5
+    },
+    {
+      "id": "lamps",
+      "title": "Laternen",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Tisch",
+      "cost": 5
+    },
+    {
+      "id": "telescope",
+      "title": "Fernrohr",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Jasmin",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/nilpalast/tiles/",
+  "tileNames": [
+    "Perlen",
+    "Lapiskacheln",
+    "Sonnensterne",
+    "Pyramiden",
+    "Skarabäen",
+    "Honigherzen"
+  ]
+}

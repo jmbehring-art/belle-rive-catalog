@@ -1,0 +1,52 @@
+{
+  "id": "sco-library",
+  "title": "Die Bibliothek",
+  "intro": "Hier stehen die Geschichten von Generationen.",
+  "outro": "So viele Sagen! Jetzt die Whisky-Stube.",
+  "tasks": [
+    {
+      "id": "shelves",
+      "title": "Bücherregal",
+      "cost": 5
+    },
+    {
+      "id": "armchair",
+      "title": "Ohrensessel",
+      "cost": 5
+    },
+    {
+      "id": "desk",
+      "title": "Schreibtisch",
+      "cost": 5
+    },
+    {
+      "id": "ladder",
+      "title": "Leiter",
+      "cost": 5
+    },
+    {
+      "id": "globe",
+      "title": "Globus",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    },
+    {
+      "id": "dog",
+      "title": "Hundekorb",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/glenmoor/tiles/",
+  "tileNames": [
+    "Knöpfe",
+    "Tartan-Kacheln",
+    "Goldsterne",
+    "Tannen",
+    "Disteln",
+    "Keksherzen"
+  ]
+}

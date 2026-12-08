@@ -1,0 +1,43 @@
+{
+  "id": "bad-pier",
+  "title": "Der Badesteg",
+  "intro": "Vom Steg springen die mutigen Gäste ins Meer.",
+  "outro": "Platsch! Nur noch der Ruheraum.",
+  "tasks": [
+    {
+      "id": "diving",
+      "title": "Sprungturm",
+      "cost": 5
+    },
+    {
+      "id": "boat",
+      "title": "Tretboot",
+      "cost": 5
+    },
+    {
+      "id": "buoys",
+      "title": "Bojen",
+      "cost": 5
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Laterne",
+      "cost": 5
+    },
+    {
+      "id": "ladder",
+      "title": "Leiter",
+      "cost": 5
+    },
+    {
+      "id": "float",
+      "title": "Schwimmreifen",
+      "cost": 5
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "sco-whisky",
+  "title": "Die Whisky-Stube",
+  "intro": "Lady Fionas Familie brennt seit hundert Jahren Whisky.",
+  "outro": "Sláinte! Weiter in den Wintergarten.",
+  "tasks": [
+    {
+      "id": "bar",
+      "title": "Bar",
+      "cost": 5
+    },
+    {
+      "id": "barrels",
+      "title": "Fässer",
+      "cost": 5
+    },
+    {
+      "id": "armchairs",
+      "title": "Sessel",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Tischchen",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 5
+    },
+    {
+      "id": "antlers",
+      "title": "Geweih",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Fell",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/glenmoor/tiles/",
+  "tileNames": [
+    "Knöpfe",
+    "Tartan-Kacheln",
+    "Goldsterne",
+    "Tannen",
+    "Disteln",
+    "Keksherzen"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "tow-stairs",
+  "title": "Das Treppenhaus",
+  "intro": "Erst einmal muss man hinaufkommen – das Treppenhaus wird prächtig!",
+  "outro": "Was für ein Aufgang! Weiter in die Cocktailbar.",
+  "tasks": [
+    {
+      "id": "railing",
+      "title": "Geländer",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Leuchter",
+      "cost": 5
+    },
+    {
+      "id": "runner",
+      "title": "Läufer",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Palme",
+      "cost": 5
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 5
+    },
+    {
+      "id": "statue",
+      "title": "Statue",
+      "cost": 5
+    },
+    {
+      "id": "mirror",
+      "title": "Spiegel",
+      "cost": 5
+    }
+  ],
+  "story": [
+    {
+      "img": "story1.jpg",
+      "text": "Zurück an der Riviera – Margot hat eine große Idee."
+    },
+    {
+      "img": "story2.jpg",
+      "text": "Der alte Turm wird zum Ballsaal."
+    }
+  ]
+}

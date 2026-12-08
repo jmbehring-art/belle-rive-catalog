@@ -1,0 +1,52 @@
+{
+  "id": "egy-museum",
+  "title": "Die Museumsgalerie",
+  "intro": "Herrn Karims Funde sollen hier ausgestellt werden.",
+  "outro": "Wie im Museum! Weiter zum Pool im Palmengarten.",
+  "tasks": [
+    {
+      "id": "sarcophagus",
+      "title": "Sarkophag",
+      "cost": 5
+    },
+    {
+      "id": "vitrine",
+      "title": "Vitrine",
+      "cost": 5
+    },
+    {
+      "id": "statue",
+      "title": "Statue",
+      "cost": 5
+    },
+    {
+      "id": "vase",
+      "title": "Krüge",
+      "cost": 5
+    },
+    {
+      "id": "map",
+      "title": "Karte",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 5
+    },
+    {
+      "id": "rope",
+      "title": "Absperrung",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/nilpalast/tiles/",
+  "tileNames": [
+    "Perlen",
+    "Lapiskacheln",
+    "Sonnensterne",
+    "Pyramiden",
+    "Skarabäen",
+    "Honigherzen"
+  ]
+}

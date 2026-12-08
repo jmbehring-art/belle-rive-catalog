@@ -1,0 +1,52 @@
+{
+  "id": "par-suite",
+  "title": "Die Eiffelturm-Suite",
+  "intro": "Die Suite mit dem schönsten Fenster von Paris!",
+  "outro": "Das Hôtel Lumière leuchtet wieder! Madame Colette tanzt Charleston.",
+  "tasks": [
+    {
+      "id": "bed",
+      "title": "Bett",
+      "cost": 5
+    },
+    {
+      "id": "vanity",
+      "title": "Frisiertisch",
+      "cost": 5
+    },
+    {
+      "id": "chair",
+      "title": "Sessel",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    },
+    {
+      "id": "screen",
+      "title": "Paravent",
+      "cost": 5
+    },
+    {
+      "id": "curtains",
+      "title": "Vorhänge",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/lumiere/tiles/",
+  "tileNames": [
+    "Macarons",
+    "Metrofliesen",
+    "Sternbroschen",
+    "Türmchen",
+    "Flakons",
+    "Madeleines"
+  ]
+}

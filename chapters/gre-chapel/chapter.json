@@ -1,0 +1,52 @@
+{
+  "id": "gre-chapel",
+  "title": "Die kleine Kapelle",
+  "intro": "Neben dem Hotel steht eine kleine Kapelle. Hier sollen Hochzeiten gefeiert werden!",
+  "outro": "Bereit für das schönste Fest! Zum Weinkeller.",
+  "tasks": [
+    {
+      "id": "bell",
+      "title": "Glocke",
+      "cost": 5
+    },
+    {
+      "id": "arch",
+      "title": "Blumenbogen",
+      "cost": 5
+    },
+    {
+      "id": "benches",
+      "title": "Bänke",
+      "cost": 5
+    },
+    {
+      "id": "candles",
+      "title": "Kerzen",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Oleander",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Tisch",
+      "cost": 5
+    },
+    {
+      "id": "doves",
+      "title": "Tauben",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/anemos/tiles/",
+  "tileNames": [
+    "Perlen",
+    "Kuppelkacheln",
+    "Sonnensterne",
+    "Olivenzweige",
+    "Glasrauten",
+    "Pfirsichherzen"
+  ]
+}

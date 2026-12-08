@@ -1,0 +1,52 @@
+{
+  "id": "sco-stable",
+  "title": "Die Ställe",
+  "intro": "Lady Fiona will wieder Ausritte anbieten.",
+  "outro": "Die Pferde freuen sich! Jetzt in den Rittersaal.",
+  "tasks": [
+    {
+      "id": "saddle",
+      "title": "Sattel",
+      "cost": 5
+    },
+    {
+      "id": "hay",
+      "title": "Heu",
+      "cost": 5
+    },
+    {
+      "id": "lantern",
+      "title": "Laterne",
+      "cost": 5
+    },
+    {
+      "id": "bucket",
+      "title": "Eimer",
+      "cost": 5
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 5
+    },
+    {
+      "id": "sign",
+      "title": "Hufeisen",
+      "cost": 5
+    },
+    {
+      "id": "cart",
+      "title": "Wagen",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/glenmoor/tiles/",
+  "tileNames": [
+    "Knöpfe",
+    "Tartan-Kacheln",
+    "Goldsterne",
+    "Tannen",
+    "Disteln",
+    "Keksherzen"
+  ]
+}

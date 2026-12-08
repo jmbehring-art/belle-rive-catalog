@@ -1,0 +1,52 @@
+{
+  "id": "gre-tavern",
+  "title": "Die Taverne",
+  "intro": "Hier soll Nikos wieder kochen – mit Blick aufs Meer.",
+  "outro": "Opa! Jetzt zur Terrasse mit Pool.",
+  "tasks": [
+    {
+      "id": "tables",
+      "title": "Tische",
+      "cost": 5
+    },
+    {
+      "id": "grill",
+      "title": "Grill",
+      "cost": 5
+    },
+    {
+      "id": "shelf",
+      "title": "Regal",
+      "cost": 5
+    },
+    {
+      "id": "lamps",
+      "title": "Lampen",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Kräuter",
+      "cost": 5
+    },
+    {
+      "id": "bar",
+      "title": "Theke",
+      "cost": 5
+    },
+    {
+      "id": "nets",
+      "title": "Netz",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/anemos/tiles/",
+  "tileNames": [
+    "Perlen",
+    "Kuppelkacheln",
+    "Sonnensterne",
+    "Olivenzweige",
+    "Glasrauten",
+    "Pfirsichherzen"
+  ]
+}

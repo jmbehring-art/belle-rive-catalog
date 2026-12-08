@@ -1,0 +1,52 @@
+{
+  "id": "egy-bazaar",
+  "title": "Der Hotelbasar",
+  "intro": "Im Hotelbasar gibt es Gewürze, Tücher und Andenken.",
+  "outro": "So viele Farben! Nur noch die Pharaonensuite.",
+  "tasks": [
+    {
+      "id": "spices",
+      "title": "Gewürzstand",
+      "cost": 5
+    },
+    {
+      "id": "lamps",
+      "title": "Lampenstand",
+      "cost": 5
+    },
+    {
+      "id": "fabrics",
+      "title": "Tücher",
+      "cost": 5
+    },
+    {
+      "id": "jars",
+      "title": "Krüge",
+      "cost": 5
+    },
+    {
+      "id": "carpets",
+      "title": "Teppichstapel",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Tisch",
+      "cost": 5
+    },
+    {
+      "id": "chair",
+      "title": "Hocker",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/nilpalast/tiles/",
+  "tileNames": [
+    "Perlen",
+    "Lapiskacheln",
+    "Sonnensterne",
+    "Pyramiden",
+    "Skarabäen",
+    "Honigherzen"
+  ]
+}

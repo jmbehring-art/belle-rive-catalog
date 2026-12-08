@@ -1,0 +1,52 @@
+{
+  "id": "egy-dock",
+  "title": "Der Nil-Anleger",
+  "intro": "Mit der Feluke den Nil entlang!",
+  "outro": "Leinen los! Weiter auf die Dachterrasse.",
+  "tasks": [
+    {
+      "id": "felucca",
+      "title": "Feluke",
+      "cost": 5
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 5
+    },
+    {
+      "id": "baskets",
+      "title": "Körbe",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Laterne",
+      "cost": 5
+    },
+    {
+      "id": "rope",
+      "title": "Taue",
+      "cost": 5
+    },
+    {
+      "id": "umbrella",
+      "title": "Sonnensegel",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Papyrus",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/nilpalast/tiles/",
+  "tileNames": [
+    "Perlen",
+    "Lapiskacheln",
+    "Sonnensterne",
+    "Pyramiden",
+    "Skarabäen",
+    "Honigherzen"
+  ]
+}

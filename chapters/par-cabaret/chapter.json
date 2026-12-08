@@ -1,0 +1,52 @@
+{
+  "id": "par-cabaret",
+  "title": "Das Varieté",
+  "intro": "Hier hat Madame Colette jeden Abend getanzt!",
+  "outro": "Bravo! Weiter ins Bistro.",
+  "tasks": [
+    {
+      "id": "curtain",
+      "title": "Vorhang",
+      "cost": 5
+    },
+    {
+      "id": "piano",
+      "title": "Flügel",
+      "cost": 5
+    },
+    {
+      "id": "tables",
+      "title": "Tische",
+      "cost": 5
+    },
+    {
+      "id": "spotlight",
+      "title": "Scheinwerfer",
+      "cost": 5
+    },
+    {
+      "id": "microphone",
+      "title": "Mikrofon",
+      "cost": 5
+    },
+    {
+      "id": "feathers",
+      "title": "Federfächer",
+      "cost": 5
+    },
+    {
+      "id": "lights",
+      "title": "Lichterkette",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/lumiere/tiles/",
+  "tileNames": [
+    "Macarons",
+    "Metrofliesen",
+    "Sternbroschen",
+    "Türmchen",
+    "Flakons",
+    "Madeleines"
+  ]
+}

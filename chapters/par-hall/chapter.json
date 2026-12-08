@@ -1,0 +1,66 @@
+{
+  "id": "par-hall",
+  "title": "Die Lichterhalle",
+  "intro": "Madame Colette war der Star aller Pariser Revuen. Ihr Hotel muss wieder leuchten!",
+  "outro": "Lumière! Weiter ins Varieté.",
+  "tasks": [
+    {
+      "id": "desk",
+      "title": "Empfang",
+      "cost": 5
+    },
+    {
+      "id": "chandelier",
+      "title": "Kronleuchter",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    },
+    {
+      "id": "sofa",
+      "title": "Sofa",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Palmen",
+      "cost": 5
+    },
+    {
+      "id": "statue",
+      "title": "Statue",
+      "cost": 5
+    },
+    {
+      "id": "lamps",
+      "title": "Lampen",
+      "cost": 5
+    }
+  ],
+  "story": [
+    {
+      "img": "story1.jpg",
+      "text": "Ein Brief aus Paris: Madame Colette bittet um Hilfe."
+    },
+    {
+      "img": "story2.jpg",
+      "text": "Mit dem Nachtzug nach Paris."
+    },
+    {
+      "img": "story3.jpg",
+      "text": "Das Hôtel Lumière – dunkel, wo es einst am hellsten strahlte."
+    }
+  ],
+  "tiles": "skins/lumiere/tiles/",
+  "tileNames": [
+    "Macarons",
+    "Metrofliesen",
+    "Sternbroschen",
+    "Türmchen",
+    "Flakons",
+    "Madeleines"
+  ]
+}

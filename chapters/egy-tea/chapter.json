@@ -1,0 +1,52 @@
+{
+  "id": "egy-tea",
+  "title": "Die Teehalle",
+  "intro": "Pfefferminztee und Datteln für die Gäste!",
+  "outro": "Köstlich! Weiter in die Museumsgalerie.",
+  "tasks": [
+    {
+      "id": "table",
+      "title": "Teetisch",
+      "cost": 5
+    },
+    {
+      "id": "cushions",
+      "title": "Kissen",
+      "cost": 5
+    },
+    {
+      "id": "fan",
+      "title": "Ventilator",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Datteln",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 5
+    },
+    {
+      "id": "screen",
+      "title": "Paravent",
+      "cost": 5
+    },
+    {
+      "id": "hookah",
+      "title": "Wasserkrug",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/nilpalast/tiles/",
+  "tileNames": [
+    "Perlen",
+    "Lapiskacheln",
+    "Sonnensterne",
+    "Pyramiden",
+    "Skarabäen",
+    "Honigherzen"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "sco-hall",
+  "title": "Die Ahnenhalle",
+  "intro": "Lady Fiona war meine Freundin im Internat. Ihr Schloss braucht dringend Hilfe!",
+  "outro": "Die Halle ist würdig wie früher! Weiter in die Bibliothek.",
+  "tasks": [
+    {
+      "id": "fireplace",
+      "title": "Kamin",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Tafel",
+      "cost": 5
+    },
+    {
+      "id": "chandelier",
+      "title": "Kronleuchter",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Tartan-Teppich",
+      "cost": 5
+    },
+    {
+      "id": "armour",
+      "title": "Rüstung",
+      "cost": 5
+    },
+    {
+      "id": "banner",
+      "title": "Banner",
+      "cost": 5
+    },
+    {
+      "id": "chairs",
+      "title": "Sessel",
+      "cost": 5
+    }
+  ],
+  "story": [
+    {
+      "img": "story1.jpg",
+      "text": "Ein Brief mit Siegel: Lady Fiona bittet um Hilfe für ihr Schloss."
+    },
+    {
+      "img": "story2.jpg",
+      "text": "Mit dem Zug durch die Highlands."
+    },
+    {
+      "img": "story3.jpg",
+      "text": "Glenmoor Castle – ein Schloss am See, voller Geschichten."
+    }
+  ],
+  "tiles": "skins/glenmoor/tiles/",
+  "tileNames": [
+    "Knöpfe",
+    "Tartan-Kacheln",
+    "Goldsterne",
+    "Tannen",
+    "Disteln",
+    "Keksherzen"
+  ]
+}

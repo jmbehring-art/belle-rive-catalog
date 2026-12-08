@@ -1,0 +1,43 @@
+{
+  "id": "sta-platform",
+  "title": "Der Bahnsteig",
+  "intro": "Der Zug kommt gleich!",
+  "outro": "Tschu-tschu! Nur noch die Automobilgarage.",
+  "tasks": [
+    {
+      "id": "train",
+      "title": "Salonwagen",
+      "cost": 5
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Laterne",
+      "cost": 5
+    },
+    {
+      "id": "trolley",
+      "title": "Gepäckkarren",
+      "cost": 5
+    },
+    {
+      "id": "flowers",
+      "title": "Blumenkästen",
+      "cost": 5
+    },
+    {
+      "id": "signal",
+      "title": "Signal",
+      "cost": 5
+    },
+    {
+      "id": "bell",
+      "title": "Bahnhofsglocke",
+      "cost": 5
+    }
+  ]
+}

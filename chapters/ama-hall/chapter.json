@@ -1,0 +1,66 @@
+{
+  "id": "ama-hall",
+  "title": "Die Majolika-Halle",
+  "intro": "Signora Lucia kocht die beste Pasta der Welt – und ihr Haus braucht uns!",
+  "outro": "Bunt und fröhlich! Weiter in die Küche.",
+  "tasks": [
+    {
+      "id": "desk",
+      "title": "Empfang",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Laterne",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Zitronenbaum",
+      "cost": 5
+    },
+    {
+      "id": "vase",
+      "title": "Vase",
+      "cost": 5
+    },
+    {
+      "id": "mirror",
+      "title": "Spiegel",
+      "cost": 5
+    }
+  ],
+  "story": [
+    {
+      "img": "story1.jpg",
+      "text": "Ein Korb Zitronen von Signora Lucia – mit einem Hilferuf."
+    },
+    {
+      "img": "story2.jpg",
+      "text": "Mit dem Automobil die Küstenstraße entlang."
+    },
+    {
+      "img": "story3.jpg",
+      "text": "Die Villa Bella Vista – zwischen Zitronen und Meer."
+    }
+  ],
+  "tiles": "skins/bellavista/tiles/",
+  "tileNames": [
+    "Tomaten",
+    "Majolika",
+    "Zitronensterne",
+    "Basilikum",
+    "Lavendel",
+    "Orangenherzen"
+  ]
+}

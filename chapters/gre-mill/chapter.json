@@ -1,0 +1,52 @@
+{
+  "id": "gre-mill",
+  "title": "Die Windmühle",
+  "intro": "Nikos will aus der alten Windmühle ein Zimmer für Verliebte machen.",
+  "outro": "So romantisch! Weiter in die Kapelle.",
+  "tasks": [
+    {
+      "id": "bed",
+      "title": "Bett",
+      "cost": 5
+    },
+    {
+      "id": "chest",
+      "title": "Truhe",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Blumen",
+      "cost": 5
+    },
+    {
+      "id": "stairs",
+      "title": "Treppe",
+      "cost": 5
+    },
+    {
+      "id": "mirror",
+      "title": "Spiegel",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/anemos/tiles/",
+  "tileNames": [
+    "Perlen",
+    "Kuppelkacheln",
+    "Sonnensterne",
+    "Olivenzweige",
+    "Glasrauten",
+    "Pfirsichherzen"
+  ]
+}

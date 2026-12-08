@@ -1,0 +1,52 @@
+{
+  "id": "egy-pool",
+  "title": "Der Palmengarten",
+  "intro": "Ein kühles Bad unter Palmen!",
+  "outro": "Herrlich! Weiter zum Nil-Anleger.",
+  "tasks": [
+    {
+      "id": "water",
+      "title": "Wasser",
+      "cost": 5
+    },
+    {
+      "id": "loungers",
+      "title": "Liegen",
+      "cost": 5
+    },
+    {
+      "id": "umbrella",
+      "title": "Sonnenschirm",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Palme",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Tischchen",
+      "cost": 5
+    },
+    {
+      "id": "fountain",
+      "title": "Brunnen",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Laternen",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/nilpalast/tiles/",
+  "tileNames": [
+    "Perlen",
+    "Lapiskacheln",
+    "Sonnensterne",
+    "Pyramiden",
+    "Skarabäen",
+    "Honigherzen"
+  ]
+}

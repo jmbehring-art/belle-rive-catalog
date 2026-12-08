@@ -1,0 +1,52 @@
+{
+  "id": "sco-conservatory",
+  "title": "Der Wintergarten",
+  "intro": "Im Wintergarten blühen sogar im Regen die Blumen.",
+  "outro": "Ein grünes Paradies! Jetzt zum Bootshaus am See.",
+  "tasks": [
+    {
+      "id": "plants",
+      "title": "Farne",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Teetisch",
+      "cost": 5
+    },
+    {
+      "id": "chairs",
+      "title": "Korbstühle",
+      "cost": 5
+    },
+    {
+      "id": "orchids",
+      "title": "Orchideen",
+      "cost": 5
+    },
+    {
+      "id": "fountain",
+      "title": "Brunnen",
+      "cost": 5
+    },
+    {
+      "id": "birdcage",
+      "title": "Vogelkäfig",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Laterne",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/glenmoor/tiles/",
+  "tileNames": [
+    "Knöpfe",
+    "Tartan-Kacheln",
+    "Goldsterne",
+    "Tannen",
+    "Disteln",
+    "Keksherzen"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "par-salon",
+  "title": "Der Künstlersalon",
+  "intro": "Hier trafen sich früher die großen Maler.",
+  "outro": "Kunst überall! Nur noch die Eiffelturm-Suite.",
+  "tasks": [
+    {
+      "id": "easel",
+      "title": "Staffelei",
+      "cost": 5
+    },
+    {
+      "id": "sofa",
+      "title": "Sofa",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Tisch",
+      "cost": 5
+    },
+    {
+      "id": "piano",
+      "title": "Klavier",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Stehlampe",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Palme",
+      "cost": 5
+    },
+    {
+      "id": "sculpture",
+      "title": "Skulptur",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/lumiere/tiles/",
+  "tileNames": [
+    "Macarons",
+    "Metrofliesen",
+    "Sternbroschen",
+    "Türmchen",
+    "Flakons",
+    "Madeleines"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "par-bistro",
+  "title": "Das Bistro",
+  "intro": "Croissants am Morgen, Coq au vin am Abend!",
+  "outro": "Délicieux! Weiter in die Modesuite.",
+  "tasks": [
+    {
+      "id": "bar",
+      "title": "Zinktheke",
+      "cost": 5
+    },
+    {
+      "id": "tables",
+      "title": "Bistrotische",
+      "cost": 5
+    },
+    {
+      "id": "cakes",
+      "title": "Vitrine",
+      "cost": 5
+    },
+    {
+      "id": "lamps",
+      "title": "Lampen",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Blumen",
+      "cost": 5
+    },
+    {
+      "id": "board",
+      "title": "Tafel",
+      "cost": 5
+    },
+    {
+      "id": "bike",
+      "title": "Fahrrad",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/lumiere/tiles/",
+  "tileNames": [
+    "Macarons",
+    "Metrofliesen",
+    "Sternbroschen",
+    "Türmchen",
+    "Flakons",
+    "Madeleines"
+  ]
+}

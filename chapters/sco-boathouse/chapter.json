@@ -1,0 +1,52 @@
+{
+  "id": "sco-boathouse",
+  "title": "Das Bootshaus am See",
+  "intro": "Rudern auf dem Loch – vielleicht sehen wir sogar Nessie!",
+  "outro": "Kein Nessie, aber wunderschön! Weiter in die Ställe.",
+  "tasks": [
+    {
+      "id": "boat",
+      "title": "Ruderboot",
+      "cost": 5
+    },
+    {
+      "id": "rods",
+      "title": "Angelruten",
+      "cost": 5
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Laterne",
+      "cost": 5
+    },
+    {
+      "id": "baskets",
+      "title": "Picknickkorb",
+      "cost": 5
+    },
+    {
+      "id": "buoys",
+      "title": "Bojen",
+      "cost": 5
+    },
+    {
+      "id": "flags",
+      "title": "Wimpel",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/glenmoor/tiles/",
+  "tileNames": [
+    "Knöpfe",
+    "Tartan-Kacheln",
+    "Goldsterne",
+    "Tannen",
+    "Disteln",
+    "Keksherzen"
+  ]
+}

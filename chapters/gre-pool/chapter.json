@@ -1,0 +1,52 @@
+{
+  "id": "gre-pool",
+  "title": "Der Felsenpool",
+  "intro": "Ein Pool über dem Meer – davon träumen die Gäste.",
+  "outro": "Wunderbar zum Abkühlen! Hinauf zur Windmühle.",
+  "tasks": [
+    {
+      "id": "water",
+      "title": "Wasser",
+      "cost": 5
+    },
+    {
+      "id": "loungers",
+      "title": "Liegen",
+      "cost": 5
+    },
+    {
+      "id": "umbrella",
+      "title": "Sonnenschirm",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Bougainvillea",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Tischchen",
+      "cost": 5
+    },
+    {
+      "id": "towels",
+      "title": "Handtücher",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Laternen",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/anemos/tiles/",
+  "tileNames": [
+    "Perlen",
+    "Kuppelkacheln",
+    "Sonnensterne",
+    "Olivenzweige",
+    "Glasrauten",
+    "Pfirsichherzen"
+  ]
+}

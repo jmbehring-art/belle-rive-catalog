@@ -1,0 +1,53 @@
+{
+  "id": "sta-hall",
+  "title": "Die Bahnhofshalle",
+  "intro": "Hier kommen künftig alle Gäste an – mit dem Zug direkt zum Hotel!",
+  "outro": "Willkommen in Belle Rive! Weiter zum Wartesaal.",
+  "tasks": [
+    {
+      "id": "counter",
+      "title": "Fahrkartenschalter",
+      "cost": 5
+    },
+    {
+      "id": "clock",
+      "title": "Bahnhofsuhr",
+      "cost": 5
+    },
+    {
+      "id": "benches",
+      "title": "Bänke",
+      "cost": 5
+    },
+    {
+      "id": "luggage",
+      "title": "Gepäckwagen",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Palme",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Laterne",
+      "cost": 5
+    },
+    {
+      "id": "board",
+      "title": "Fahrplantafel",
+      "cost": 5
+    }
+  ],
+  "story": [
+    {
+      "img": "story1.jpg",
+      "text": "Zurück im Belle Rive – mit einem Pfiff vom Bahnhof."
+    },
+    {
+      "img": "story2.jpg",
+      "text": "Der alte Hotelbahnhof – verlassen und verstaubt."
+    }
+  ]
+}

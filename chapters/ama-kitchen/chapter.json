@@ -1,0 +1,52 @@
+{
+  "id": "ama-kitchen",
+  "title": "Die Zitronenküche",
+  "intro": "Ohne Küche kein Italien!",
+  "outro": "Mamma mia, wie das duftet! Weiter auf die Pergola.",
+  "tasks": [
+    {
+      "id": "stove",
+      "title": "Herd",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Tisch",
+      "cost": 5
+    },
+    {
+      "id": "lemons",
+      "title": "Zitronenkorb",
+      "cost": 5
+    },
+    {
+      "id": "shelf",
+      "title": "Regal",
+      "cost": 5
+    },
+    {
+      "id": "garlic",
+      "title": "Knoblauch",
+      "cost": 5
+    },
+    {
+      "id": "oven",
+      "title": "Pizzaofen",
+      "cost": 5
+    },
+    {
+      "id": "jars",
+      "title": "Gläser",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/bellavista/tiles/",
+  "tileNames": [
+    "Tomaten",
+    "Majolika",
+    "Zitronensterne",
+    "Basilikum",
+    "Lavendel",
+    "Orangenherzen"
+  ]
+}

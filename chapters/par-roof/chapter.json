@@ -1,0 +1,52 @@
+{
+  "id": "par-roof",
+  "title": "Der Dachgarten",
+  "intro": "Mit Blick auf den Eiffelturm!",
+  "outro": "Magnifique! Weiter in die Parfümerie.",
+  "tasks": [
+    {
+      "id": "pergola",
+      "title": "Pergola",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Tisch",
+      "cost": 5
+    },
+    {
+      "id": "chairs",
+      "title": "Stühle",
+      "cost": 5
+    },
+    {
+      "id": "lights",
+      "title": "Lichterkette",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Lavendel",
+      "cost": 5
+    },
+    {
+      "id": "telescope",
+      "title": "Fernrohr",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Laterne",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/lumiere/tiles/",
+  "tileNames": [
+    "Macarons",
+    "Metrofliesen",
+    "Sternbroschen",
+    "Türmchen",
+    "Flakons",
+    "Madeleines"
+  ]
+}

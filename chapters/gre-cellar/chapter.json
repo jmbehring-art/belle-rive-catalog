@@ -1,0 +1,52 @@
+{
+  "id": "gre-cellar",
+  "title": "Der Weinkeller",
+  "intro": "Nikos' Großvater hat hier Wein gekeltert. Holen wir die Fässer hervor!",
+  "outro": "Yamas! Jetzt zum Bootssteg.",
+  "tasks": [
+    {
+      "id": "barrels",
+      "title": "Fässer",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Probiertisch",
+      "cost": 5
+    },
+    {
+      "id": "rack",
+      "title": "Weinregal",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 5
+    },
+    {
+      "id": "chairs",
+      "title": "Hocker",
+      "cost": 5
+    },
+    {
+      "id": "jugs",
+      "title": "Krüge",
+      "cost": 5
+    },
+    {
+      "id": "press",
+      "title": "Weinpresse",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/anemos/tiles/",
+  "tileNames": [
+    "Perlen",
+    "Kuppelkacheln",
+    "Sonnensterne",
+    "Olivenzweige",
+    "Glasrauten",
+    "Pfirsichherzen"
+  ]
+}

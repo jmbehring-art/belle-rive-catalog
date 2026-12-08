@@ -1,0 +1,52 @@
+{
+  "id": "bud-steam",
+  "title": "Das Dampfbad",
+  "intro": "Im Dampfbad entspannen schon die Kaiser.",
+  "outro": "Wie neugeboren! Weiter ins Kaffeehaus.",
+  "tasks": [
+    {
+      "id": "benches",
+      "title": "Bänke",
+      "cost": 5
+    },
+    {
+      "id": "buckets",
+      "title": "Kübel",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Eukalyptus",
+      "cost": 5
+    },
+    {
+      "id": "tub",
+      "title": "Kaltbecken",
+      "cost": 5
+    },
+    {
+      "id": "screen",
+      "title": "Paravent",
+      "cost": 5
+    },
+    {
+      "id": "stool",
+      "title": "Hocker",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/duna/tiles/",
+  "tileNames": [
+    "Paprika",
+    "Fliesen",
+    "Goldsterne",
+    "Weinblätter",
+    "Amethyste",
+    "Honigherzen"
+  ]
+}

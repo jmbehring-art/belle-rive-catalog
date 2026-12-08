@@ -1,0 +1,52 @@
+{
+  "id": "bud-cafe",
+  "title": "Das Kaffeehaus",
+  "intro": "Ohne Kaffeehaus kein Budapest!",
+  "outro": "Köstlich! Weiter in den Spiegelsaal.",
+  "tasks": [
+    {
+      "id": "tables",
+      "title": "Tische",
+      "cost": 5
+    },
+    {
+      "id": "cakes",
+      "title": "Kuchenvitrine",
+      "cost": 5
+    },
+    {
+      "id": "chandelier",
+      "title": "Leuchter",
+      "cost": 5
+    },
+    {
+      "id": "piano",
+      "title": "Klavier",
+      "cost": 5
+    },
+    {
+      "id": "newspapers",
+      "title": "Zeitungsständer",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Palme",
+      "cost": 5
+    },
+    {
+      "id": "counter",
+      "title": "Theke",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/duna/tiles/",
+  "tileNames": [
+    "Paprika",
+    "Fliesen",
+    "Goldsterne",
+    "Weinblätter",
+    "Amethyste",
+    "Honigherzen"
+  ]
+}

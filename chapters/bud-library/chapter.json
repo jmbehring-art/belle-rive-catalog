@@ -1,0 +1,52 @@
+{
+  "id": "bud-library",
+  "title": "Die Bibliothek",
+  "intro": "Herr László sammelt alte Notenblätter.",
+  "outro": "Voller Musik und Bücher! Nur noch die Kaisersuite.",
+  "tasks": [
+    {
+      "id": "shelves",
+      "title": "Regale",
+      "cost": 5
+    },
+    {
+      "id": "desk",
+      "title": "Schreibtisch",
+      "cost": 5
+    },
+    {
+      "id": "armchair",
+      "title": "Sessel",
+      "cost": 5
+    },
+    {
+      "id": "gramophone",
+      "title": "Grammophon",
+      "cost": 5
+    },
+    {
+      "id": "globe",
+      "title": "Globus",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Leselampe",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/duna/tiles/",
+  "tileNames": [
+    "Paprika",
+    "Fliesen",
+    "Goldsterne",
+    "Weinblätter",
+    "Amethyste",
+    "Honigherzen"
+  ]
+}

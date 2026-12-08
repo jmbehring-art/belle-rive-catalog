@@ -1,0 +1,53 @@
+{
+  "id": "bad-cabins",
+  "title": "Die Badekabinen",
+  "intro": "Früher standen hier die schönsten Badekabinen der Riviera!",
+  "outro": "Bunt wie früher! Weiter zum Strandcafé.",
+  "tasks": [
+    {
+      "id": "cabin",
+      "title": "Kabine",
+      "cost": 5
+    },
+    {
+      "id": "towels",
+      "title": "Handtücher",
+      "cost": 5
+    },
+    {
+      "id": "chairs",
+      "title": "Liegestühle",
+      "cost": 5
+    },
+    {
+      "id": "umbrella",
+      "title": "Sonnenschirm",
+      "cost": 5
+    },
+    {
+      "id": "buckets",
+      "title": "Sandspielzeug",
+      "cost": 5
+    },
+    {
+      "id": "lifebuoy",
+      "title": "Rettungsring",
+      "cost": 5
+    },
+    {
+      "id": "flags",
+      "title": "Wimpel",
+      "cost": 5
+    }
+  ],
+  "story": [
+    {
+      "img": "story1.jpg",
+      "text": "Wieder zu Hause – und der Strand ruft!"
+    },
+    {
+      "img": "story2.jpg",
+      "text": "Das alte Badehaus – zugewachsen und vergessen."
+    }
+  ]
+}

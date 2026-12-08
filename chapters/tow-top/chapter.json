@@ -1,0 +1,43 @@
+{
+  "id": "tow-top",
+  "title": "Die Turmspitze",
+  "intro": "Ganz oben – mit Blick bis nach Italien!",
+  "outro": "Der Turm ist fertig! Heute Abend tanzen wir, mein Kind!",
+  "tasks": [
+    {
+      "id": "telescope",
+      "title": "Fernrohr",
+      "cost": 5
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 5
+    },
+    {
+      "id": "lights",
+      "title": "Lichterkette",
+      "cost": 5
+    },
+    {
+      "id": "flag",
+      "title": "Fahne",
+      "cost": 5
+    },
+    {
+      "id": "lamps",
+      "title": "Laternen",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Blumen",
+      "cost": 5
+    },
+    {
+      "id": "rockets",
+      "title": "Feuerwerk",
+      "cost": 5
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "bud-ballroom",
+  "title": "Der Spiegelsaal",
+  "intro": "Herr László will wieder Walzerbälle geben!",
+  "outro": "Eins, zwei, drei! Weiter zur Donauterrasse.",
+  "tasks": [
+    {
+      "id": "chandeliers",
+      "title": "Kronleuchter",
+      "cost": 5
+    },
+    {
+      "id": "orchestra",
+      "title": "Orchesterpodium",
+      "cost": 5
+    },
+    {
+      "id": "chairs",
+      "title": "Stühle",
+      "cost": 5
+    },
+    {
+      "id": "curtains",
+      "title": "Vorhänge",
+      "cost": 5
+    },
+    {
+      "id": "candles",
+      "title": "Kandelaber",
+      "cost": 5
+    },
+    {
+      "id": "buffet",
+      "title": "Buffet",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/duna/tiles/",
+  "tileNames": [
+    "Paprika",
+    "Fliesen",
+    "Goldsterne",
+    "Weinblätter",
+    "Amethyste",
+    "Honigherzen"
+  ]
+}

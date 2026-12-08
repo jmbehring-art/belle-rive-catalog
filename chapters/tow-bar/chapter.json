@@ -1,0 +1,43 @@
+{
+  "id": "tow-bar",
+  "title": "Die Cocktailbar",
+  "intro": "Vor dem Ball ein Cocktail!",
+  "outro": "Prost! Weiter in den Ballsaal.",
+  "tasks": [
+    {
+      "id": "bar",
+      "title": "Bar",
+      "cost": 5
+    },
+    {
+      "id": "stools",
+      "title": "Barhocker",
+      "cost": 5
+    },
+    {
+      "id": "tables",
+      "title": "Tische",
+      "cost": 5
+    },
+    {
+      "id": "lamps",
+      "title": "Lampen",
+      "cost": 5
+    },
+    {
+      "id": "piano",
+      "title": "Flügel",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Palmen",
+      "cost": 5
+    },
+    {
+      "id": "shaker",
+      "title": "Cocktailset",
+      "cost": 5
+    }
+  ]
+}

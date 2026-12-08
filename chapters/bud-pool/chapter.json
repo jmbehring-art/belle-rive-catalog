@@ -1,0 +1,52 @@
+{
+  "id": "bud-pool",
+  "title": "Das Thermalbecken",
+  "intro": "Die heißen Quellen sind das Herz des Hotels!",
+  "outro": "Warm und dampfend! Weiter ins Dampfbad.",
+  "tasks": [
+    {
+      "id": "water",
+      "title": "Wasser",
+      "cost": 5
+    },
+    {
+      "id": "fountain",
+      "title": "Quellbrunnen",
+      "cost": 5
+    },
+    {
+      "id": "loungers",
+      "title": "Liegen",
+      "cost": 5
+    },
+    {
+      "id": "lamps",
+      "title": "Laternen",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Palmen",
+      "cost": 5
+    },
+    {
+      "id": "chess",
+      "title": "Schachbrett",
+      "cost": 5
+    },
+    {
+      "id": "towels",
+      "title": "Bademäntel",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/duna/tiles/",
+  "tileNames": [
+    "Paprika",
+    "Fliesen",
+    "Goldsterne",
+    "Weinblätter",
+    "Amethyste",
+    "Honigherzen"
+  ]
+}

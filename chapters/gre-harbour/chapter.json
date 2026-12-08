@@ -1,0 +1,52 @@
+{
+  "id": "gre-harbour",
+  "title": "Der kleine Hafen",
+  "intro": "Unten am Wasser legen die Ausflugsboote an.",
+  "outro": "Alle Boote an Bord! Nur noch die Kuppel-Suite.",
+  "tasks": [
+    {
+      "id": "boat",
+      "title": "Fischerboot",
+      "cost": 5
+    },
+    {
+      "id": "nets",
+      "title": "Netze",
+      "cost": 5
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Laterne",
+      "cost": 5
+    },
+    {
+      "id": "baskets",
+      "title": "Körbe",
+      "cost": 5
+    },
+    {
+      "id": "anchor",
+      "title": "Anker",
+      "cost": 5
+    },
+    {
+      "id": "flags",
+      "title": "Wimpel",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/anemos/tiles/",
+  "tileNames": [
+    "Perlen",
+    "Kuppelkacheln",
+    "Sonnensterne",
+    "Olivenzweige",
+    "Glasrauten",
+    "Pfirsichherzen"
+  ]
+}

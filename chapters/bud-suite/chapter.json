@@ -1,0 +1,52 @@
+{
+  "id": "bud-suite",
+  "title": "Die Kaisersuite",
+  "intro": "Die Kaisersuite – hier hat einmal eine echte Kaiserin geschlafen!",
+  "outro": "Das Grand Hotel Duna glänzt wieder! Herr László tanzt einen Walzer mit Tante Margot.",
+  "tasks": [
+    {
+      "id": "bed",
+      "title": "Himmelbett",
+      "cost": 5
+    },
+    {
+      "id": "vanity",
+      "title": "Frisiertisch",
+      "cost": 5
+    },
+    {
+      "id": "chandelier",
+      "title": "Leuchter",
+      "cost": 5
+    },
+    {
+      "id": "sofa",
+      "title": "Chaiselongue",
+      "cost": 5
+    },
+    {
+      "id": "wardrobe",
+      "title": "Schrank",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    },
+    {
+      "id": "vase",
+      "title": "Vase",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/duna/tiles/",
+  "tileNames": [
+    "Paprika",
+    "Fliesen",
+    "Goldsterne",
+    "Weinblätter",
+    "Amethyste",
+    "Honigherzen"
+  ]
+}

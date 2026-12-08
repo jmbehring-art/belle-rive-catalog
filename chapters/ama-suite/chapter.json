@@ -1,0 +1,52 @@
+{
+  "id": "ama-suite",
+  "title": "Die Meeressuite",
+  "intro": "Die Suite mit dem schönsten Blick auf das Meer!",
+  "outro": "Die Villa Bella Vista strahlt! Signora Lucia kocht ein Festmahl für alle.",
+  "tasks": [
+    {
+      "id": "bed",
+      "title": "Bett",
+      "cost": 5
+    },
+    {
+      "id": "chair",
+      "title": "Sessel",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    },
+    {
+      "id": "vanity",
+      "title": "Frisiertisch",
+      "cost": 5
+    },
+    {
+      "id": "curtains",
+      "title": "Vorhänge",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Zitronenbäumchen",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/bellavista/tiles/",
+  "tileNames": [
+    "Tomaten",
+    "Majolika",
+    "Zitronensterne",
+    "Basilikum",
+    "Lavendel",
+    "Orangenherzen"
+  ]
+}

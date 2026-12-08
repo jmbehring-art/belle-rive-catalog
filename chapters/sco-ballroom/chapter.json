@@ -1,0 +1,52 @@
+{
+  "id": "sco-ballroom",
+  "title": "Der Rittersaal",
+  "intro": "Hier soll wieder getanzt werden – mit Dudelsack!",
+  "outro": "Was für ein Fest! Nur noch die Turmsuite.",
+  "tasks": [
+    {
+      "id": "chandelier",
+      "title": "Kronleuchter",
+      "cost": 5
+    },
+    {
+      "id": "bagpipes",
+      "title": "Dudelsack",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Buffet",
+      "cost": 5
+    },
+    {
+      "id": "banners",
+      "title": "Banner",
+      "cost": 5
+    },
+    {
+      "id": "chairs",
+      "title": "Stühle",
+      "cost": 5
+    },
+    {
+      "id": "piano",
+      "title": "Klavier",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/glenmoor/tiles/",
+  "tileNames": [
+    "Knöpfe",
+    "Tartan-Kacheln",
+    "Goldsterne",
+    "Tannen",
+    "Disteln",
+    "Keksherzen"
+  ]
+}

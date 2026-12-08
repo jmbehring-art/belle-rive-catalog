@@ -1,0 +1,43 @@
+{
+  "id": "tow-ballroom",
+  "title": "Der Ballsaal",
+  "intro": "Der schönste Ballsaal der ganzen Riviera!",
+  "outro": "Der Saal funkelt! Nur noch die Turmspitze.",
+  "tasks": [
+    {
+      "id": "chandelier",
+      "title": "Kronleuchter",
+      "cost": 5
+    },
+    {
+      "id": "orchestra",
+      "title": "Orchester",
+      "cost": 5
+    },
+    {
+      "id": "tables",
+      "title": "Tische",
+      "cost": 5
+    },
+    {
+      "id": "curtains",
+      "title": "Vorhänge",
+      "cost": 5
+    },
+    {
+      "id": "flowers",
+      "title": "Blumen",
+      "cost": 5
+    },
+    {
+      "id": "ball",
+      "title": "Discokugel",
+      "cost": 5
+    },
+    {
+      "id": "chairs",
+      "title": "Stühle",
+      "cost": 5
+    }
+  ]
+}

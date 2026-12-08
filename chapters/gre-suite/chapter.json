@@ -1,0 +1,52 @@
+{
+  "id": "gre-suite",
+  "title": "Die Kuppel-Suite",
+  "intro": "Die schönste Suite unter der blauen Kuppel!",
+  "outro": "Das Hotel Anemos strahlt wieder! Nikos tanzt vor Freude.",
+  "tasks": [
+    {
+      "id": "bed",
+      "title": "Bett",
+      "cost": 5
+    },
+    {
+      "id": "chair",
+      "title": "Sessel",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    },
+    {
+      "id": "vase",
+      "title": "Vase",
+      "cost": 5
+    },
+    {
+      "id": "curtains",
+      "title": "Vorhänge",
+      "cost": 5
+    },
+    {
+      "id": "tub",
+      "title": "Badewanne",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/anemos/tiles/",
+  "tileNames": [
+    "Perlen",
+    "Kuppelkacheln",
+    "Sonnensterne",
+    "Olivenzweige",
+    "Glasrauten",
+    "Pfirsichherzen"
+  ]
+}

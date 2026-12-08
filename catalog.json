@@ -60,6 +60,60 @@
       "title": "Belle Rive – Das Dachgeschoss",
       "place": "An der Riviera",
       "exterior": "hotels/bellerive/attic.jpg"
+    },
+    {
+      "id": "anemos",
+      "title": "Hotel Anemos",
+      "place": "Auf Santorini",
+      "exterior": "hotels/anemos/exterior.jpg"
+    },
+    {
+      "id": "glenmoor",
+      "title": "Glenmoor Castle",
+      "place": "In den Highlands",
+      "exterior": "hotels/glenmoor/exterior.jpg"
+    },
+    {
+      "id": "bellerive-bath",
+      "title": "Belle Rive – Das Badehaus",
+      "place": "An der Riviera",
+      "exterior": "hotels/bellerive/bath.jpg"
+    },
+    {
+      "id": "duna",
+      "title": "Grand Hotel Duna",
+      "place": "In Budapest",
+      "exterior": "hotels/duna/exterior.jpg"
+    },
+    {
+      "id": "lumiere",
+      "title": "Hôtel Lumière",
+      "place": "In Paris",
+      "exterior": "hotels/lumiere/exterior.jpg"
+    },
+    {
+      "id": "bellerive-tower",
+      "title": "Belle Rive – Der Ballsaal-Turm",
+      "place": "An der Riviera",
+      "exterior": "hotels/bellerive/tower.jpg"
+    },
+    {
+      "id": "nilpalast",
+      "title": "Nil-Palast",
+      "place": "In Kairo",
+      "exterior": "hotels/nilpalast/exterior.jpg"
+    },
+    {
+      "id": "bellavista",
+      "title": "Villa Bella Vista",
+      "place": "An der Amalfiküste",
+      "exterior": "hotels/bellavista/exterior.jpg"
+    },
+    {
+      "id": "bellerive-station",
+      "title": "Belle Rive – Der Bahnhof",
+      "place": "An der Riviera",
+      "exterior": "hotels/bellerive/station.jpg"
     }
   ],
   "chapters": [
@@ -742,6 +796,606 @@
       "hash": "dafe4c9c94e9a502",
       "first": 2681,
       "last": 2720
+    },
+    {
+      "id": "gre-hall",
+      "title": "Die weiße Halle",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "anemos",
+      "hash": "961b3528829d65d4",
+      "first": 2721,
+      "last": 2760
+    },
+    {
+      "id": "gre-tavern",
+      "title": "Die Taverne",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "anemos",
+      "hash": "d1911e99619f7def",
+      "first": 2761,
+      "last": 2800
+    },
+    {
+      "id": "gre-pool",
+      "title": "Der Felsenpool",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "anemos",
+      "hash": "05d6590dfeee18bb",
+      "first": 2801,
+      "last": 2840
+    },
+    {
+      "id": "gre-mill",
+      "title": "Die Windmühle",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "anemos",
+      "hash": "4d389d83ffc03ebc",
+      "first": 2841,
+      "last": 2880
+    },
+    {
+      "id": "gre-chapel",
+      "title": "Die kleine Kapelle",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "anemos",
+      "hash": "93bf05064ccbd3a8",
+      "first": 2881,
+      "last": 2920
+    },
+    {
+      "id": "gre-cellar",
+      "title": "Der Weinkeller",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "anemos",
+      "hash": "0d91b406797f29f5",
+      "first": 2921,
+      "last": 2960
+    },
+    {
+      "id": "gre-harbour",
+      "title": "Der kleine Hafen",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "anemos",
+      "hash": "62308d0e24d60a53",
+      "first": 2961,
+      "last": 3000
+    },
+    {
+      "id": "gre-suite",
+      "title": "Die Kuppel-Suite",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "anemos",
+      "hash": "bbb0b501bdf9bc1e",
+      "first": 3001,
+      "last": 3040
+    },
+    {
+      "id": "sco-hall",
+      "title": "Die Ahnenhalle",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "glenmoor",
+      "hash": "5c56c2be8bb25468",
+      "first": 3041,
+      "last": 3080
+    },
+    {
+      "id": "sco-library",
+      "title": "Die Bibliothek",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "glenmoor",
+      "hash": "9fabb3aff23df49d",
+      "first": 3081,
+      "last": 3120
+    },
+    {
+      "id": "sco-whisky",
+      "title": "Die Whisky-Stube",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "glenmoor",
+      "hash": "42409e23f5afc1f7",
+      "first": 3121,
+      "last": 3160
+    },
+    {
+      "id": "sco-conservatory",
+      "title": "Der Wintergarten",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "glenmoor",
+      "hash": "68a8bf465496087a",
+      "first": 3161,
+      "last": 3200
+    },
+    {
+      "id": "sco-boathouse",
+      "title": "Das Bootshaus am See",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "glenmoor",
+      "hash": "355f3a16c1608881",
+      "first": 3201,
+      "last": 3240
+    },
+    {
+      "id": "sco-stable",
+      "title": "Die Ställe",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "glenmoor",
+      "hash": "fb0a68198997b2da",
+      "first": 3241,
+      "last": 3280
+    },
+    {
+      "id": "sco-ballroom",
+      "title": "Der Rittersaal",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "glenmoor",
+      "hash": "c5cf26bdf8acf085",
+      "first": 3281,
+      "last": 3320
+    },
+    {
+      "id": "sco-tower",
+      "title": "Die Turmsuite",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "glenmoor",
+      "hash": "3ff3788baead2c24",
+      "first": 3321,
+      "last": 3360
+    },
+    {
+      "id": "bad-cabins",
+      "title": "Die Badekabinen",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellerive-bath",
+      "hash": "6c45142a5c6ebc8a",
+      "first": 3361,
+      "last": 3400
+    },
+    {
+      "id": "bad-cafe",
+      "title": "Das Strandcafé",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellerive-bath",
+      "hash": "f1aed71594819b22",
+      "first": 3401,
+      "last": 3440
+    },
+    {
+      "id": "bad-pier",
+      "title": "Der Badesteg",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellerive-bath",
+      "hash": "9e5522cd6d96fd3b",
+      "first": 3441,
+      "last": 3480
+    },
+    {
+      "id": "bad-spa",
+      "title": "Der Ruheraum",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellerive-bath",
+      "hash": "c1d0cb53b84110d6",
+      "first": 3481,
+      "last": 3520
+    },
+    {
+      "id": "bud-hall",
+      "title": "Die Mosaikhalle",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "duna",
+      "hash": "0964f494b3dacba4",
+      "first": 3521,
+      "last": 3560
+    },
+    {
+      "id": "bud-pool",
+      "title": "Das Thermalbecken",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "duna",
+      "hash": "d9561ca6791236b1",
+      "first": 3561,
+      "last": 3600
+    },
+    {
+      "id": "bud-steam",
+      "title": "Das Dampfbad",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "duna",
+      "hash": "f00b4513c31a6d87",
+      "first": 3601,
+      "last": 3640
+    },
+    {
+      "id": "bud-cafe",
+      "title": "Das Kaffeehaus",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "duna",
+      "hash": "fe7593b8d90af4aa",
+      "first": 3641,
+      "last": 3680
+    },
+    {
+      "id": "bud-ballroom",
+      "title": "Der Spiegelsaal",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "duna",
+      "hash": "73cb4c3f06e63ba7",
+      "first": 3681,
+      "last": 3720
+    },
+    {
+      "id": "bud-terrace",
+      "title": "Die Donauterrasse",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "duna",
+      "hash": "b2a3a6571cebb751",
+      "first": 3721,
+      "last": 3760
+    },
+    {
+      "id": "bud-library",
+      "title": "Die Bibliothek",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "duna",
+      "hash": "6478360a7a5070c7",
+      "first": 3761,
+      "last": 3800
+    },
+    {
+      "id": "bud-suite",
+      "title": "Die Kaisersuite",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "duna",
+      "hash": "b8a2dfe0dff97637",
+      "first": 3801,
+      "last": 3840
+    },
+    {
+      "id": "par-hall",
+      "title": "Die Lichterhalle",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "lumiere",
+      "hash": "d38699887d48d8ff",
+      "first": 3841,
+      "last": 3880
+    },
+    {
+      "id": "par-cabaret",
+      "title": "Das Varieté",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "lumiere",
+      "hash": "d6a5fb8c06fb3dbb",
+      "first": 3881,
+      "last": 3920
+    },
+    {
+      "id": "par-bistro",
+      "title": "Das Bistro",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "lumiere",
+      "hash": "800be65b1d14c07a",
+      "first": 3921,
+      "last": 3960
+    },
+    {
+      "id": "par-fashion",
+      "title": "Die Modesuite",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "lumiere",
+      "hash": "2aba022239b1b959",
+      "first": 3961,
+      "last": 4000
+    },
+    {
+      "id": "par-roof",
+      "title": "Der Dachgarten",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "lumiere",
+      "hash": "20eab60a30090d98",
+      "first": 4001,
+      "last": 4040
+    },
+    {
+      "id": "par-perfume",
+      "title": "Die Parfümerie",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "lumiere",
+      "hash": "cebf91394383ba64",
+      "first": 4041,
+      "last": 4080
+    },
+    {
+      "id": "par-salon",
+      "title": "Der Künstlersalon",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "lumiere",
+      "hash": "a0bc88cf83d7c2f0",
+      "first": 4081,
+      "last": 4120
+    },
+    {
+      "id": "par-suite",
+      "title": "Die Eiffelturm-Suite",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "lumiere",
+      "hash": "927aa9b039179b4c",
+      "first": 4121,
+      "last": 4160
+    },
+    {
+      "id": "tow-stairs",
+      "title": "Das Treppenhaus",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellerive-tower",
+      "hash": "589cbd991f722ef1",
+      "first": 4161,
+      "last": 4200
+    },
+    {
+      "id": "tow-bar",
+      "title": "Die Cocktailbar",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellerive-tower",
+      "hash": "548b5ec67ad35144",
+      "first": 4201,
+      "last": 4240
+    },
+    {
+      "id": "tow-ballroom",
+      "title": "Der Ballsaal",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellerive-tower",
+      "hash": "be1c92047e661c0e",
+      "first": 4241,
+      "last": 4280
+    },
+    {
+      "id": "tow-top",
+      "title": "Die Turmspitze",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellerive-tower",
+      "hash": "d803916dcbdf92ac",
+      "first": 4281,
+      "last": 4320
+    },
+    {
+      "id": "egy-hall",
+      "title": "Die Säulenhalle",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "nilpalast",
+      "hash": "5eeaeacd744c014c",
+      "first": 4321,
+      "last": 4360
+    },
+    {
+      "id": "egy-tea",
+      "title": "Die Teehalle",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "nilpalast",
+      "hash": "3905ef68db22d128",
+      "first": 4361,
+      "last": 4400
+    },
+    {
+      "id": "egy-museum",
+      "title": "Die Museumsgalerie",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "nilpalast",
+      "hash": "87d635a487254f0c",
+      "first": 4401,
+      "last": 4440
+    },
+    {
+      "id": "egy-pool",
+      "title": "Der Palmengarten",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "nilpalast",
+      "hash": "c004c9563e4314de",
+      "first": 4441,
+      "last": 4480
+    },
+    {
+      "id": "egy-dock",
+      "title": "Der Nil-Anleger",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "nilpalast",
+      "hash": "a967108ffe19e634",
+      "first": 4481,
+      "last": 4520
+    },
+    {
+      "id": "egy-roof",
+      "title": "Die Dachterrasse",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "nilpalast",
+      "hash": "ab4df5142156d43d",
+      "first": 4521,
+      "last": 4560
+    },
+    {
+      "id": "egy-bazaar",
+      "title": "Der Hotelbasar",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "nilpalast",
+      "hash": "47a30262c0995398",
+      "first": 4561,
+      "last": 4600
+    },
+    {
+      "id": "egy-suite",
+      "title": "Die Pharaonensuite",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "nilpalast",
+      "hash": "7df6fc17e7bdc4d3",
+      "first": 4601,
+      "last": 4640
+    },
+    {
+      "id": "ama-hall",
+      "title": "Die Majolika-Halle",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellavista",
+      "hash": "15062f37a14ff8da",
+      "first": 4641,
+      "last": 4680
+    },
+    {
+      "id": "ama-kitchen",
+      "title": "Die Zitronenküche",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellavista",
+      "hash": "cdf4d9aa789d577c",
+      "first": 4681,
+      "last": 4720
+    },
+    {
+      "id": "ama-pergola",
+      "title": "Die Pergola",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellavista",
+      "hash": "8cc9102ed61249b2",
+      "first": 4721,
+      "last": 4760
+    },
+    {
+      "id": "ama-grove",
+      "title": "Der Zitronenhain",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellavista",
+      "hash": "ef5cd27a5d8af2d0",
+      "first": 4761,
+      "last": 4800
+    },
+    {
+      "id": "ama-cove",
+      "title": "Die kleine Bucht",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellavista",
+      "hash": "0c22306e29281608",
+      "first": 4801,
+      "last": 4840
+    },
+    {
+      "id": "ama-chapel",
+      "title": "Die Felsenkapelle",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellavista",
+      "hash": "a019e1e841bb4efc",
+      "first": 4841,
+      "last": 4880
+    },
+    {
+      "id": "ama-music",
+      "title": "Der Musiksalon",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellavista",
+      "hash": "4b505a04583c78ab",
+      "first": 4881,
+      "last": 4920
+    },
+    {
+      "id": "ama-suite",
+      "title": "Die Meeressuite",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellavista",
+      "hash": "94fa5f2bf95c63bf",
+      "first": 4921,
+      "last": 4960
+    },
+    {
+      "id": "sta-hall",
+      "title": "Die Bahnhofshalle",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellerive-station",
+      "hash": "82a9b8df9b4eb280",
+      "first": 4961,
+      "last": 5000
+    },
+    {
+      "id": "sta-waiting",
+      "title": "Der Wartesaal",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellerive-station",
+      "hash": "eda9ac3df28dd0b3",
+      "first": 5001,
+      "last": 5040
+    },
+    {
+      "id": "sta-platform",
+      "title": "Der Bahnsteig",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellerive-station",
+      "hash": "0a3dfc712c1de9cd",
+      "first": 5041,
+      "last": 5080
+    },
+    {
+      "id": "sta-garage",
+      "title": "Die Automobilgarage",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellerive-station",
+      "hash": "6728494e41d80a0c",
+      "first": 5081,
+      "last": 5120
     }
   ]
 }

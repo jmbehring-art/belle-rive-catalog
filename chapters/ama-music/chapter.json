@@ -1,0 +1,52 @@
+{
+  "id": "ama-music",
+  "title": "Der Musiksalon",
+  "intro": "Signora Lucias Mann hat hier Mandoline gespielt.",
+  "outro": "Che bella musica! Nur noch die Meeressuite.",
+  "tasks": [
+    {
+      "id": "piano",
+      "title": "Klavier",
+      "cost": 5
+    },
+    {
+      "id": "mandolin",
+      "title": "Mandoline",
+      "cost": 5
+    },
+    {
+      "id": "sofa",
+      "title": "Sofa",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Leuchter",
+      "cost": 5
+    },
+    {
+      "id": "stand",
+      "title": "Notenständer",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Blumen",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/bellavista/tiles/",
+  "tileNames": [
+    "Tomaten",
+    "Majolika",
+    "Zitronensterne",
+    "Basilikum",
+    "Lavendel",
+    "Orangenherzen"
+  ]
+}
