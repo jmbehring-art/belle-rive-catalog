@@ -569,5 +569,10 @@
         }
       ]
     }
+  ],
+  "rescueScenes": [
+    "elevator",
+    "water",
+    "snow"
   ]
 }
