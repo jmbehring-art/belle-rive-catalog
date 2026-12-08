@@ -1,0 +1,52 @@
+{
+  "id": "nor-dock",
+  "title": "Der Bootssteg",
+  "intro": "Ohne Boote kein Fjordhotel! Henrik will wieder Ausflüge anbieten.",
+  "outro": "Leinen los! Als Nächstes wärmen wir uns in der Sauna auf.",
+  "tasks": [
+    {
+      "id": "boat",
+      "title": "Ruderboot",
+      "cost": 5
+    },
+    {
+      "id": "nets",
+      "title": "Netze",
+      "cost": 5
+    },
+    {
+      "id": "barrels",
+      "title": "Fässer",
+      "cost": 5
+    },
+    {
+      "id": "lamps",
+      "title": "Laternen",
+      "cost": 5
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 5
+    },
+    {
+      "id": "flags",
+      "title": "Wimpel",
+      "cost": 5
+    },
+    {
+      "id": "rack",
+      "title": "Angelruten",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/nordlys/tiles/",
+  "tileNames": [
+    "Bojen",
+    "Strickkacheln",
+    "Polarsterne",
+    "Segel",
+    "Nordlicht-Kristalle",
+    "Moltebeer-Herzen"
+  ]
+}

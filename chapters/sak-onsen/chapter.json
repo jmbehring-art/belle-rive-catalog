@@ -1,0 +1,52 @@
+{
+  "id": "sak-onsen",
+  "title": "Das Onsen-Bad",
+  "intro": "Ein echtes heißes Bad! Die Quelle ist da – nur alles andere fehlt.",
+  "outro": "Herrlich warm! Weiter in den Speisesaal.",
+  "tasks": [
+    {
+      "id": "water",
+      "title": "Wasser",
+      "cost": 5
+    },
+    {
+      "id": "buckets",
+      "title": "Holzeimer",
+      "cost": 5
+    },
+    {
+      "id": "towels",
+      "title": "Tücher",
+      "cost": 5
+    },
+    {
+      "id": "lantern",
+      "title": "Laterne",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Farn",
+      "cost": 5
+    },
+    {
+      "id": "screen",
+      "title": "Sichtschutz",
+      "cost": 5
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/sakura/tiles/",
+  "tileNames": [
+    "Laternen",
+    "Fliesen",
+    "Konpeito",
+    "Matcha-Berge",
+    "Drachen",
+    "Kaki-Herzen"
+  ]
+}

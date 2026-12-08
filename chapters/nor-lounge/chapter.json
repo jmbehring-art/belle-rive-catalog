@@ -1,0 +1,52 @@
+{
+  "id": "nor-lounge",
+  "title": "Die Kaminstube",
+  "intro": "Hier wärmen sich die Fischer nach der Arbeit auf. Machen wir es gemütlich!",
+  "outro": "So warm und gemütlich! Weiter in den Speisesaal.",
+  "tasks": [
+    {
+      "id": "fire",
+      "title": "Kaminfeuer",
+      "cost": 5
+    },
+    {
+      "id": "armchairs",
+      "title": "Ohrensessel",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Teetisch",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Fell",
+      "cost": 5
+    },
+    {
+      "id": "shelf",
+      "title": "Regal",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Laterne",
+      "cost": 5
+    },
+    {
+      "id": "basket",
+      "title": "Holzkorb",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/nordlys/tiles/",
+  "tileNames": [
+    "Bojen",
+    "Strickkacheln",
+    "Polarsterne",
+    "Segel",
+    "Nordlicht-Kristalle",
+    "Moltebeer-Herzen"
+  ]
+}

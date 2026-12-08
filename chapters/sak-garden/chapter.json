@@ -1,0 +1,52 @@
+{
+  "id": "sak-garden",
+  "title": "Der Zen-Garten",
+  "intro": "Der Garten ist verwildert. Gemeinsam bringen wir ihn wieder ins Gleichgewicht.",
+  "outro": "Ganz still und friedlich! Jetzt ins warme Onsen-Bad.",
+  "tasks": [
+    {
+      "id": "rocks",
+      "title": "Steine",
+      "cost": 5
+    },
+    {
+      "id": "lantern",
+      "title": "Steinlaterne",
+      "cost": 5
+    },
+    {
+      "id": "tree",
+      "title": "Kirschbaum",
+      "cost": 5
+    },
+    {
+      "id": "bridge",
+      "title": "Brücke",
+      "cost": 5
+    },
+    {
+      "id": "pond",
+      "title": "Teich",
+      "cost": 5
+    },
+    {
+      "id": "bamboo",
+      "title": "Bambusbrunnen",
+      "cost": 5
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/sakura/tiles/",
+  "tileNames": [
+    "Laternen",
+    "Fliesen",
+    "Konpeito",
+    "Matcha-Berge",
+    "Drachen",
+    "Kaki-Herzen"
+  ]
+}

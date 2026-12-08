@@ -1,0 +1,52 @@
+{
+  "id": "nor-sauna",
+  "title": "Die Sauna",
+  "intro": "Eine echte nordische Sauna – Henrik schwört darauf. Ich lieber auf Tee.",
+  "outro": "Herrlich entspannend! Ab in die Fischerküche.",
+  "tasks": [
+    {
+      "id": "stove",
+      "title": "Saunaofen",
+      "cost": 5
+    },
+    {
+      "id": "towels",
+      "title": "Handtücher",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Birkenzweige",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 5
+    },
+    {
+      "id": "tub",
+      "title": "Badezuber",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Matte",
+      "cost": 5
+    },
+    {
+      "id": "pitcher",
+      "title": "Krug",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/nordlys/tiles/",
+  "tileNames": [
+    "Bojen",
+    "Strickkacheln",
+    "Polarsterne",
+    "Segel",
+    "Nordlicht-Kristalle",
+    "Moltebeer-Herzen"
+  ]
+}

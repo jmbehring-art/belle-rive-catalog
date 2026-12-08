@@ -1,0 +1,52 @@
+{
+  "id": "sak-tea",
+  "title": "Das Teehaus",
+  "intro": "Die Teezeremonie ist Madame Harukos ganzer Stolz.",
+  "outro": "So ruhig und schön! Jetzt in den Zen-Garten.",
+  "tasks": [
+    {
+      "id": "table",
+      "title": "Teetisch",
+      "cost": 5
+    },
+    {
+      "id": "cushions",
+      "title": "Sitzkissen",
+      "cost": 5
+    },
+    {
+      "id": "scroll",
+      "title": "Schriftrolle",
+      "cost": 5
+    },
+    {
+      "id": "ikebana",
+      "title": "Ikebana",
+      "cost": 5
+    },
+    {
+      "id": "kettle",
+      "title": "Teekessel",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 5
+    },
+    {
+      "id": "shelf",
+      "title": "Regal",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/sakura/tiles/",
+  "tileNames": [
+    "Laternen",
+    "Fliesen",
+    "Konpeito",
+    "Matcha-Berge",
+    "Drachen",
+    "Kaki-Herzen"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "sak-bridge",
+  "title": "Die Lampionbrücke",
+  "intro": "Am Abend sollen hier hundert Lampions leuchten.",
+  "outro": "Wie ein Märchen! Jetzt die Bibliothek.",
+  "tasks": [
+    {
+      "id": "lanterns",
+      "title": "Lampions",
+      "cost": 5
+    },
+    {
+      "id": "boat",
+      "title": "Boot",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Tisch",
+      "cost": 5
+    },
+    {
+      "id": "cushions",
+      "title": "Kissen",
+      "cost": 5
+    },
+    {
+      "id": "tree",
+      "title": "Kirschbaum",
+      "cost": 5
+    },
+    {
+      "id": "lantern",
+      "title": "Steinlaterne",
+      "cost": 5
+    },
+    {
+      "id": "umbrella",
+      "title": "Schirm",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/sakura/tiles/",
+  "tileNames": [
+    "Laternen",
+    "Fliesen",
+    "Konpeito",
+    "Matcha-Berge",
+    "Drachen",
+    "Kaki-Herzen"
+  ]
+}

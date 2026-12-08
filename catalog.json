@@ -526,12 +526,12 @@
     {
       "id": "garden-orangery",
       "title": "Die Orangerie",
-      "version": 2,
+      "version": 3,
       "minApp": "0.23.0",
       "hotel": "bellerive-garden",
-      "hash": "a70630f7a72ccc86",
+      "hash": "17d21de3eb3586eb",
       "first": 1841,
-      "last": 1866
+      "last": 1880
     },
     {
       "id": "garden-tennis",
@@ -542,6 +542,206 @@
       "hash": "06abe7206e10bcf9",
       "first": 1881,
       "last": 1920
+    },
+    {
+      "id": "nor-hall",
+      "title": "Die Empfangshalle",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "nordlys",
+      "hash": "c5acb652743dfc98",
+      "first": 1921,
+      "last": 1960
+    },
+    {
+      "id": "nor-lounge",
+      "title": "Die Kaminstube",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "nordlys",
+      "hash": "ed71f1f19fd8c8eb",
+      "first": 1961,
+      "last": 2000
+    },
+    {
+      "id": "nor-dining",
+      "title": "Der Speisesaal",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "nordlys",
+      "hash": "34359bf7a1765599",
+      "first": 2001,
+      "last": 2040
+    },
+    {
+      "id": "nor-dock",
+      "title": "Der Bootssteg",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "nordlys",
+      "hash": "1cfcdec0039bf688",
+      "first": 2041,
+      "last": 2080
+    },
+    {
+      "id": "nor-sauna",
+      "title": "Die Sauna",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "nordlys",
+      "hash": "f485288fa5bcbce9",
+      "first": 2081,
+      "last": 2120
+    },
+    {
+      "id": "nor-kitchen",
+      "title": "Die Fischerküche",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "nordlys",
+      "hash": "c73fc469235d36fb",
+      "first": 2121,
+      "last": 2160
+    },
+    {
+      "id": "nor-tower",
+      "title": "Der Nordlicht-Turm",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "nordlys",
+      "hash": "6bdc5fea27261936",
+      "first": 2161,
+      "last": 2200
+    },
+    {
+      "id": "nor-suite",
+      "title": "Die Kapitänssuite",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "nordlys",
+      "hash": "c4370087adc659fb",
+      "first": 2201,
+      "last": 2240
+    },
+    {
+      "id": "sak-hall",
+      "title": "Die Eingangshalle",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "sakura",
+      "hash": "e9225c71903d6624",
+      "first": 2241,
+      "last": 2280
+    },
+    {
+      "id": "sak-tea",
+      "title": "Das Teehaus",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "sakura",
+      "hash": "6b6399bdb77b8c13",
+      "first": 2281,
+      "last": 2320
+    },
+    {
+      "id": "sak-garden",
+      "title": "Der Zen-Garten",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "sakura",
+      "hash": "c7fcdb6c07af0811",
+      "first": 2321,
+      "last": 2360
+    },
+    {
+      "id": "sak-onsen",
+      "title": "Das Onsen-Bad",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "sakura",
+      "hash": "c3fbd5c3d834faf4",
+      "first": 2361,
+      "last": 2400
+    },
+    {
+      "id": "sak-dining",
+      "title": "Der Speisesaal",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "sakura",
+      "hash": "c680b5f95f75db61",
+      "first": 2401,
+      "last": 2440
+    },
+    {
+      "id": "sak-bridge",
+      "title": "Die Lampionbrücke",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "sakura",
+      "hash": "1bbd4b5afef5bd1d",
+      "first": 2441,
+      "last": 2480
+    },
+    {
+      "id": "sak-library",
+      "title": "Die Bibliothek",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "sakura",
+      "hash": "159028e8b8fb139a",
+      "first": 2481,
+      "last": 2520
+    },
+    {
+      "id": "sak-suite",
+      "title": "Die Kirschblüten-Suite",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "sakura",
+      "hash": "a90a228d1bce9822",
+      "first": 2521,
+      "last": 2560
+    },
+    {
+      "id": "att-studio",
+      "title": "Das Maleratelier",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellerive-attic",
+      "hash": "bb833b4064078990",
+      "first": 2561,
+      "last": 2600
+    },
+    {
+      "id": "att-observatory",
+      "title": "Die Sternwarte",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellerive-attic",
+      "hash": "dcb6620f3b084e92",
+      "first": 2601,
+      "last": 2640
+    },
+    {
+      "id": "att-suite",
+      "title": "Die Penthouse-Suite",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellerive-attic",
+      "hash": "65ead174f3b40f0b",
+      "first": 2641,
+      "last": 2680
+    },
+    {
+      "id": "att-bar",
+      "title": "Die Dachbar",
+      "version": 1,
+      "minApp": "0.23.0",
+      "hotel": "bellerive-attic",
+      "hash": "dafe4c9c94e9a502",
+      "first": 2681,
+      "last": 2720
     }
   ]
 }

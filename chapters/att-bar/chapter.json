@@ -1,0 +1,43 @@
+{
+  "id": "att-bar",
+  "title": "Die Dachbar",
+  "intro": "Ein Cocktail über den Dächern der Riviera – das wird der neue Lieblingsplatz!",
+  "outro": "Das Dachgeschoss ist fertig! Was für ein Ausblick, mein Kind.",
+  "tasks": [
+    {
+      "id": "bar",
+      "title": "Bartheke",
+      "cost": 5
+    },
+    {
+      "id": "stools",
+      "title": "Barhocker",
+      "cost": 5
+    },
+    {
+      "id": "lights",
+      "title": "Lichterkette",
+      "cost": 5
+    },
+    {
+      "id": "loungers",
+      "title": "Lounge",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Zitronenbäume",
+      "cost": 5
+    },
+    {
+      "id": "umbrella",
+      "title": "Schirm",
+      "cost": 5
+    },
+    {
+      "id": "gramophone",
+      "title": "Grammophon",
+      "cost": 5
+    }
+  ]
+}

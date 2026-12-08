@@ -1,0 +1,43 @@
+{
+  "id": "att-observatory",
+  "title": "Die Sternwarte",
+  "intro": "Mein Vater hat hier oben die Sterne beobachtet. Lass uns die Sternwarte wieder öffnen!",
+  "outro": "Sternschnuppen! Jetzt die Penthouse-Suite.",
+  "tasks": [
+    {
+      "id": "telescope",
+      "title": "Teleskop",
+      "cost": 5
+    },
+    {
+      "id": "chair",
+      "title": "Sessel",
+      "cost": 5
+    },
+    {
+      "id": "globe",
+      "title": "Himmelsglobus",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Tisch",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Laterne",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    },
+    {
+      "id": "shelf",
+      "title": "Regal",
+      "cost": 5
+    }
+  ]
+}

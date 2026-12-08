@@ -1,0 +1,52 @@
+{
+  "id": "nor-suite",
+  "title": "Die Kapitänssuite",
+  "intro": "Die schönste Suite des Hauses – mit Blick auf den Fjord. Kapitän Henrik ist schon ganz aufgeregt.",
+  "outro": "Das Hotel Nordlys strahlt wieder! Henrik hat Tränen in den Augen.",
+  "tasks": [
+    {
+      "id": "bed",
+      "title": "Himmelbett",
+      "cost": 5
+    },
+    {
+      "id": "chest",
+      "title": "Seemannskiste",
+      "cost": 5
+    },
+    {
+      "id": "wardrobe",
+      "title": "Schrank",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    },
+    {
+      "id": "ship",
+      "title": "Schiffsmodell",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Nachttischlampe",
+      "cost": 5
+    },
+    {
+      "id": "curtains",
+      "title": "Vorhänge",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/nordlys/tiles/",
+  "tileNames": [
+    "Bojen",
+    "Strickkacheln",
+    "Polarsterne",
+    "Segel",
+    "Nordlicht-Kristalle",
+    "Moltebeer-Herzen"
+  ]
+}

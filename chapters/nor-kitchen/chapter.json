@@ -1,0 +1,52 @@
+{
+  "id": "nor-kitchen",
+  "title": "Die Fischerküche",
+  "intro": "Henriks Fischsuppe ist berühmt – wenn die Küche wieder läuft.",
+  "outro": "Es duftet wunderbar! Jetzt hinauf in den Nordlicht-Turm.",
+  "tasks": [
+    {
+      "id": "stove",
+      "title": "Herd",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Arbeitstisch",
+      "cost": 5
+    },
+    {
+      "id": "shelf",
+      "title": "Geschirrregal",
+      "cost": 5
+    },
+    {
+      "id": "copper",
+      "title": "Kupfertöpfe",
+      "cost": 5
+    },
+    {
+      "id": "herbs",
+      "title": "Kräuter",
+      "cost": 5
+    },
+    {
+      "id": "barrel",
+      "title": "Heringsfass",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/nordlys/tiles/",
+  "tileNames": [
+    "Bojen",
+    "Strickkacheln",
+    "Polarsterne",
+    "Segel",
+    "Nordlicht-Kristalle",
+    "Moltebeer-Herzen"
+  ]
+}

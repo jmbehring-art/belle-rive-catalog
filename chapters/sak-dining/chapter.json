@@ -1,0 +1,52 @@
+{
+  "id": "sak-dining",
+  "title": "Der Speisesaal",
+  "intro": "Hier treffen sich Ost und West – französisches Frühstück und japanisches Abendessen.",
+  "outro": "Ein Festmahl! Jetzt zur Lampionbrücke.",
+  "tasks": [
+    {
+      "id": "table",
+      "title": "Tafel",
+      "cost": 5
+    },
+    {
+      "id": "chairs",
+      "title": "Stühle",
+      "cost": 5
+    },
+    {
+      "id": "buffet",
+      "title": "Buffet",
+      "cost": 5
+    },
+    {
+      "id": "chandelier",
+      "title": "Kronleuchter",
+      "cost": 5
+    },
+    {
+      "id": "curtains",
+      "title": "Vorhänge",
+      "cost": 5
+    },
+    {
+      "id": "vase",
+      "title": "Vase",
+      "cost": 5
+    },
+    {
+      "id": "screen",
+      "title": "Paravent",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/sakura/tiles/",
+  "tileNames": [
+    "Laternen",
+    "Fliesen",
+    "Konpeito",
+    "Matcha-Berge",
+    "Drachen",
+    "Kaki-Herzen"
+  ]
+}

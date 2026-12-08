@@ -1,0 +1,66 @@
+{
+  "id": "sak-hall",
+  "title": "Die Eingangshalle",
+  "intro": "Madame Haruko und ich haben uns vor vielen Jahren in Paris kennengelernt. Ihr Hotel in Kyoto braucht uns!",
+  "outro": "Wunderschön! Weiter ins Teehaus.",
+  "tasks": [
+    {
+      "id": "desk",
+      "title": "Empfang",
+      "cost": 5
+    },
+    {
+      "id": "lantern",
+      "title": "Hängelampe",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Läufer",
+      "cost": 5
+    },
+    {
+      "id": "screen",
+      "title": "Paravent",
+      "cost": 5
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Bonsai",
+      "cost": 5
+    },
+    {
+      "id": "vase",
+      "title": "Vase",
+      "cost": 5
+    }
+  ],
+  "story": [
+    {
+      "img": "story1.jpg",
+      "text": "Ein Brief mit Kirschblüten: Madame Haruko lädt nach Kyoto ein."
+    },
+    {
+      "img": "story2.jpg",
+      "text": "Eine lange Reise mit Schiff und Eisenbahn."
+    },
+    {
+      "img": "story3.jpg",
+      "text": "Das Hotel Sakura – ein Juwel unter Kirschbäumen."
+    }
+  ],
+  "tiles": "skins/sakura/tiles/",
+  "tileNames": [
+    "Laternen",
+    "Fliesen",
+    "Konpeito",
+    "Matcha-Berge",
+    "Drachen",
+    "Kaki-Herzen"
+  ]
+}

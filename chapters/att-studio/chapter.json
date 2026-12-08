@@ -1,0 +1,53 @@
+{
+  "id": "att-studio",
+  "title": "Das Maleratelier",
+  "intro": "Hier oben hat früher ein berühmter Maler gewohnt. Daraus machen wir ein Atelier für unsere Gäste!",
+  "outro": "Ein Paradies für Künstler! Weiter zur Sternwarte.",
+  "tasks": [
+    {
+      "id": "easel",
+      "title": "Staffelei",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Maltisch",
+      "cost": 5
+    },
+    {
+      "id": "sofa",
+      "title": "Sofa",
+      "cost": 5
+    },
+    {
+      "id": "canvases",
+      "title": "Leinwände",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Pflanzen",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    }
+  ],
+  "story": [
+    {
+      "img": "story1.jpg",
+      "text": "Zurück im Belle Rive – und oben unter dem Dach wartet noch ein Schatz."
+    },
+    {
+      "img": "story2.jpg",
+      "text": "Das vergessene Dachgeschoss: Staub, Kisten – und Meerblick."
+    }
+  ]
+}

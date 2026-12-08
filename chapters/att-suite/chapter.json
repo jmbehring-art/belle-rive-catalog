@@ -1,0 +1,43 @@
+{
+  "id": "att-suite",
+  "title": "Die Penthouse-Suite",
+  "intro": "Die schönste Suite mit Blick über die ganze Riviera!",
+  "outro": "Traumhaft! Zum Schluss noch die Dachbar.",
+  "tasks": [
+    {
+      "id": "bed",
+      "title": "Bett",
+      "cost": 5
+    },
+    {
+      "id": "wardrobe",
+      "title": "Schrank",
+      "cost": 5
+    },
+    {
+      "id": "armchair",
+      "title": "Sessel",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Stehlampe",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    },
+    {
+      "id": "vanity",
+      "title": "Frisiertisch",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Palme",
+      "cost": 5
+    }
+  ]
+}

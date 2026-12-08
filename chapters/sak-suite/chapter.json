@@ -1,0 +1,52 @@
+{
+  "id": "sak-suite",
+  "title": "Die Kirschblüten-Suite",
+  "intro": "Die schönste Suite – mit Kirschblüten vor dem Fenster.",
+  "outro": "Das Hotel Sakura blüht wieder auf! Madame Haruko verneigt sich tief.",
+  "tasks": [
+    {
+      "id": "bed",
+      "title": "Bett",
+      "cost": 5
+    },
+    {
+      "id": "vanity",
+      "title": "Frisiertisch",
+      "cost": 5
+    },
+    {
+      "id": "screen",
+      "title": "Paravent",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Lampe",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    },
+    {
+      "id": "chest",
+      "title": "Truhe",
+      "cost": 5
+    },
+    {
+      "id": "kimono",
+      "title": "Kimono",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/sakura/tiles/",
+  "tileNames": [
+    "Laternen",
+    "Fliesen",
+    "Konpeito",
+    "Matcha-Berge",
+    "Drachen",
+    "Kaki-Herzen"
+  ]
+}

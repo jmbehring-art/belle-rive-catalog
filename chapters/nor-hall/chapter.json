@@ -1,0 +1,66 @@
+{
+  "id": "nor-hall",
+  "title": "Die Empfangshalle",
+  "intro": "Ahoi! Kapitän Henrik und ich sind früher zusammen über alle Meere gesegelt. Sein Hotel braucht uns jetzt.",
+  "outro": "Die Halle sieht aus wie neu! Jetzt die Kaminstube.",
+  "tasks": [
+    {
+      "id": "desk",
+      "title": "Empfang",
+      "cost": 5
+    },
+    {
+      "id": "chandelier",
+      "title": "Geweihleuchter",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    },
+    {
+      "id": "bench",
+      "title": "Bank",
+      "cost": 5
+    },
+    {
+      "id": "anchor",
+      "title": "Anker",
+      "cost": 5
+    },
+    {
+      "id": "plants",
+      "title": "Birkenkübel",
+      "cost": 5
+    },
+    {
+      "id": "clock",
+      "title": "Standuhr",
+      "cost": 5
+    }
+  ],
+  "story": [
+    {
+      "img": "story1.jpg",
+      "text": "Ein Telegramm aus dem Norden: Kapitän Henrik braucht Hilfe für sein Fjordhotel."
+    },
+    {
+      "img": "story2.jpg",
+      "text": "Mit dem Postschiff durch die Fjorde."
+    },
+    {
+      "img": "story3.jpg",
+      "text": "Das Hotel Nordlys – verwittert, aber mit dem schönsten Blick der Welt."
+    }
+  ],
+  "tiles": "skins/nordlys/tiles/",
+  "tileNames": [
+    "Bojen",
+    "Strickkacheln",
+    "Polarsterne",
+    "Segel",
+    "Nordlicht-Kristalle",
+    "Moltebeer-Herzen"
+  ]
+}

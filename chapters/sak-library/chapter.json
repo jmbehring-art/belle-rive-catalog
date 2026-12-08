@@ -1,0 +1,52 @@
+{
+  "id": "sak-library",
+  "title": "Die Bibliothek",
+  "intro": "Madame Haruko sammelt Gedichte aus aller Welt.",
+  "outro": "So viele Geschichten! Nur noch die Kirschblüten-Suite.",
+  "tasks": [
+    {
+      "id": "shelves",
+      "title": "Bücherregal",
+      "cost": 5
+    },
+    {
+      "id": "desk",
+      "title": "Schreibtisch",
+      "cost": 5
+    },
+    {
+      "id": "armchair",
+      "title": "Sessel",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Leselampe",
+      "cost": 5
+    },
+    {
+      "id": "globe",
+      "title": "Globus",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    },
+    {
+      "id": "bonsai",
+      "title": "Bonsai",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/sakura/tiles/",
+  "tileNames": [
+    "Laternen",
+    "Fliesen",
+    "Konpeito",
+    "Matcha-Berge",
+    "Drachen",
+    "Kaki-Herzen"
+  ]
+}

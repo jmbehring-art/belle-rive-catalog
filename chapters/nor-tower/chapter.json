@@ -1,0 +1,52 @@
+{
+  "id": "nor-tower",
+  "title": "Der Nordlicht-Turm",
+  "intro": "Von hier oben sieht man das Nordlicht. Henrik will hier eine Sternwarte für Gäste.",
+  "outro": "Das Nordlicht tanzt für uns! Nur noch die Kapitänssuite.",
+  "tasks": [
+    {
+      "id": "telescope",
+      "title": "Fernrohr",
+      "cost": 5
+    },
+    {
+      "id": "armchair",
+      "title": "Sessel",
+      "cost": 5
+    },
+    {
+      "id": "globe",
+      "title": "Himmelsglobus",
+      "cost": 5
+    },
+    {
+      "id": "rug",
+      "title": "Teppich",
+      "cost": 5
+    },
+    {
+      "id": "table",
+      "title": "Kartentisch",
+      "cost": 5
+    },
+    {
+      "id": "lamp",
+      "title": "Laterne",
+      "cost": 5
+    },
+    {
+      "id": "cushions",
+      "title": "Kissen",
+      "cost": 5
+    }
+  ],
+  "tiles": "skins/nordlys/tiles/",
+  "tileNames": [
+    "Bojen",
+    "Strickkacheln",
+    "Polarsterne",
+    "Segel",
+    "Nordlicht-Kristalle",
+    "Moltebeer-Herzen"
+  ]
+}
