@@ -279,5 +279,276 @@
     "perDay": 5,
     "tilesPerCoin": 4,
     "maxCoins": 80
-  }
+  },
+  "events": [
+    {
+      "id": "advent2026",
+      "title": "Advent im Belle Rive",
+      "icon": "🎄",
+      "item": "Lebkuchen",
+      "text": "Jeder Sieg bringt Lebkuchen – und jeden Tag ein Türchen!",
+      "start": "2026-12-01",
+      "end": "2026-12-26",
+      "points": {
+        "win": 3,
+        "hard": 5,
+        "effort": 1
+      },
+      "milestones": [
+        {
+          "at": 30,
+          "coins": 50
+        },
+        {
+          "at": 75,
+          "coins": 60,
+          "booster": "bomb"
+        },
+        {
+          "at": 150,
+          "coins": 100,
+          "booster": "prism"
+        },
+        {
+          "at": 250,
+          "coins": 200
+        },
+        {
+          "at": 400,
+          "coins": 300,
+          "booster": "prism"
+        }
+      ],
+      "calendar": {
+        "start": "2026-12-01",
+        "coins": [
+          20,
+          20,
+          25,
+          25,
+          25,
+          30,
+          20,
+          25,
+          25,
+          30,
+          30,
+          35,
+          25,
+          25,
+          30,
+          30,
+          35,
+          40,
+          30,
+          30,
+          35,
+          40,
+          50,
+          200
+        ],
+        "boosters": {
+          "6": "rocket",
+          "12": "bomb",
+          "18": "rocket",
+          "24": "prism"
+        }
+      }
+    },
+    {
+      "id": "silvester2026",
+      "title": "Silvesterball",
+      "icon": "🥂",
+      "item": "Sektgläser",
+      "text": "Feiert mit Tante Margot ins neue Jahr – jeder Sieg bringt Sektgläser!",
+      "start": "2026-12-27",
+      "end": "2027-01-06",
+      "points": {
+        "win": 3,
+        "hard": 5,
+        "effort": 1
+      },
+      "milestones": [
+        {
+          "at": 30,
+          "coins": 50
+        },
+        {
+          "at": 75,
+          "coins": 60,
+          "booster": "rocket"
+        },
+        {
+          "at": 150,
+          "coins": 100,
+          "booster": "prism"
+        },
+        {
+          "at": 250,
+          "coins": 200
+        },
+        {
+          "at": 400,
+          "coins": 300,
+          "booster": "prism"
+        }
+      ]
+    },
+    {
+      "id": "karneval2027",
+      "title": "Karneval in Venedig",
+      "icon": "🎭",
+      "item": "Masken",
+      "text": "Signora Bianca lädt zum Maskenball – sammle Masken!",
+      "start": "2027-02-01",
+      "end": "2027-02-14",
+      "points": {
+        "win": 3,
+        "hard": 5,
+        "effort": 1
+      },
+      "milestones": [
+        {
+          "at": 30,
+          "coins": 50
+        },
+        {
+          "at": 75,
+          "coins": 60,
+          "booster": "bomb"
+        },
+        {
+          "at": 150,
+          "coins": 100,
+          "booster": "prism"
+        },
+        {
+          "at": 250,
+          "coins": 200
+        },
+        {
+          "at": 400,
+          "coins": 300,
+          "booster": "prism"
+        }
+      ]
+    },
+    {
+      "id": "ostern2027",
+      "title": "Ostereiersuche",
+      "icon": "🥚",
+      "item": "Ostereier",
+      "text": "Im ganzen Hotel sind Eier versteckt – jeder Sieg findet welche!",
+      "start": "2027-03-22",
+      "end": "2027-04-05",
+      "points": {
+        "win": 3,
+        "hard": 5,
+        "effort": 1
+      },
+      "milestones": [
+        {
+          "at": 30,
+          "coins": 50
+        },
+        {
+          "at": 75,
+          "coins": 60,
+          "booster": "rocket"
+        },
+        {
+          "at": 150,
+          "coins": 100,
+          "booster": "prism"
+        },
+        {
+          "at": 250,
+          "coins": 200
+        },
+        {
+          "at": 400,
+          "coins": 300,
+          "booster": "prism"
+        }
+      ]
+    },
+    {
+      "id": "sommer2027",
+      "title": "Sommerfest an der Riviera",
+      "icon": "🍋",
+      "item": "Zitronen",
+      "text": "Limonade für alle Gäste – sammle Zitronen!",
+      "start": "2027-06-14",
+      "end": "2027-06-28",
+      "points": {
+        "win": 3,
+        "hard": 5,
+        "effort": 1
+      },
+      "milestones": [
+        {
+          "at": 30,
+          "coins": 50
+        },
+        {
+          "at": 75,
+          "coins": 60,
+          "booster": "bomb"
+        },
+        {
+          "at": 150,
+          "coins": 100,
+          "booster": "prism"
+        },
+        {
+          "at": 250,
+          "coins": 200
+        },
+        {
+          "at": 400,
+          "coins": 300,
+          "booster": "prism"
+        }
+      ]
+    },
+    {
+      "id": "weinlese2027",
+      "title": "Weinlese",
+      "icon": "🍇",
+      "item": "Trauben",
+      "text": "Erntezeit im Weinkeller des Ostflügels – sammle Trauben!",
+      "start": "2027-10-01",
+      "end": "2027-10-14",
+      "points": {
+        "win": 3,
+        "hard": 5,
+        "effort": 1
+      },
+      "milestones": [
+        {
+          "at": 30,
+          "coins": 50
+        },
+        {
+          "at": 75,
+          "coins": 60,
+          "booster": "rocket"
+        },
+        {
+          "at": 150,
+          "coins": 100,
+          "booster": "prism"
+        },
+        {
+          "at": 250,
+          "coins": 200
+        },
+        {
+          "at": 400,
+          "coins": 300,
+          "booster": "prism"
+        }
+      ]
+    }
+  ]
 }

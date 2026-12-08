@@ -42,6 +42,24 @@
       "title": "Belle Rive – Der Garten",
       "place": "An der Riviera",
       "exterior": "hotels/bellerive/garden.jpg"
+    },
+    {
+      "id": "nordlys",
+      "title": "Hotel Nordlys",
+      "place": "Am Fjord bei Bergen",
+      "exterior": "hotels/nordlys/exterior.jpg"
+    },
+    {
+      "id": "sakura",
+      "title": "Hotel Sakura",
+      "place": "In Kyoto",
+      "exterior": "hotels/sakura/exterior.jpg"
+    },
+    {
+      "id": "bellerive-attic",
+      "title": "Belle Rive – Das Dachgeschoss",
+      "place": "An der Riviera",
+      "exterior": "hotels/bellerive/attic.jpg"
     }
   ],
   "chapters": [
@@ -408,120 +426,120 @@
     {
       "id": "wie-hall",
       "title": "Die Marmorhalle",
-      "version": 2,
-      "minApp": "0.14.0",
+      "version": 3,
+      "minApp": "0.23.0",
       "hotel": "melange",
-      "hash": "e0a69a342d047fcd",
+      "hash": "92f22fca44c71d91",
       "first": 1441,
       "last": 1480
     },
     {
       "id": "wie-cafe",
       "title": "Das Kaffeehaus",
-      "version": 2,
-      "minApp": "0.14.0",
+      "version": 3,
+      "minApp": "0.23.0",
       "hotel": "melange",
-      "hash": "bc847c425bc3d2d6",
+      "hash": "2da0bf5e81fd7eae",
       "first": 1481,
       "last": 1520
     },
     {
       "id": "wie-ballroom",
       "title": "Der Walzersaal",
-      "version": 1,
-      "minApp": "0.14.0",
+      "version": 2,
+      "minApp": "0.23.0",
       "hotel": "melange",
-      "hash": "706a7e6985806eb3",
+      "hash": "b947fff5501eccfb",
       "first": 1521,
       "last": 1560
     },
     {
       "id": "wie-patisserie",
       "title": "Die Konditorei",
-      "version": 1,
-      "minApp": "0.14.0",
+      "version": 2,
+      "minApp": "0.23.0",
       "hotel": "melange",
-      "hash": "7606cd530d99ca95",
+      "hash": "40fdd4d2b3495879",
       "first": 1561,
       "last": 1600
     },
     {
       "id": "wie-theater",
       "title": "Der Theatersalon",
-      "version": 1,
-      "minApp": "0.14.0",
+      "version": 2,
+      "minApp": "0.23.0",
       "hotel": "melange",
-      "hash": "6a4daf718a961aab",
+      "hash": "be00ddd2f794b09e",
       "first": 1601,
       "last": 1640
     },
     {
       "id": "wie-suite",
       "title": "Die Kaisersuite",
-      "version": 1,
-      "minApp": "0.14.0",
+      "version": 2,
+      "minApp": "0.23.0",
       "hotel": "melange",
-      "hash": "43d7617a8d41eb2c",
+      "hash": "38d8522cc3c08908",
       "first": 1641,
       "last": 1680
     },
     {
       "id": "wie-music",
       "title": "Das Musikzimmer",
-      "version": 1,
-      "minApp": "0.14.0",
+      "version": 2,
+      "minApp": "0.23.0",
       "hotel": "melange",
-      "hash": "7be108899a0c4ec7",
+      "hash": "7c39ff7b12774ca8",
       "first": 1681,
       "last": 1720
     },
     {
       "id": "wie-roof",
       "title": "Der Dachgarten",
-      "version": 1,
-      "minApp": "0.14.0",
+      "version": 2,
+      "minApp": "0.23.0",
       "hotel": "melange",
-      "hash": "2dcc4f576d6e35bc",
+      "hash": "f6cba2c5ea5085e0",
       "first": 1721,
       "last": 1760
     },
     {
       "id": "garden-rose",
       "title": "Der Rosengarten",
-      "version": 1,
-      "minApp": "0.14.0",
+      "version": 2,
+      "minApp": "0.23.0",
       "hotel": "bellerive-garden",
-      "hash": "1c74b0536d57da64",
+      "hash": "dbabb69f0e9c533f",
       "first": 1761,
       "last": 1800
     },
     {
       "id": "garden-pavilion",
       "title": "Der Pavillon",
-      "version": 1,
-      "minApp": "0.14.0",
+      "version": 2,
+      "minApp": "0.23.0",
       "hotel": "bellerive-garden",
-      "hash": "54d69a1939f1faca",
+      "hash": "cbc80080a992565e",
       "first": 1801,
       "last": 1840
     },
     {
       "id": "garden-orangery",
       "title": "Die Orangerie",
-      "version": 1,
-      "minApp": "0.14.0",
+      "version": 2,
+      "minApp": "0.23.0",
       "hotel": "bellerive-garden",
-      "hash": "bab249bf62517d4a",
+      "hash": "a70630f7a72ccc86",
       "first": 1841,
-      "last": 1880
+      "last": 1866
     },
     {
       "id": "garden-tennis",
       "title": "Der Tennisplatz",
-      "version": 2,
-      "minApp": "0.14.0",
+      "version": 3,
+      "minApp": "0.23.0",
       "hotel": "bellerive-garden",
-      "hash": "fcd5d6e97792afd6",
+      "hash": "06abe7206e10bcf9",
       "first": 1881,
       "last": 1920
     }
