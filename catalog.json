@@ -430,10 +430,10 @@
     {
       "id": "mar-roof",
       "title": "Die Dachterrasse",
-      "version": 3,
+      "version": 4,
       "minApp": "0.14.0",
       "hotel": "yasmina",
-      "hash": "dc391068b1a94d9e",
+      "hash": "7585310da53ffff0",
       "first": 1241,
       "last": 1280
     },
