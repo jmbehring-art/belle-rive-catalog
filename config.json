@@ -297,7 +297,8 @@
       "milestones": [
         {
           "at": 30,
-          "coins": 50
+          "coins": 50,
+          "tool": "hammer"
         },
         {
           "at": 75,
@@ -311,7 +312,8 @@
         },
         {
           "at": 250,
-          "coins": 200
+          "coins": 200,
+          "tool": "broom"
         },
         {
           "at": 400,
@@ -352,6 +354,13 @@
           "12": "bomb",
           "18": "rocket",
           "24": "prism"
+        },
+        "tools": {
+          "3": "hammer",
+          "9": "broom",
+          "15": "shuffle",
+          "20": "hammer",
+          "22": "broom"
         }
       }
     },
@@ -371,7 +380,8 @@
       "milestones": [
         {
           "at": 30,
-          "coins": 50
+          "coins": 50,
+          "tool": "hammer"
         },
         {
           "at": 75,
@@ -385,7 +395,8 @@
         },
         {
           "at": 250,
-          "coins": 200
+          "coins": 200,
+          "tool": "broom"
         },
         {
           "at": 400,
@@ -410,7 +421,8 @@
       "milestones": [
         {
           "at": 30,
-          "coins": 50
+          "coins": 50,
+          "tool": "hammer"
         },
         {
           "at": 75,
@@ -424,7 +436,8 @@
         },
         {
           "at": 250,
-          "coins": 200
+          "coins": 200,
+          "tool": "broom"
         },
         {
           "at": 400,
@@ -449,7 +462,8 @@
       "milestones": [
         {
           "at": 30,
-          "coins": 50
+          "coins": 50,
+          "tool": "hammer"
         },
         {
           "at": 75,
@@ -463,7 +477,8 @@
         },
         {
           "at": 250,
-          "coins": 200
+          "coins": 200,
+          "tool": "broom"
         },
         {
           "at": 400,
@@ -488,7 +503,8 @@
       "milestones": [
         {
           "at": 30,
-          "coins": 50
+          "coins": 50,
+          "tool": "hammer"
         },
         {
           "at": 75,
@@ -502,7 +518,8 @@
         },
         {
           "at": 250,
-          "coins": 200
+          "coins": 200,
+          "tool": "broom"
         },
         {
           "at": 400,
@@ -527,7 +544,8 @@
       "milestones": [
         {
           "at": 30,
-          "coins": 50
+          "coins": 50,
+          "tool": "hammer"
         },
         {
           "at": 75,
@@ -541,7 +559,8 @@
         },
         {
           "at": 250,
-          "coins": 200
+          "coins": 200,
+          "tool": "broom"
         },
         {
           "at": 400,
