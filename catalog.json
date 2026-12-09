@@ -440,10 +440,10 @@
     {
       "id": "mar-kitchen",
       "title": "Die Küche",
-      "version": 3,
+      "version": 4,
       "minApp": "0.14.0",
       "hotel": "yasmina",
-      "hash": "b0e6baec15836993",
+      "hash": "6130209b1302c0da",
       "first": 1281,
       "last": 1320
     },
