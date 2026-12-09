@@ -470,10 +470,10 @@
     {
       "id": "mar-garden",
       "title": "Der Orangengarten",
-      "version": 3,
+      "version": 4,
       "minApp": "0.14.0",
       "hotel": "yasmina",
-      "hash": "3818c296144f364c",
+      "hash": "cdf9bb0d78ac9683",
       "first": 1401,
       "last": 1440
     },
