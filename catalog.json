@@ -450,10 +450,10 @@
     {
       "id": "mar-suite",
       "title": "Die Sultanssuite",
-      "version": 3,
+      "version": 4,
       "minApp": "0.14.0",
       "hotel": "yasmina",
-      "hash": "793282678b4bb507",
+      "hash": "775d3b89ae9d77e1",
       "first": 1321,
       "last": 1360
     },
