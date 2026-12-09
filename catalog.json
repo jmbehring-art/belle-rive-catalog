@@ -460,10 +460,10 @@
     {
       "id": "mar-music",
       "title": "Der Musiksalon",
-      "version": 3,
+      "version": 4,
       "minApp": "0.14.0",
       "hotel": "yasmina",
-      "hash": "19bef635d7d71bdf",
+      "hash": "1f627ddbdb9fe01f",
       "first": 1361,
       "last": 1400
     },

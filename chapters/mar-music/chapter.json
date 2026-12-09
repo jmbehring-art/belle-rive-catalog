@@ -7,37 +7,107 @@
     {
       "id": "instruments",
       "title": "Instrumente",
-      "cost": 9
+      "cost": 9,
+      "art": [
+        {
+          "img": "instruments.png",
+          "x": 0.5,
+          "y": 0.74,
+          "w": 0.3,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "divan",
       "title": "Diwan",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "divan.png",
+          "x": 0.3,
+          "y": 0.93,
+          "w": 0.5,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "lamps",
       "title": "Laternen",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "lamps.png",
+          "x": 0.78,
+          "y": 0.77,
+          "w": 0.22,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "curtains",
       "title": "Vorhänge",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "curtains.png",
+          "x": 0.5,
+          "y": 0.35,
+          "w": 0.42,
+          "anchor": "top",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "gramophone",
       "title": "Grammophon",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "gramophone.png",
+          "x": 0.85,
+          "y": 0.99,
+          "w": 0.28,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "table",
       "title": "Tisch",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "table.png",
+          "x": 0.6,
+          "y": 0.98,
+          "w": 0.26,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "rug.png",
+          "x": 0.55,
+          "y": 1.0,
+          "w": 0.66,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     }
   ],
   "tiles": "skins/yasmina/tiles/",
@@ -48,5 +118,6 @@
     "Minzblätter",
     "Amethyste",
     "Orangenherzen"
-  ]
+  ],
+  "room": "room.jpg"
 }
