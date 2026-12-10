@@ -11,8 +11,8 @@
           "id": "curtains",
           "title": "Vorhänge",
           "x": 0.5,
-          "y": 0.06,
-          "w": 0.9,
+          "y": 0.16,
+          "w": 0.5,
           "anchor": "top",
           "z": 1,
           "styles": [
@@ -42,11 +42,11 @@
         {
           "id": "picture",
           "title": "Bild an der Wand",
-          "x": 0.5,
-          "y": 0.22,
-          "w": 0.3,
+          "x": 0.17,
+          "y": 0.34,
+          "w": 0.17,
           "anchor": "top",
-          "z": 2,
+          "z": 1,
           "styles": [
             {
               "id": "sea",
@@ -74,9 +74,9 @@
         {
           "id": "lamp",
           "title": "Lampe",
-          "x": 0.14,
-          "y": 0.64,
-          "w": 0.18,
+          "x": 0.09,
+          "y": 0.72,
+          "w": 0.13,
           "anchor": "bottom",
           "z": 3,
           "styles": [
@@ -106,9 +106,9 @@
         {
           "id": "desk",
           "title": "Schreibtisch",
-          "x": 0.8,
-          "y": 0.66,
-          "w": 0.34,
+          "x": 0.83,
+          "y": 0.74,
+          "w": 0.3,
           "anchor": "bottom",
           "z": 3,
           "styles": [
@@ -139,8 +139,8 @@
           "id": "bed",
           "title": "Bett",
           "x": 0.5,
-          "y": 0.74,
-          "w": 0.62,
+          "y": 0.86,
+          "w": 0.5,
           "anchor": "bottom",
           "z": 4,
           "styles": [
@@ -172,7 +172,7 @@
           "title": "Teppich",
           "x": 0.5,
           "y": 0.97,
-          "w": 0.8,
+          "w": 0.72,
           "anchor": "bottom",
           "z": 2,
           "styles": [
@@ -203,8 +203,8 @@
           "id": "sofa",
           "title": "Sessel",
           "x": 0.2,
-          "y": 0.94,
-          "w": 0.34,
+          "y": 0.99,
+          "w": 0.4,
           "anchor": "bottom",
           "z": 5,
           "styles": [
@@ -234,8 +234,8 @@
         {
           "id": "plant",
           "title": "Pflanze",
-          "x": 0.84,
-          "y": 0.95,
+          "x": 0.88,
+          "y": 0.99,
           "w": 0.22,
           "anchor": "bottom",
           "z": 5,
