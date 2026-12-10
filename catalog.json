@@ -500,10 +500,10 @@
     {
       "id": "wie-ballroom",
       "title": "Der Walzersaal",
-      "version": 2,
+      "version": 3,
       "minApp": "0.23.0",
       "hotel": "melange",
-      "hash": "b947fff5501eccfb",
+      "hash": "94a02914fbc679c2",
       "first": 1521,
       "last": 1560
     },

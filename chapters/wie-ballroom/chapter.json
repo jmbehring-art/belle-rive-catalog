@@ -7,38 +7,141 @@
     {
       "id": "floor",
       "title": "Parkett",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "floor.png",
+          "x": 0.5,
+          "y": 1.0,
+          "w": 0.84,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "chandeliers",
       "title": "Kronleuchter",
-      "cost": 9
+      "cost": 9,
+      "art": [
+        {
+          "img": "chandeliers.png",
+          "x": 0.5,
+          "y": 0.1,
+          "w": 0.2,
+          "anchor": "top",
+          "z": 2
+        },
+        {
+          "img": "chandeliers.png",
+          "x": 0.5,
+          "y": 0.31,
+          "w": 0.12,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "orchestra",
       "title": "Orchester",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "orchestra.png",
+          "x": 0.5,
+          "y": 0.62,
+          "w": 0.26,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "chairs",
       "title": "Stühle",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "chairs.png",
+          "x": 0.16,
+          "y": 0.92,
+          "w": 0.3,
+          "anchor": "bottom",
+          "z": 4
+        },
+        {
+          "img": "chairs.png",
+          "x": 0.84,
+          "y": 0.92,
+          "w": 0.3,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "curtains",
       "title": "Vorhänge",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "curtains.png",
+          "x": 0.11,
+          "y": 0.24,
+          "w": 0.2,
+          "anchor": "top",
+          "z": 2
+        },
+        {
+          "img": "curtains.png",
+          "x": 0.89,
+          "y": 0.24,
+          "w": 0.2,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "flowers",
       "title": "Blumen",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "flowers.png",
+          "x": 0.07,
+          "y": 1.0,
+          "w": 0.16,
+          "anchor": "bottom",
+          "z": 5
+        },
+        {
+          "img": "flowers.png",
+          "x": 0.93,
+          "y": 1.0,
+          "w": 0.16,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "buffet",
       "title": "Buffet",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "buffet.png",
+          "x": 0.5,
+          "y": 0.8,
+          "w": 0.3,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     }
   ],
-  "tiles": "skins/melange/tiles/"
+  "tiles": "skins/melange/tiles/",
+  "room": "room.jpg"
 }
