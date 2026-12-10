@@ -520,10 +520,10 @@
     {
       "id": "wie-theater",
       "title": "Der Theatersalon",
-      "version": 2,
+      "version": 3,
       "minApp": "0.23.0",
       "hotel": "melange",
-      "hash": "be00ddd2f794b09e",
+      "hash": "0d3d9ef31e1b0dde",
       "first": 1601,
       "last": 1640
     },
