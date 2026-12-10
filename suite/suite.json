@@ -4,7 +4,7 @@
       "id": "suite",
       "title": "Deine Suite",
       "text": "Tante Margots alte Wohnung unter dem Dach gehört jetzt dir. Richte sie ein, wie es dir gefällt.",
-      "room": "suite/room.jpg",
+      "room": "room.jpg",
       "unlock": 0,
       "spots": [
         {
@@ -21,21 +21,21 @@
               "title": "Burgunder Samt",
               "icon": "🪟",
               "price": 300,
-              "img": "suite/curtains_velvet.png"
+              "img": "curtains_velvet.png"
             },
             {
               "id": "silk",
               "title": "Goldene Seide",
               "icon": "🪟",
               "price": 800,
-              "img": "suite/curtains_silk.png"
+              "img": "curtains_silk.png"
             },
             {
               "id": "lace",
               "title": "Weiße Spitze",
               "icon": "🪟",
               "price": 1600,
-              "img": "suite/curtains_lace.png"
+              "img": "curtains_lace.png"
             }
           ]
         },
@@ -53,21 +53,21 @@
               "title": "Meeresbild",
               "icon": "🖼️",
               "price": 300,
-              "img": "suite/picture_sea.png"
+              "img": "picture_sea.png"
             },
             {
               "id": "portrait",
               "title": "Porträt von Tante Margot",
               "icon": "🖼️",
               "price": 800,
-              "img": "suite/picture_portrait.png"
+              "img": "picture_portrait.png"
             },
             {
               "id": "deco",
               "title": "Art-déco-Plakat",
               "icon": "🖼️",
               "price": 1600,
-              "img": "suite/picture_deco.png"
+              "img": "picture_deco.png"
             }
           ]
         },
@@ -85,21 +85,21 @@
               "title": "Tiffany-Lampe",
               "icon": "💡",
               "price": 300,
-              "img": "suite/lamp_tiffany.png"
+              "img": "lamp_tiffany.png"
             },
             {
               "id": "deco",
               "title": "Art-déco-Stehlampe",
               "icon": "💡",
               "price": 800,
-              "img": "suite/lamp_deco.png"
+              "img": "lamp_deco.png"
             },
             {
               "id": "brass",
               "title": "Messinglampe",
               "icon": "💡",
               "price": 1600,
-              "img": "suite/lamp_brass.png"
+              "img": "lamp_brass.png"
             }
           ]
         },
@@ -117,21 +117,21 @@
               "title": "Nussbaum-Sekretär",
               "icon": "🖋️",
               "price": 300,
-              "img": "suite/desk_walnut.png"
+              "img": "desk_walnut.png"
             },
             {
               "id": "lacquer",
               "title": "Schwarzer Lacktisch",
               "icon": "🖋️",
               "price": 800,
-              "img": "suite/desk_lacquer.png"
+              "img": "desk_lacquer.png"
             },
             {
               "id": "rattan",
               "title": "Rattan-Schreibtisch",
               "icon": "🖋️",
               "price": 1600,
-              "img": "suite/desk_rattan.png"
+              "img": "desk_rattan.png"
             }
           ]
         },
@@ -149,21 +149,21 @@
               "title": "Himmelbett",
               "icon": "🛏️",
               "price": 300,
-              "img": "suite/bed_canopy.png"
+              "img": "bed_canopy.png"
             },
             {
               "id": "deco",
               "title": "Art-déco-Bett",
               "icon": "🛏️",
               "price": 800,
-              "img": "suite/bed_deco.png"
+              "img": "bed_deco.png"
             },
             {
               "id": "brass",
               "title": "Messingbett",
               "icon": "🛏️",
               "price": 1600,
-              "img": "suite/bed_brass.png"
+              "img": "bed_brass.png"
             }
           ]
         },
@@ -181,21 +181,21 @@
               "title": "Perserteppich",
               "icon": "🟫",
               "price": 300,
-              "img": "suite/rug_persian.png"
+              "img": "rug_persian.png"
             },
             {
               "id": "deco",
               "title": "Art-déco-Teppich",
               "icon": "🟫",
               "price": 800,
-              "img": "suite/rug_deco.png"
+              "img": "rug_deco.png"
             },
             {
               "id": "round",
               "title": "Runder Blumenteppich",
               "icon": "🟫",
               "price": 1600,
-              "img": "suite/rug_round.png"
+              "img": "rug_round.png"
             }
           ]
         },
@@ -213,21 +213,21 @@
               "title": "Chaiselongue",
               "icon": "🛋️",
               "price": 300,
-              "img": "suite/sofa_chaise.png"
+              "img": "sofa_chaise.png"
             },
             {
               "id": "club",
               "title": "Ledersessel",
               "icon": "🛋️",
               "price": 800,
-              "img": "suite/sofa_club.png"
+              "img": "sofa_club.png"
             },
             {
               "id": "velvet",
               "title": "Samtsessel",
               "icon": "🛋️",
               "price": 1600,
-              "img": "suite/sofa_velvet.png"
+              "img": "sofa_velvet.png"
             }
           ]
         },
@@ -245,21 +245,21 @@
               "title": "Zimmerpalme",
               "icon": "🪴",
               "price": 300,
-              "img": "suite/plant_palm.png"
+              "img": "plant_palm.png"
             },
             {
               "id": "orchid",
               "title": "Orchidee",
               "icon": "🪴",
               "price": 800,
-              "img": "suite/plant_orchid.png"
+              "img": "plant_orchid.png"
             },
             {
               "id": "fern",
               "title": "Farn im Messingtopf",
               "icon": "🪴",
               "price": 1600,
-              "img": "suite/plant_fern.png"
+              "img": "plant_fern.png"
             }
           ]
         }
