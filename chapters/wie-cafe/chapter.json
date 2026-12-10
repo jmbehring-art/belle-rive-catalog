@@ -7,38 +7,117 @@
     {
       "id": "tables",
       "title": "Kaffeehaustisch",
-      "cost": 10
+      "cost": 10,
+      "art": [
+        {
+          "img": "tables.png",
+          "x": 0.3,
+          "y": 0.99,
+          "w": 0.3,
+          "anchor": "bottom",
+          "z": 5
+        },
+        {
+          "img": "tables.png",
+          "x": 0.66,
+          "y": 0.9,
+          "w": 0.24,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "counter",
       "title": "Kuchenvitrine",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "counter.png",
+          "x": 0.3,
+          "y": 0.8,
+          "w": 0.34,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "papers",
       "title": "Zeitungshalter",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "papers.png",
+          "x": 0.1,
+          "y": 0.86,
+          "w": 0.16,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "lamp",
       "title": "Leuchter",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "lamp.png",
+          "x": 0.5,
+          "y": 0.1,
+          "w": 0.26,
+          "anchor": "top",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "sofa",
       "title": "Sitzbank",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "sofa.png",
+          "x": 0.78,
+          "y": 0.82,
+          "w": 0.34,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "coffee",
       "title": "Kaffeemaschine",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "coffee.png",
+          "x": 0.3,
+          "y": 0.66,
+          "w": 0.14,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "plants",
       "title": "Palme",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "plants.png",
+          "x": 0.92,
+          "y": 1.0,
+          "w": 0.15,
+          "anchor": "bottom",
+          "z": 6
+        }
+      ]
     }
   ],
-  "tiles": "skins/melange/tiles/"
+  "tiles": "skins/melange/tiles/",
+  "room": "room.jpg"
 }

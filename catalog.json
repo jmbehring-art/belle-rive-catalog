@@ -490,10 +490,10 @@
     {
       "id": "wie-cafe",
       "title": "Das Kaffeehaus",
-      "version": 3,
+      "version": 4,
       "minApp": "0.23.0",
       "hotel": "melange",
-      "hash": "2da0bf5e81fd7eae",
+      "hash": "123c61445c8f88b3",
       "first": 1481,
       "last": 1520
     },
