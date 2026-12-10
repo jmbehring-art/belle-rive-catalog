@@ -1,0 +1,269 @@
+{
+  "rooms": [
+    {
+      "id": "suite",
+      "title": "Deine Suite",
+      "text": "Tante Margots alte Wohnung unter dem Dach gehört jetzt dir. Richte sie ein, wie es dir gefällt.",
+      "room": "suite/room.jpg",
+      "unlock": 0,
+      "spots": [
+        {
+          "id": "curtains",
+          "title": "Vorhänge",
+          "x": 0.5,
+          "y": 0.06,
+          "w": 0.9,
+          "anchor": "top",
+          "z": 1,
+          "styles": [
+            {
+              "id": "velvet",
+              "title": "Burgunder Samt",
+              "icon": "🪟",
+              "price": 300,
+              "img": "suite/curtains_velvet.png"
+            },
+            {
+              "id": "silk",
+              "title": "Goldene Seide",
+              "icon": "🪟",
+              "price": 800,
+              "img": "suite/curtains_silk.png"
+            },
+            {
+              "id": "lace",
+              "title": "Weiße Spitze",
+              "icon": "🪟",
+              "price": 1600,
+              "img": "suite/curtains_lace.png"
+            }
+          ]
+        },
+        {
+          "id": "picture",
+          "title": "Bild an der Wand",
+          "x": 0.5,
+          "y": 0.22,
+          "w": 0.3,
+          "anchor": "top",
+          "z": 2,
+          "styles": [
+            {
+              "id": "sea",
+              "title": "Meeresbild",
+              "icon": "🖼️",
+              "price": 300,
+              "img": "suite/picture_sea.png"
+            },
+            {
+              "id": "portrait",
+              "title": "Porträt von Tante Margot",
+              "icon": "🖼️",
+              "price": 800,
+              "img": "suite/picture_portrait.png"
+            },
+            {
+              "id": "deco",
+              "title": "Art-déco-Plakat",
+              "icon": "🖼️",
+              "price": 1600,
+              "img": "suite/picture_deco.png"
+            }
+          ]
+        },
+        {
+          "id": "lamp",
+          "title": "Lampe",
+          "x": 0.14,
+          "y": 0.64,
+          "w": 0.18,
+          "anchor": "bottom",
+          "z": 3,
+          "styles": [
+            {
+              "id": "tiffany",
+              "title": "Tiffany-Lampe",
+              "icon": "💡",
+              "price": 300,
+              "img": "suite/lamp_tiffany.png"
+            },
+            {
+              "id": "deco",
+              "title": "Art-déco-Stehlampe",
+              "icon": "💡",
+              "price": 800,
+              "img": "suite/lamp_deco.png"
+            },
+            {
+              "id": "brass",
+              "title": "Messinglampe",
+              "icon": "💡",
+              "price": 1600,
+              "img": "suite/lamp_brass.png"
+            }
+          ]
+        },
+        {
+          "id": "desk",
+          "title": "Schreibtisch",
+          "x": 0.8,
+          "y": 0.66,
+          "w": 0.34,
+          "anchor": "bottom",
+          "z": 3,
+          "styles": [
+            {
+              "id": "walnut",
+              "title": "Nussbaum-Sekretär",
+              "icon": "🖋️",
+              "price": 300,
+              "img": "suite/desk_walnut.png"
+            },
+            {
+              "id": "lacquer",
+              "title": "Schwarzer Lacktisch",
+              "icon": "🖋️",
+              "price": 800,
+              "img": "suite/desk_lacquer.png"
+            },
+            {
+              "id": "rattan",
+              "title": "Rattan-Schreibtisch",
+              "icon": "🖋️",
+              "price": 1600,
+              "img": "suite/desk_rattan.png"
+            }
+          ]
+        },
+        {
+          "id": "bed",
+          "title": "Bett",
+          "x": 0.5,
+          "y": 0.74,
+          "w": 0.62,
+          "anchor": "bottom",
+          "z": 4,
+          "styles": [
+            {
+              "id": "canopy",
+              "title": "Himmelbett",
+              "icon": "🛏️",
+              "price": 300,
+              "img": "suite/bed_canopy.png"
+            },
+            {
+              "id": "deco",
+              "title": "Art-déco-Bett",
+              "icon": "🛏️",
+              "price": 800,
+              "img": "suite/bed_deco.png"
+            },
+            {
+              "id": "brass",
+              "title": "Messingbett",
+              "icon": "🛏️",
+              "price": 1600,
+              "img": "suite/bed_brass.png"
+            }
+          ]
+        },
+        {
+          "id": "rug",
+          "title": "Teppich",
+          "x": 0.5,
+          "y": 0.97,
+          "w": 0.8,
+          "anchor": "bottom",
+          "z": 2,
+          "styles": [
+            {
+              "id": "persian",
+              "title": "Perserteppich",
+              "icon": "🟫",
+              "price": 300,
+              "img": "suite/rug_persian.png"
+            },
+            {
+              "id": "deco",
+              "title": "Art-déco-Teppich",
+              "icon": "🟫",
+              "price": 800,
+              "img": "suite/rug_deco.png"
+            },
+            {
+              "id": "round",
+              "title": "Runder Blumenteppich",
+              "icon": "🟫",
+              "price": 1600,
+              "img": "suite/rug_round.png"
+            }
+          ]
+        },
+        {
+          "id": "sofa",
+          "title": "Sessel",
+          "x": 0.2,
+          "y": 0.94,
+          "w": 0.34,
+          "anchor": "bottom",
+          "z": 5,
+          "styles": [
+            {
+              "id": "chaise",
+              "title": "Chaiselongue",
+              "icon": "🛋️",
+              "price": 300,
+              "img": "suite/sofa_chaise.png"
+            },
+            {
+              "id": "club",
+              "title": "Ledersessel",
+              "icon": "🛋️",
+              "price": 800,
+              "img": "suite/sofa_club.png"
+            },
+            {
+              "id": "velvet",
+              "title": "Samtsessel",
+              "icon": "🛋️",
+              "price": 1600,
+              "img": "suite/sofa_velvet.png"
+            }
+          ]
+        },
+        {
+          "id": "plant",
+          "title": "Pflanze",
+          "x": 0.84,
+          "y": 0.95,
+          "w": 0.22,
+          "anchor": "bottom",
+          "z": 5,
+          "styles": [
+            {
+              "id": "palm",
+              "title": "Zimmerpalme",
+              "icon": "🪴",
+              "price": 300,
+              "img": "suite/plant_palm.png"
+            },
+            {
+              "id": "orchid",
+              "title": "Orchidee",
+              "icon": "🪴",
+              "price": 800,
+              "img": "suite/plant_orchid.png"
+            },
+            {
+              "id": "fern",
+              "title": "Farn im Messingtopf",
+              "icon": "🪴",
+              "price": 1600,
+              "img": "suite/plant_fern.png"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
