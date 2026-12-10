@@ -7,38 +7,117 @@
     {
       "id": "oven",
       "title": "Backofen",
-      "cost": 10
+      "cost": 10,
+      "art": [
+        {
+          "img": "oven.png",
+          "x": 0.22,
+          "y": 0.8,
+          "w": 0.34,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "cakes",
       "title": "Torten",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "cakes.png",
+          "x": 0.42,
+          "y": 0.79,
+          "w": 0.15,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "counter",
       "title": "Arbeitstisch",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "counter.png",
+          "x": 0.55,
+          "y": 0.95,
+          "w": 0.44,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "moulds",
       "title": "Backformen",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "moulds.png",
+          "x": 0.22,
+          "y": 0.36,
+          "w": 0.28,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "shelf",
       "title": "Regal",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "shelf.png",
+          "x": 0.8,
+          "y": 0.4,
+          "w": 0.28,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "mixer",
       "title": "Rührschüssel",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "mixer.png",
+          "x": 0.67,
+          "y": 0.8,
+          "w": 0.14,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "lamp.png",
+          "x": 0.3,
+          "y": 0.0,
+          "w": 0.12,
+          "anchor": "top",
+          "z": 3
+        },
+        {
+          "img": "lamp.png",
+          "x": 0.7,
+          "y": 0.0,
+          "w": 0.12,
+          "anchor": "top",
+          "z": 3
+        }
+      ]
     }
   ],
-  "tiles": "skins/melange/tiles/"
+  "tiles": "skins/melange/tiles/",
+  "room": "room.jpg"
 }

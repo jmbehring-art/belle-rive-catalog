@@ -510,10 +510,10 @@
     {
       "id": "wie-patisserie",
       "title": "Die Konditorei",
-      "version": 2,
+      "version": 3,
       "minApp": "0.23.0",
       "hotel": "melange",
-      "hash": "40fdd4d2b3495879",
+      "hash": "689b0262f3157cab",
       "first": 1561,
       "last": 1600
     },
