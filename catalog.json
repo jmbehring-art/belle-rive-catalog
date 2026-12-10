@@ -480,10 +480,10 @@
     {
       "id": "wie-hall",
       "title": "Die Marmorhalle",
-      "version": 3,
+      "version": 4,
       "minApp": "0.23.0",
       "hotel": "melange",
-      "hash": "92f22fca44c71d91",
+      "hash": "4a9e94c3b8119d6b",
       "first": 1441,
       "last": 1480
     },

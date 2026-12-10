@@ -406,47 +406,6 @@
       ]
     },
     {
-      "id": "dreizehn2027",
-      "title": "Die fehlende 13",
-      "icon": "🍀",
-      "item": "Glücksbringer",
-      "text": "Ein abergläubischer Baron will auf keinen Fall in Zimmer 13 – Tante Margot sammelt Glücksbringer, um ihn zu beruhigen!",
-      "start": "2027-01-13",
-      "end": "2027-01-24",
-      "points": {
-        "win": 3,
-        "hard": 5,
-        "effort": 1
-      },
-      "milestones": [
-        {
-          "at": 30,
-          "coins": 50,
-          "tool": "hammer"
-        },
-        {
-          "at": 75,
-          "coins": 60,
-          "booster": "rocket"
-        },
-        {
-          "at": 150,
-          "coins": 100,
-          "booster": "prism"
-        },
-        {
-          "at": 250,
-          "coins": 200,
-          "tool": "broom"
-        },
-        {
-          "at": 400,
-          "coins": 300,
-          "booster": "prism"
-        }
-      ]
-    },
-    {
       "id": "karneval2027",
       "title": "Karneval in Venedig",
       "icon": "🎭",
@@ -529,47 +488,6 @@
       ]
     },
     {
-      "id": "fundbuero2027",
-      "title": "Das Fundbüro",
-      "icon": "🧳",
-      "item": "Fundsachen",
-      "text": "Ein Papagei, eine Tuba, ein einzelner Gummistiefel – im Fundbüro stapeln sich die seltsamsten Dinge. Jeder Sieg bringt eine Fundsache zurück zu ihrem Besitzer!",
-      "start": "2027-05-10",
-      "end": "2027-05-23",
-      "points": {
-        "win": 3,
-        "hard": 5,
-        "effort": 1
-      },
-      "milestones": [
-        {
-          "at": 30,
-          "coins": 50,
-          "tool": "hammer"
-        },
-        {
-          "at": 75,
-          "coins": 60,
-          "booster": "bomb"
-        },
-        {
-          "at": 150,
-          "coins": 100,
-          "booster": "prism"
-        },
-        {
-          "at": 250,
-          "coins": 200,
-          "tool": "broom"
-        },
-        {
-          "at": 400,
-          "coins": 300,
-          "booster": "prism"
-        }
-      ]
-    },
-    {
       "id": "sommer2027",
       "title": "Sommerfest an der Riviera",
       "icon": "🍋",
@@ -618,47 +536,6 @@
       "text": "Erntezeit im Weinkeller des Ostflügels – sammle Trauben!",
       "start": "2027-10-01",
       "end": "2027-10-14",
-      "points": {
-        "win": 3,
-        "hard": 5,
-        "effort": 1
-      },
-      "milestones": [
-        {
-          "at": 30,
-          "coins": 50,
-          "tool": "hammer"
-        },
-        {
-          "at": 75,
-          "coins": 60,
-          "booster": "rocket"
-        },
-        {
-          "at": 150,
-          "coins": 100,
-          "booster": "prism"
-        },
-        {
-          "at": 250,
-          "coins": 200,
-          "tool": "broom"
-        },
-        {
-          "at": 400,
-          "coins": 300,
-          "booster": "prism"
-        }
-      ]
-    },
-    {
-      "id": "stromausfall2027",
-      "title": "Stromausfall bei Vollmond",
-      "icon": "🕯️",
-      "item": "Kerzen",
-      "text": "Mitten im Herbststurm geht im ganzen Hotel das Licht aus. Tante Margot verteilt Kerzen – jeder Sieg bringt Licht in ein Zimmer!",
-      "start": "2027-11-08",
-      "end": "2027-11-21",
       "points": {
         "win": 3,
         "hard": 5,
