@@ -7,38 +7,109 @@
     {
       "id": "piano",
       "title": "Flügel",
-      "cost": 10
+      "cost": 10,
+      "art": [
+        {
+          "img": "piano.png",
+          "x": 0.3,
+          "y": 0.87,
+          "w": 0.4,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "harp",
       "title": "Harfe",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "harp.png",
+          "x": 0.72,
+          "y": 0.8,
+          "w": 0.14,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "stands",
       "title": "Notenständer",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "stands.png",
+          "x": 0.52,
+          "y": 0.79,
+          "w": 0.18,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "sofa",
       "title": "Sofa",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "sofa.png",
+          "x": 0.7,
+          "y": 0.99,
+          "w": 0.4,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "busts",
       "title": "Büsten",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "busts.png",
+          "x": 0.1,
+          "y": 0.8,
+          "w": 0.16,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "lamp",
       "title": "Leuchter",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "lamp.png",
+          "x": 0.5,
+          "y": 0.08,
+          "w": 0.2,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "rug.png",
+          "x": 0.5,
+          "y": 1.0,
+          "w": 0.8,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     }
   ],
-  "tiles": "skins/melange/tiles/"
+  "tiles": "skins/melange/tiles/",
+  "room": "room.jpg"
 }

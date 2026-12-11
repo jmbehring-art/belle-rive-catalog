@@ -530,30 +530,30 @@
     {
       "id": "wie-suite",
       "title": "Die Kaisersuite",
-      "version": 2,
+      "version": 3,
       "minApp": "0.23.0",
       "hotel": "melange",
-      "hash": "38d8522cc3c08908",
+      "hash": "5bb5d95e7c7042eb",
       "first": 1641,
       "last": 1680
     },
     {
       "id": "wie-music",
       "title": "Das Musikzimmer",
-      "version": 2,
+      "version": 3,
       "minApp": "0.23.0",
       "hotel": "melange",
-      "hash": "7c39ff7b12774ca8",
+      "hash": "a1c14e049b608161",
       "first": 1681,
       "last": 1720
     },
     {
       "id": "wie-roof",
       "title": "Der Dachgarten",
-      "version": 2,
+      "version": 3,
       "minApp": "0.23.0",
       "hotel": "melange",
-      "hash": "f6cba2c5ea5085e0",
+      "hash": "7ff0f2c2f407ef50",
       "first": 1721,
       "last": 1760
     },
