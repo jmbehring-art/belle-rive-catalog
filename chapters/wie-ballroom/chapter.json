@@ -143,5 +143,13 @@
     }
   ],
   "tiles": "skins/melange/tiles/",
-  "room": "room.jpg"
+  "room": "room.jpg",
+  "tileNames": [
+    "Erdbeeren",
+    "Pralinen",
+    "Goldsterne",
+    "Tannenzweige",
+    "Veilchenbonbons",
+    "Krapfen"
+  ]
 }
