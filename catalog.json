@@ -560,40 +560,40 @@
     {
       "id": "garden-rose",
       "title": "Der Rosengarten",
-      "version": 2,
+      "version": 3,
       "minApp": "0.23.0",
       "hotel": "bellerive-garden",
-      "hash": "dbabb69f0e9c533f",
+      "hash": "63e046af9983c7fa",
       "first": 1761,
       "last": 1800
     },
     {
       "id": "garden-pavilion",
       "title": "Der Pavillon",
-      "version": 2,
+      "version": 3,
       "minApp": "0.23.0",
       "hotel": "bellerive-garden",
-      "hash": "cbc80080a992565e",
+      "hash": "f2bd5b061ee4e317",
       "first": 1801,
       "last": 1840
     },
     {
       "id": "garden-orangery",
       "title": "Die Orangerie",
-      "version": 3,
+      "version": 4,
       "minApp": "0.23.0",
       "hotel": "bellerive-garden",
-      "hash": "17d21de3eb3586eb",
+      "hash": "80ed6deff7e1ef41",
       "first": 1841,
       "last": 1880
     },
     {
       "id": "garden-tennis",
       "title": "Der Tennisplatz",
-      "version": 3,
+      "version": 4,
       "minApp": "0.23.0",
       "hotel": "bellerive-garden",
-      "hash": "06abe7206e10bcf9",
+      "hash": "9048ef0a73f47e24",
       "first": 1881,
       "last": 1920
     },

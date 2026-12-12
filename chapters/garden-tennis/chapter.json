@@ -7,37 +7,108 @@
     {
       "id": "court",
       "title": "Tennisplatz",
-      "cost": 10
+      "cost": 10,
+      "art": [
+        {
+          "img": "court.png",
+          "x": 0.5,
+          "y": 0.98,
+          "w": 0.84,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "net",
       "title": "Netz",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "net.png",
+          "x": 0.5,
+          "y": 0.9,
+          "w": 0.56,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "umpire",
       "title": "Schiedsrichterstuhl",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "umpire.png",
+          "x": 0.89,
+          "y": 0.82,
+          "w": 0.16,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "bench.png",
+          "x": 0.14,
+          "y": 0.72,
+          "w": 0.24,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "pavilion",
       "title": "Clubhaus",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "pavilion.png",
+          "x": 0.2,
+          "y": 0.58,
+          "w": 0.3,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "balls",
       "title": "Ballkorb",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "balls.png",
+          "x": 0.12,
+          "y": 0.98,
+          "w": 0.15,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "drinks",
       "title": "Getränke",
-      "cost": 3
+      "cost": 3,
+      "art": [
+        {
+          "img": "drinks.png",
+          "x": 0.83,
+          "y": 0.6,
+          "w": 0.13,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     }
-  ]
+  ],
+  "room": "room.jpg"
 }
