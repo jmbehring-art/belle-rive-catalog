@@ -560,10 +560,10 @@
     {
       "id": "garden-rose",
       "title": "Der Rosengarten",
-      "version": 3,
+      "version": 4,
       "minApp": "0.23.0",
       "hotel": "bellerive-garden",
-      "hash": "63e046af9983c7fa",
+      "hash": "61e9cfa0a0792bc7",
       "first": 1761,
       "last": 1800
     },
