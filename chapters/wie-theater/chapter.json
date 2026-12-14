@@ -7,7 +7,7 @@
     {
       "id": "curtain",
       "title": "Bühnenvorhang",
-      "cost": 10,
+      "cost": 11,
       "art": [
         {
           "img": "curtain.png",
@@ -22,7 +22,7 @@
     {
       "id": "seats",
       "title": "Sitzreihe",
-      "cost": 7,
+      "cost": 8,
       "art": [
         {
           "img": "seats.png",
@@ -45,7 +45,7 @@
     {
       "id": "lamps",
       "title": "Rampenlicht",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lamps.png",
@@ -60,7 +60,7 @@
     {
       "id": "piano",
       "title": "Flügel",
-      "cost": 7,
+      "cost": 9,
       "art": [
         {
           "img": "piano.png",
@@ -75,7 +75,7 @@
     {
       "id": "costumes",
       "title": "Kostüme",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "costumes.png",
@@ -90,7 +90,7 @@
     {
       "id": "chandelier",
       "title": "Leuchter",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "chandelier.png",
@@ -105,7 +105,7 @@
     {
       "id": "posters",
       "title": "Bilderrahmen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "posters.png",

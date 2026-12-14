@@ -7,37 +7,37 @@
     {
       "id": "spices",
       "title": "Gewürzstand",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "lamps",
       "title": "Lampenstand",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "fabrics",
       "title": "Tücher",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "jars",
       "title": "Krüge",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "carpets",
       "title": "Teppichstapel",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "table",
       "title": "Tisch",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "chair",
       "title": "Hocker",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/nilpalast/tiles/",

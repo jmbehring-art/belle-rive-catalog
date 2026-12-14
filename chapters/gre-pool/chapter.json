@@ -7,37 +7,37 @@
     {
       "id": "water",
       "title": "Wasser",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "loungers",
       "title": "Liegen",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "umbrella",
       "title": "Sonnenschirm",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "plants",
       "title": "Bougainvillea",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "table",
       "title": "Tischchen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "towels",
       "title": "Handtücher",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Laternen",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/anemos/tiles/",

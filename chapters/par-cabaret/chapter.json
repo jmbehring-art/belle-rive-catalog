@@ -7,37 +7,37 @@
     {
       "id": "curtain",
       "title": "Vorhang",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "piano",
       "title": "Flügel",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "tables",
       "title": "Tische",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "spotlight",
       "title": "Scheinwerfer",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "microphone",
       "title": "Mikrofon",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "feathers",
       "title": "Federfächer",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lights",
       "title": "Lichterkette",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/lumiere/tiles/",

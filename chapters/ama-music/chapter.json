@@ -7,37 +7,37 @@
     {
       "id": "piano",
       "title": "Klavier",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "mandolin",
       "title": "Mandoline",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "sofa",
       "title": "Sofa",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Leuchter",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "stand",
       "title": "Notenständer",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "plants",
       "title": "Blumen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/bellavista/tiles/",

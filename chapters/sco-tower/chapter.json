@@ -7,37 +7,37 @@
     {
       "id": "bed",
       "title": "Himmelbett",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "fireplace",
       "title": "Kamin",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "chest",
       "title": "Truhe",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Leuchter",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "rug",
       "title": "Fell",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "armchair",
       "title": "Sessel",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "tapestry",
       "title": "Wandteppich",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/glenmoor/tiles/",

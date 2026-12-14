@@ -7,37 +7,37 @@
     {
       "id": "tables",
       "title": "Tische",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "grill",
       "title": "Grill",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "shelf",
       "title": "Regal",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamps",
       "title": "Lampen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "plants",
       "title": "Kräuter",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "bar",
       "title": "Theke",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "nets",
       "title": "Netz",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/anemos/tiles/",

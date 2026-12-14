@@ -7,37 +7,37 @@
     {
       "id": "stove",
       "title": "Herd",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "table",
       "title": "Tisch",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "lemons",
       "title": "Zitronenkorb",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "shelf",
       "title": "Regal",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "garlic",
       "title": "Knoblauch",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "oven",
       "title": "Pizzaofen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "jars",
       "title": "Gläser",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/bellavista/tiles/",

@@ -7,7 +7,7 @@
     {
       "id": "fountain",
       "title": "Brunnen",
-      "cost": 10,
+      "cost": 11,
       "art": [
         {
           "img": "fountain.png",
@@ -22,7 +22,7 @@
     {
       "id": "lanterns",
       "title": "Laternen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lanterns.png",
@@ -45,7 +45,7 @@
     {
       "id": "cushions",
       "title": "Sitzecke",
-      "cost": 7,
+      "cost": 8,
       "art": [
         {
           "img": "cushions.png",
@@ -60,7 +60,7 @@
     {
       "id": "plants",
       "title": "Orangenbäumchen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "plants.png",
@@ -75,7 +75,7 @@
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "rug.png",
@@ -91,7 +91,7 @@
     {
       "id": "table",
       "title": "Teetisch",
-      "cost": 7,
+      "cost": 9,
       "art": [
         {
           "img": "table.png",
@@ -106,7 +106,7 @@
     {
       "id": "roses",
       "title": "Rosen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "roses.png",

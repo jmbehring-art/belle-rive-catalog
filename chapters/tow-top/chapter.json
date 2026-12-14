@@ -7,37 +7,37 @@
     {
       "id": "telescope",
       "title": "Fernrohr",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "lights",
       "title": "Lichterkette",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "flag",
       "title": "Fahne",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamps",
       "title": "Laternen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "plants",
       "title": "Blumen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "rockets",
       "title": "Feuerwerk",
-      "cost": 5
+      "cost": 6
     }
   ]
 }

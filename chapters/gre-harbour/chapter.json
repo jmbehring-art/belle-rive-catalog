@@ -7,37 +7,37 @@
     {
       "id": "boat",
       "title": "Fischerboot",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "nets",
       "title": "Netze",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Laterne",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "baskets",
       "title": "Körbe",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "anchor",
       "title": "Anker",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "flags",
       "title": "Wimpel",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/anemos/tiles/",

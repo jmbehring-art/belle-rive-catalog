@@ -7,37 +7,37 @@
     {
       "id": "train",
       "title": "Salonwagen",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "lamp",
       "title": "Laterne",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "trolley",
       "title": "Gepäckkarren",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "flowers",
       "title": "Blumenkästen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "signal",
       "title": "Signal",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "bell",
       "title": "Bahnhofsglocke",
-      "cost": 5
+      "cost": 6
     }
   ]
 }

@@ -7,7 +7,7 @@
     {
       "id": "gondola",
       "title": "Gondel",
-      "cost": 10,
+      "cost": 11,
       "art": [
         {
           "img": "gondola.png",
@@ -22,7 +22,7 @@
     {
       "id": "poles",
       "title": "Pfähle",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "poles.png",
@@ -37,7 +37,7 @@
     {
       "id": "lamps",
       "title": "Laternen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lamps.png",
@@ -61,7 +61,7 @@
     {
       "id": "oars",
       "title": "Ruder",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "oars.png",
@@ -76,7 +76,7 @@
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 7,
+      "cost": 8,
       "art": [
         {
           "img": "bench.png",
@@ -91,7 +91,7 @@
     {
       "id": "flowers",
       "title": "Blumenkasten",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "flowers.png",
@@ -106,7 +106,7 @@
     {
       "id": "crates",
       "title": "Kisten",
-      "cost": 7,
+      "cost": 9,
       "art": [
         {
           "img": "crates.png",

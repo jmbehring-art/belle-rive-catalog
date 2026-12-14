@@ -7,37 +7,37 @@
     {
       "id": "fire",
       "title": "Kaminfeuer",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "armchairs",
       "title": "Ohrensessel",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "table",
       "title": "Teetisch",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "rug",
       "title": "Fell",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "shelf",
       "title": "Regal",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Laterne",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "basket",
       "title": "Holzkorb",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/nordlys/tiles/",

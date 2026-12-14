@@ -7,37 +7,37 @@
     {
       "id": "stove",
       "title": "Herd",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "table",
       "title": "Arbeitstisch",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "shelf",
       "title": "Geschirrregal",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "copper",
       "title": "Kupfertöpfe",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "herbs",
       "title": "Kräuter",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "barrel",
       "title": "Heringsfass",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/nordlys/tiles/",

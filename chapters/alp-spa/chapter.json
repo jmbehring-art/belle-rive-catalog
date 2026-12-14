@@ -7,7 +7,7 @@
     {
       "id": "water",
       "title": "Wasser",
-      "cost": 9,
+      "cost": 11,
       "art": [
         {
           "img": "water.png",
@@ -23,7 +23,7 @@
     {
       "id": "loungers",
       "title": "Ruheliegen",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "loungers.png",
@@ -38,7 +38,7 @@
     {
       "id": "plants",
       "title": "Farne",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "plants.png",
@@ -53,7 +53,7 @@
     {
       "id": "lamp",
       "title": "Wandlampe",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lamp.png",
@@ -77,7 +77,7 @@
     {
       "id": "towels",
       "title": "Handtuchregal",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "towels.png",
@@ -92,7 +92,7 @@
     {
       "id": "fountain",
       "title": "Löwenbrunnen",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "fountain.png",
@@ -107,7 +107,7 @@
     {
       "id": "ladder",
       "title": "Poolleiter",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "ladder.png",

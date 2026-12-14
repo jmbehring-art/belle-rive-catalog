@@ -7,7 +7,7 @@
     {
       "id": "instruments",
       "title": "Instrumente",
-      "cost": 9,
+      "cost": 11,
       "art": [
         {
           "img": "instruments.png",
@@ -22,7 +22,7 @@
     {
       "id": "divan",
       "title": "Diwan",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "divan.png",
@@ -37,7 +37,7 @@
     {
       "id": "lamps",
       "title": "Laternen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lamps.png",
@@ -52,7 +52,7 @@
     {
       "id": "curtains",
       "title": "Vorhänge",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "curtains.png",
@@ -67,7 +67,7 @@
     {
       "id": "gramophone",
       "title": "Grammophon",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "gramophone.png",
@@ -82,7 +82,7 @@
     {
       "id": "table",
       "title": "Tisch",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "table.png",
@@ -97,7 +97,7 @@
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "rug.png",

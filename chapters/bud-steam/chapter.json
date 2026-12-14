@@ -7,37 +7,37 @@
     {
       "id": "benches",
       "title": "Bänke",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "buckets",
       "title": "Kübel",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "plants",
       "title": "Eukalyptus",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "tub",
       "title": "Kaltbecken",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "screen",
       "title": "Paravent",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "stool",
       "title": "Hocker",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/duna/tiles/",

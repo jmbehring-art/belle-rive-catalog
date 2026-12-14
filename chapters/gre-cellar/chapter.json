@@ -7,37 +7,37 @@
     {
       "id": "barrels",
       "title": "Fässer",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "table",
       "title": "Probiertisch",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "rack",
       "title": "Weinregal",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "chairs",
       "title": "Hocker",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "jugs",
       "title": "Krüge",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "press",
       "title": "Weinpresse",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/anemos/tiles/",

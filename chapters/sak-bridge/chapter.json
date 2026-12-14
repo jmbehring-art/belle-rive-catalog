@@ -7,37 +7,37 @@
     {
       "id": "lanterns",
       "title": "Lampions",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "boat",
       "title": "Boot",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "table",
       "title": "Tisch",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "cushions",
       "title": "Kissen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "tree",
       "title": "Kirschbaum",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lantern",
       "title": "Steinlaterne",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "umbrella",
       "title": "Schirm",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/sakura/tiles/",

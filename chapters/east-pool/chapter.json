@@ -7,7 +7,7 @@
     {
       "id": "water",
       "title": "Wasser",
-      "cost": 9,
+      "cost": 11,
       "art": [
         {
           "img": "water.png",
@@ -23,7 +23,7 @@
     {
       "id": "loungers",
       "title": "Liegen",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "loungers.png",
@@ -38,7 +38,7 @@
     {
       "id": "diving",
       "title": "Sprungbrett",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "diving.png",
@@ -53,7 +53,7 @@
     {
       "id": "plants",
       "title": "Palmen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "plants.png",
@@ -68,7 +68,7 @@
     {
       "id": "bar",
       "title": "Poolbar",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "bar.png",
@@ -83,7 +83,7 @@
     {
       "id": "lifebuoy",
       "title": "Rettungsring",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lifebuoy.png",
@@ -98,7 +98,7 @@
     {
       "id": "lamps",
       "title": "Lampen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lamps.png",

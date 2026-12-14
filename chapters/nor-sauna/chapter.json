@@ -7,37 +7,37 @@
     {
       "id": "stove",
       "title": "Saunaofen",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "towels",
       "title": "Handtücher",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "plants",
       "title": "Birkenzweige",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "tub",
       "title": "Badezuber",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "rug",
       "title": "Matte",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "pitcher",
       "title": "Krug",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/nordlys/tiles/",

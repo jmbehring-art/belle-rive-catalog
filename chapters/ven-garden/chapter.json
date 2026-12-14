@@ -7,7 +7,7 @@
     {
       "id": "well",
       "title": "Brunnen",
-      "cost": 9,
+      "cost": 11,
       "art": [
         {
           "img": "well.png",
@@ -22,7 +22,7 @@
     {
       "id": "roses",
       "title": "Rosenspalier",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "roses.png",
@@ -37,7 +37,7 @@
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "bench.png",
@@ -52,7 +52,7 @@
     {
       "id": "lemons",
       "title": "Zitronenbäume",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lemons.png",
@@ -67,7 +67,7 @@
     {
       "id": "statue",
       "title": "Statue",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "statue.png",
@@ -82,7 +82,7 @@
     {
       "id": "table",
       "title": "Tisch",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "table.png",
@@ -97,7 +97,7 @@
     {
       "id": "lights",
       "title": "Lichterkette",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lights.png",

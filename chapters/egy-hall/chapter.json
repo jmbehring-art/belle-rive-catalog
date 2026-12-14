@@ -7,37 +7,37 @@
     {
       "id": "desk",
       "title": "Empfang",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "lamp",
       "title": "Laterne",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "sofa",
       "title": "Diwan",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "plants",
       "title": "Palmen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "statue",
       "title": "Statue",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "vase",
       "title": "Vase",
-      "cost": 5
+      "cost": 6
     }
   ],
   "story": [

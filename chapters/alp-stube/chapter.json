@@ -7,7 +7,7 @@
     {
       "id": "tables",
       "title": "Holztische",
-      "cost": 8,
+      "cost": 9,
       "art": [
         {
           "img": "tables.png",
@@ -31,7 +31,7 @@
     {
       "id": "stove",
       "title": "Kachelofen",
-      "cost": 8,
+      "cost": 9,
       "art": [
         {
           "img": "stove.png",
@@ -46,7 +46,7 @@
     {
       "id": "antlers",
       "title": "Wandschmuck",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "antlers.png",
@@ -61,7 +61,7 @@
     {
       "id": "lamp",
       "title": "Hängelampe",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "lamp.png",
@@ -76,7 +76,7 @@
     {
       "id": "cupboard",
       "title": "Bauernschrank",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "cupboard.png",
@@ -91,7 +91,7 @@
     {
       "id": "bar",
       "title": "Ausschank",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "bar.png",
@@ -106,7 +106,7 @@
     {
       "id": "curtains",
       "title": "Vorhänge",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "curtains.png",

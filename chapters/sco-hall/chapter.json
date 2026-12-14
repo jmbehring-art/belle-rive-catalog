@@ -7,37 +7,37 @@
     {
       "id": "fireplace",
       "title": "Kamin",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "table",
       "title": "Tafel",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "chandelier",
       "title": "Kronleuchter",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "rug",
       "title": "Tartan-Teppich",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "armour",
       "title": "Rüstung",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "banner",
       "title": "Banner",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "chairs",
       "title": "Sessel",
-      "cost": 5
+      "cost": 6
     }
   ],
   "story": [

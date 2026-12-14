@@ -7,37 +7,37 @@
     {
       "id": "rocks",
       "title": "Steine",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "lantern",
       "title": "Steinlaterne",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "tree",
       "title": "Kirschbaum",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "bridge",
       "title": "Brücke",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "pond",
       "title": "Teich",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "bamboo",
       "title": "Bambusbrunnen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/sakura/tiles/",

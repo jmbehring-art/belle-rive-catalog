@@ -7,37 +7,37 @@
     {
       "id": "boat",
       "title": "Ruderboot",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "rods",
       "title": "Angelruten",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Laterne",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "baskets",
       "title": "Picknickkorb",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "buoys",
       "title": "Bojen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "flags",
       "title": "Wimpel",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/glenmoor/tiles/",

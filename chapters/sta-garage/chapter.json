@@ -7,37 +7,37 @@
     {
       "id": "car",
       "title": "Automobil",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "pump",
       "title": "Zapfsäule",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "tools",
       "title": "Werkzeug",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "tyres",
       "title": "Reifen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "bike",
       "title": "Fahrrad",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "can",
       "title": "Kanister",
-      "cost": 5
+      "cost": 6
     }
   ]
 }

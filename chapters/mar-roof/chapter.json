@@ -7,7 +7,7 @@
     {
       "id": "tent",
       "title": "Sonnensegel",
-      "cost": 10,
+      "cost": 11,
       "art": [
         {
           "img": "tent.png",
@@ -22,7 +22,7 @@
     {
       "id": "loungers",
       "title": "Liegen",
-      "cost": 7,
+      "cost": 8,
       "art": [
         {
           "img": "loungers.png",
@@ -37,7 +37,7 @@
     {
       "id": "lanterns",
       "title": "Lichterkette",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lanterns.png",
@@ -52,7 +52,7 @@
     {
       "id": "table",
       "title": "Tisch",
-      "cost": 7,
+      "cost": 9,
       "art": [
         {
           "img": "table.png",
@@ -67,7 +67,7 @@
     {
       "id": "plants",
       "title": "Kakteen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "plants.png",
@@ -82,7 +82,7 @@
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "rug.png",
@@ -97,7 +97,7 @@
     {
       "id": "telescope",
       "title": "Fernrohr",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "telescope.png",

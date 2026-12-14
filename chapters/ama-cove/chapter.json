@@ -7,37 +7,37 @@
     {
       "id": "boat",
       "title": "Boot",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "umbrella",
       "title": "Sonnenschirm",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "loungers",
       "title": "Liegestühle",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "towels",
       "title": "Handtücher",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "buoy",
       "title": "Boje",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "basket",
       "title": "Picknick",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "float",
       "title": "Schwimmreifen",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/bellavista/tiles/",

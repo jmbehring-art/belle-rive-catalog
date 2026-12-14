@@ -6,7 +6,7 @@
     {
       "id": "awning",
       "title": "Markise anbringen",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "awning.png",
@@ -21,7 +21,7 @@
     {
       "id": "loungers",
       "title": "Liegestühle und Sonnenschirm",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "loungers.png",
@@ -36,7 +36,7 @@
     {
       "id": "bistro",
       "title": "Bistrotische aufstellen",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "bistro.png",
@@ -51,7 +51,7 @@
     {
       "id": "lemons",
       "title": "Zitronenbäumchen pflanzen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lemons.png",
@@ -74,7 +74,7 @@
     {
       "id": "fountain",
       "title": "Brunnen reparieren",
-      "cost": 8,
+      "cost": 10,
       "art": [
         {
           "img": "fountain.png",
@@ -89,7 +89,7 @@
     {
       "id": "trolley",
       "title": "Getränkewagen bestücken",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "trolley.png",
@@ -104,7 +104,7 @@
     {
       "id": "lights",
       "title": "Lichterketten aufhängen",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "lights.png",

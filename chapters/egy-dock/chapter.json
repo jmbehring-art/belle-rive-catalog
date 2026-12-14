@@ -7,37 +7,37 @@
     {
       "id": "felucca",
       "title": "Feluke",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "baskets",
       "title": "Körbe",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Laterne",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "rope",
       "title": "Taue",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "umbrella",
       "title": "Sonnensegel",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "plants",
       "title": "Papyrus",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/nilpalast/tiles/",

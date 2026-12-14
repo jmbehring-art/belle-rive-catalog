@@ -7,37 +7,37 @@
     {
       "id": "cabin",
       "title": "Kabine",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "towels",
       "title": "Handtücher",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "chairs",
       "title": "Liegestühle",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "umbrella",
       "title": "Sonnenschirm",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "buckets",
       "title": "Sandspielzeug",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lifebuoy",
       "title": "Rettungsring",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "flags",
       "title": "Wimpel",
-      "cost": 5
+      "cost": 6
     }
   ],
   "story": [

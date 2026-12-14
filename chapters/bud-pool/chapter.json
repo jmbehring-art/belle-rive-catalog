@@ -7,37 +7,37 @@
     {
       "id": "water",
       "title": "Wasser",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "fountain",
       "title": "Quellbrunnen",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "loungers",
       "title": "Liegen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamps",
       "title": "Laternen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "plants",
       "title": "Palmen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "chess",
       "title": "Schachbrett",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "towels",
       "title": "Bademäntel",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/duna/tiles/",

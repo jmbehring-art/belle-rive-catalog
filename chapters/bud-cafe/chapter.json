@@ -7,37 +7,37 @@
     {
       "id": "tables",
       "title": "Tische",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "cakes",
       "title": "Kuchenvitrine",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "chandelier",
       "title": "Leuchter",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "piano",
       "title": "Klavier",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "newspapers",
       "title": "Zeitungsständer",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "plants",
       "title": "Palme",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "counter",
       "title": "Theke",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/duna/tiles/",

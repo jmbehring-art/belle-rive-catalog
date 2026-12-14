@@ -7,7 +7,7 @@
     {
       "id": "floor",
       "title": "Parkett",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "floor.png",
@@ -22,7 +22,7 @@
     {
       "id": "chandeliers",
       "title": "Kronleuchter",
-      "cost": 9,
+      "cost": 11,
       "art": [
         {
           "img": "chandeliers.png",
@@ -45,7 +45,7 @@
     {
       "id": "orchestra",
       "title": "Orchester",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "orchestra.png",
@@ -60,7 +60,7 @@
     {
       "id": "chairs",
       "title": "Stühle",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "chairs.png",
@@ -83,7 +83,7 @@
     {
       "id": "curtains",
       "title": "Vorhänge",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "curtains.png",
@@ -106,7 +106,7 @@
     {
       "id": "flowers",
       "title": "Blumen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "flowers.png",
@@ -129,7 +129,7 @@
     {
       "id": "buffet",
       "title": "Buffet",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "buffet.png",

@@ -7,37 +7,37 @@
     {
       "id": "canopy",
       "title": "Sonnensegel",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "cushions",
       "title": "Sitzecke",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "lamps",
       "title": "Laternen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "table",
       "title": "Tisch",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "telescope",
       "title": "Fernrohr",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "plants",
       "title": "Jasmin",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/nilpalast/tiles/",

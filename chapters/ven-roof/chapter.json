@@ -7,7 +7,7 @@
     {
       "id": "pergola",
       "title": "Pergola",
-      "cost": 9,
+      "cost": 11,
       "art": [
         {
           "img": "pergola.png",
@@ -22,7 +22,7 @@
     {
       "id": "loungers",
       "title": "Liegestühle",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "loungers.png",
@@ -37,7 +37,7 @@
     {
       "id": "table",
       "title": "Tisch",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "table.png",
@@ -52,7 +52,7 @@
     {
       "id": "lanterns",
       "title": "Laternen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lanterns.png",
@@ -67,7 +67,7 @@
     {
       "id": "plants",
       "title": "Blumenkübel",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "plants.png",
@@ -82,7 +82,7 @@
     {
       "id": "telescope",
       "title": "Fernrohr",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "telescope.png",
@@ -97,7 +97,7 @@
     {
       "id": "umbrella",
       "title": "Sonnenschirm",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "umbrella.png",

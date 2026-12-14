@@ -7,37 +7,37 @@
     {
       "id": "telescope",
       "title": "Fernrohr",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "armchair",
       "title": "Sessel",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "globe",
       "title": "Himmelsglobus",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "table",
       "title": "Kartentisch",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Laterne",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "cushions",
       "title": "Kissen",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/nordlys/tiles/",

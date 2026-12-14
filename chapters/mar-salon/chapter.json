@@ -7,7 +7,7 @@
     {
       "id": "sofas",
       "title": "Diwane",
-      "cost": 9,
+      "cost": 11,
       "art": [
         {
           "img": "sofas.png",
@@ -22,7 +22,7 @@
     {
       "id": "tea",
       "title": "Teeservice",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "tea.png",
@@ -37,7 +37,7 @@
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "lamp.png",
@@ -52,7 +52,7 @@
     {
       "id": "table",
       "title": "Tisch",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "table.png",
@@ -67,7 +67,7 @@
     {
       "id": "pouffes",
       "title": "Sitzkissen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "pouffes.png",
@@ -82,7 +82,7 @@
     {
       "id": "screen",
       "title": "Paravent",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "screen.png",
@@ -97,7 +97,7 @@
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "rug.png",

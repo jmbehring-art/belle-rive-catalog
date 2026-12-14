@@ -7,7 +7,7 @@
     {
       "id": "racks",
       "title": "Skiregal",
-      "cost": 9,
+      "cost": 10,
       "art": [
         {
           "img": "racks.png",
@@ -22,7 +22,7 @@
     {
       "id": "sleds",
       "title": "Schlitten",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "sleds.png",
@@ -37,7 +37,7 @@
     {
       "id": "bench",
       "title": "Wachsbank",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "bench.png",
@@ -52,7 +52,7 @@
     {
       "id": "boots",
       "title": "Skischuhe",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "boots.png",
@@ -67,7 +67,7 @@
     {
       "id": "stove",
       "title": "Ofen",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "stove.png",

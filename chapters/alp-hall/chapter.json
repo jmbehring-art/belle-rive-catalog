@@ -7,7 +7,7 @@
     {
       "id": "desk",
       "title": "Empfangstresen",
-      "cost": 8,
+      "cost": 9,
       "art": [
         {
           "img": "desk.png",
@@ -22,7 +22,7 @@
     {
       "id": "chandelier",
       "title": "Geweihleuchter",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "chandelier.png",
@@ -37,7 +37,7 @@
     {
       "id": "rug",
       "title": "Läufer",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "rug.png",
@@ -52,7 +52,7 @@
     {
       "id": "bench",
       "title": "Sitzbank",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "bench.png",
@@ -67,7 +67,7 @@
     {
       "id": "skis",
       "title": "Ski-Ständer",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "skis.png",
@@ -82,7 +82,7 @@
     {
       "id": "stove",
       "title": "Kachelofen",
-      "cost": 8,
+      "cost": 9,
       "art": [
         {
           "img": "stove.png",
@@ -97,7 +97,7 @@
     {
       "id": "clock",
       "title": "Kuckucksuhr",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "clock.png",

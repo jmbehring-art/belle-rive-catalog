@@ -7,7 +7,7 @@
     {
       "id": "telescope",
       "title": "Teleskop",
-      "cost": 9,
+      "cost": 10,
       "art": [
         {
           "img": "telescope.png",
@@ -22,7 +22,7 @@
     {
       "id": "globe",
       "title": "Himmelsglobus",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "globe.png",
@@ -37,7 +37,7 @@
     {
       "id": "desk",
       "title": "Kartentisch",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "desk.png",
@@ -52,7 +52,7 @@
     {
       "id": "armchair",
       "title": "Sessel",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "armchair.png",
@@ -67,7 +67,7 @@
     {
       "id": "bookshelf",
       "title": "Bücherregal",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "bookshelf.png",

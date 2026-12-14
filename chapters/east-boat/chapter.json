@@ -7,7 +7,7 @@
     {
       "id": "sailboat",
       "title": "Segelboot",
-      "cost": 9,
+      "cost": 11,
       "art": [
         {
           "img": "sailboat.png",
@@ -22,7 +22,7 @@
     {
       "id": "canoe",
       "title": "Kanu",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "canoe.png",
@@ -37,7 +37,7 @@
     {
       "id": "ropes",
       "title": "Taue",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "ropes.png",
@@ -52,7 +52,7 @@
     {
       "id": "lamps",
       "title": "Laternen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lamps.png",
@@ -67,7 +67,7 @@
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "bench.png",
@@ -82,7 +82,7 @@
     {
       "id": "flags",
       "title": "Wimpel",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "flags.png",
@@ -97,7 +97,7 @@
     {
       "id": "shelf",
       "title": "Regal",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "shelf.png",

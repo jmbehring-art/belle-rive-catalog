@@ -7,37 +7,37 @@
     {
       "id": "sarcophagus",
       "title": "Sarkophag",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "vitrine",
       "title": "Vitrine",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "statue",
       "title": "Statue",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "vase",
       "title": "Krüge",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "map",
       "title": "Karte",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "rope",
       "title": "Absperrung",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/nilpalast/tiles/",

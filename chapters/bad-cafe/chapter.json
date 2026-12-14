@@ -7,37 +7,37 @@
     {
       "id": "counter",
       "title": "Theke",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "table",
       "title": "Tischchen",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "lamps",
       "title": "Lichterkette",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "plants",
       "title": "Palme",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "menu",
       "title": "Tafel",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "bike",
       "title": "Eiswagen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "cushions",
       "title": "Sitzsäcke",
-      "cost": 5
+      "cost": 6
     }
   ]
 }

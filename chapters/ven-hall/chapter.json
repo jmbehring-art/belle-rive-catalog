@@ -7,7 +7,7 @@
     {
       "id": "desk",
       "title": "Empfangstisch",
-      "cost": 9,
+      "cost": 11,
       "art": [
         {
           "img": "desk.png",
@@ -22,7 +22,7 @@
     {
       "id": "chandelier",
       "title": "Murano-Leuchter",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "chandelier.png",
@@ -37,7 +37,7 @@
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "rug.png",
@@ -53,7 +53,7 @@
     {
       "id": "lion",
       "title": "Löwenstatue",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "lion.png",
@@ -68,7 +68,7 @@
     {
       "id": "plants",
       "title": "Zitronenbaum",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "plants.png",
@@ -83,7 +83,7 @@
     {
       "id": "bench",
       "title": "Samtbank",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "bench.png",
@@ -98,7 +98,7 @@
     {
       "id": "mask",
       "title": "Maskenwand",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "mask.png",

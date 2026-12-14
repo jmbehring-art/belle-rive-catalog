@@ -7,7 +7,7 @@
     {
       "id": "glass",
       "title": "Glasdach reparieren",
-      "cost": 5,
+      "cost": 7,
       "art": [
         {
           "img": "glass.png",
@@ -22,7 +22,7 @@
     {
       "id": "palms",
       "title": "Palmen pflanzen",
-      "cost": 5,
+      "cost": 7,
       "art": [
         {
           "img": "palms.png",
@@ -46,7 +46,7 @@
     {
       "id": "orchids",
       "title": "Orchideen aufstellen",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "orchids.png",
@@ -61,7 +61,7 @@
     {
       "id": "birdcage",
       "title": "Vogelkäfig aufhängen",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "birdcage.png",
@@ -76,7 +76,7 @@
     {
       "id": "wicker",
       "title": "Korbmöbel aufstellen",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "wicker.png",
@@ -91,7 +91,7 @@
     {
       "id": "fountain",
       "title": "Springbrunnen anschließen",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "fountain.png",
@@ -106,7 +106,7 @@
     {
       "id": "tiles",
       "title": "Fliesenboden verlegen",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "tiles.png",

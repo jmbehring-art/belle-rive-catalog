@@ -7,37 +7,37 @@
     {
       "id": "bed",
       "title": "Bett",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "vanity",
       "title": "Frisiertisch",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "chair",
       "title": "Sessel",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "screen",
       "title": "Paravent",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "curtains",
       "title": "Vorhänge",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/lumiere/tiles/",

@@ -7,7 +7,7 @@
     {
       "id": "tables",
       "title": "Kaffeehaustisch",
-      "cost": 10,
+      "cost": 11,
       "art": [
         {
           "img": "tables.png",
@@ -30,7 +30,7 @@
     {
       "id": "counter",
       "title": "Kuchenvitrine",
-      "cost": 7,
+      "cost": 8,
       "art": [
         {
           "img": "counter.png",
@@ -45,7 +45,7 @@
     {
       "id": "papers",
       "title": "Zeitungshalter",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "papers.png",
@@ -60,7 +60,7 @@
     {
       "id": "lamp",
       "title": "Leuchter",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lamp.png",
@@ -75,7 +75,7 @@
     {
       "id": "sofa",
       "title": "Sitzbank",
-      "cost": 7,
+      "cost": 9,
       "art": [
         {
           "img": "sofa.png",
@@ -90,7 +90,7 @@
     {
       "id": "coffee",
       "title": "Kaffeemaschine",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "coffee.png",
@@ -105,7 +105,7 @@
     {
       "id": "plants",
       "title": "Palme",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "plants.png",

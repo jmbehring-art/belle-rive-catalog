@@ -7,37 +7,37 @@
     {
       "id": "chandelier",
       "title": "Kronleuchter",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "orchestra",
       "title": "Orchester",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "tables",
       "title": "Tische",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "curtains",
       "title": "Vorhänge",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "flowers",
       "title": "Blumen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "ball",
       "title": "Discokugel",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "chairs",
       "title": "Stühle",
-      "cost": 5
+      "cost": 6
     }
   ]
 }

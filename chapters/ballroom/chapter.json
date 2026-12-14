@@ -6,7 +6,7 @@
     {
       "id": "dancefloor",
       "title": "Tanzparkett verlegen",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "dancefloor.png",
@@ -22,7 +22,7 @@
     {
       "id": "stagecurtain",
       "title": "Bühnenvorhang aufhängen",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "stagecurtain.png",
@@ -37,7 +37,7 @@
     {
       "id": "chandeliers",
       "title": "Kronleuchter aufhängen",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "chandeliers.png",
@@ -68,7 +68,7 @@
     {
       "id": "palms",
       "title": "Palmen aufstellen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "palms.png",
@@ -92,7 +92,7 @@
     {
       "id": "bar",
       "title": "Champagnerbar aufbauen",
-      "cost": 8,
+      "cost": 9,
       "art": [
         {
           "img": "bar.png",
@@ -107,7 +107,7 @@
     {
       "id": "gramophone",
       "title": "Grammophon aufziehen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "gramophone.png",
@@ -122,7 +122,7 @@
     {
       "id": "band",
       "title": "Die Band einladen",
-      "cost": 8,
+      "cost": 9,
       "art": [
         {
           "img": "band.png",

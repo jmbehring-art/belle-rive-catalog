@@ -7,7 +7,7 @@
     {
       "id": "loungers",
       "title": "Liegestühle",
-      "cost": 9,
+      "cost": 10,
       "art": [
         {
           "img": "loungers.png",
@@ -22,7 +22,7 @@
     {
       "id": "umbrella",
       "title": "Sonnenschirm",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "umbrella.png",
@@ -37,7 +37,7 @@
     {
       "id": "punch",
       "title": "Punschstand",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "punch.png",
@@ -67,7 +67,7 @@
     {
       "id": "benches",
       "title": "Holzbank",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "benches.png",
@@ -82,7 +82,7 @@
     {
       "id": "firs",
       "title": "Tannen",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "firs.png",

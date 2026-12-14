@@ -7,7 +7,7 @@
     {
       "id": "roses",
       "title": "Rosenbeete",
-      "cost": 10,
+      "cost": 11,
       "art": [
         {
           "img": "roses.png",
@@ -22,7 +22,7 @@
     {
       "id": "arch",
       "title": "Rosenbogen",
-      "cost": 7,
+      "cost": 8,
       "art": [
         {
           "img": "arch.png",
@@ -37,7 +37,7 @@
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "bench.png",
@@ -52,7 +52,7 @@
     {
       "id": "fountain",
       "title": "Brunnen",
-      "cost": 7,
+      "cost": 9,
       "art": [
         {
           "img": "fountain.png",
@@ -67,7 +67,7 @@
     {
       "id": "statue",
       "title": "Statue",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "statue.png",
@@ -82,7 +82,7 @@
     {
       "id": "lanterns",
       "title": "Laternen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lanterns.png",
@@ -97,7 +97,7 @@
     {
       "id": "cart",
       "title": "Gartenkarren",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "cart.png",

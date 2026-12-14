@@ -7,37 +7,37 @@
     {
       "id": "armchairs",
       "title": "Sessel",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "table",
       "title": "Teetisch",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "stove",
       "title": "Ofen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "chandelier",
       "title": "Leuchter",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "plants",
       "title": "Farn",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "rack",
       "title": "Gepäckablage",
-      "cost": 5
+      "cost": 6
     }
   ]
 }

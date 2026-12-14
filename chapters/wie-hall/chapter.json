@@ -7,7 +7,7 @@
     {
       "id": "desk",
       "title": "Empfang",
-      "cost": 10,
+      "cost": 11,
       "art": [
         {
           "img": "desk.png",
@@ -22,7 +22,7 @@
     {
       "id": "chandelier",
       "title": "Kronleuchter",
-      "cost": 7,
+      "cost": 8,
       "art": [
         {
           "img": "chandelier.png",
@@ -37,7 +37,7 @@
     {
       "id": "carpet",
       "title": "Läufer",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "carpet.png",
@@ -52,7 +52,7 @@
     {
       "id": "sofa",
       "title": "Sofa",
-      "cost": 7,
+      "cost": 9,
       "art": [
         {
           "img": "sofa.png",
@@ -67,7 +67,7 @@
     {
       "id": "palms",
       "title": "Palmen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "palms.png",
@@ -90,7 +90,7 @@
     {
       "id": "clock",
       "title": "Standuhr",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "clock.png",
@@ -105,7 +105,7 @@
     {
       "id": "statue",
       "title": "Statue",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "statue.png",

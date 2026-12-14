@@ -7,7 +7,7 @@
     {
       "id": "bed",
       "title": "Himmelbett",
-      "cost": 10,
+      "cost": 11,
       "art": [
         {
           "img": "bed.png",
@@ -22,7 +22,7 @@
     {
       "id": "chest",
       "title": "Truhe",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "chest.png",
@@ -37,7 +37,7 @@
     {
       "id": "lamp",
       "title": "Leuchter",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lamp.png",
@@ -52,7 +52,7 @@
     {
       "id": "mirror",
       "title": "Spiegel",
-      "cost": 7,
+      "cost": 8,
       "art": [
         {
           "img": "mirror.png",
@@ -67,7 +67,7 @@
     {
       "id": "pouffe",
       "title": "Sitzbank",
-      "cost": 7,
+      "cost": 9,
       "art": [
         {
           "img": "pouffe.png",
@@ -82,7 +82,7 @@
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "rug.png",
@@ -97,7 +97,7 @@
     {
       "id": "vase",
       "title": "Vase",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "vase.png",

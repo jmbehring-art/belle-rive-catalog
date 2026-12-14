@@ -7,37 +7,37 @@
     {
       "id": "counter",
       "title": "Fahrkartenschalter",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "clock",
       "title": "Bahnhofsuhr",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "benches",
       "title": "Bänke",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "luggage",
       "title": "Gepäckwagen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "plants",
       "title": "Palme",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Laterne",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "board",
       "title": "Fahrplantafel",
-      "cost": 5
+      "cost": 6
     }
   ],
   "story": [

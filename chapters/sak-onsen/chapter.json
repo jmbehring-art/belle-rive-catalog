@@ -7,37 +7,37 @@
     {
       "id": "water",
       "title": "Wasser",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "buckets",
       "title": "Holzeimer",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "towels",
       "title": "Tücher",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lantern",
       "title": "Laterne",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "plants",
       "title": "Farn",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "screen",
       "title": "Sichtschutz",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/sakura/tiles/",

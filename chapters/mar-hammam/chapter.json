@@ -7,7 +7,7 @@
     {
       "id": "pool",
       "title": "Becken",
-      "cost": 10,
+      "cost": 11,
       "art": [
         {
           "img": "pool.png",
@@ -22,7 +22,7 @@
     {
       "id": "towels",
       "title": "Handtücher",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "towels.png",
@@ -37,7 +37,7 @@
     {
       "id": "benches",
       "title": "Steinbank",
-      "cost": 7,
+      "cost": 8,
       "art": [
         {
           "img": "benches.png",
@@ -52,7 +52,7 @@
     {
       "id": "fountain",
       "title": "Wasserbecken",
-      "cost": 7,
+      "cost": 9,
       "art": [
         {
           "img": "fountain.png",
@@ -67,7 +67,7 @@
     {
       "id": "lanterns",
       "title": "Laternen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lanterns.png",
@@ -82,7 +82,7 @@
     {
       "id": "plants",
       "title": "Palme",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "plants.png",
@@ -97,7 +97,7 @@
     {
       "id": "bucket",
       "title": "Kupfereimer",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "bucket.png",

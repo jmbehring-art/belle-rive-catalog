@@ -7,37 +7,37 @@
     {
       "id": "table",
       "title": "Teetisch",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "cushions",
       "title": "Sitzkissen",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "scroll",
       "title": "Schriftrolle",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "ikebana",
       "title": "Ikebana",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "kettle",
       "title": "Teekessel",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "shelf",
       "title": "Regal",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/sakura/tiles/",

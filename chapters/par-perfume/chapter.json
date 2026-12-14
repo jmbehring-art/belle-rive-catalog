@@ -7,37 +7,37 @@
     {
       "id": "counter",
       "title": "Ladentheke",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "shelf",
       "title": "Regal",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "organ",
       "title": "Duftorgel",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "flowers",
       "title": "Blumen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "mirror",
       "title": "Spiegel",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "stool",
       "title": "Hocker",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Leuchter",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/lumiere/tiles/",

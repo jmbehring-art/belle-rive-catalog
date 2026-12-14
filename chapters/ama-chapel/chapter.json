@@ -7,37 +7,37 @@
     {
       "id": "bell",
       "title": "Glocke",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "arch",
       "title": "Blumenbogen",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "benches",
       "title": "Bänke",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "candles",
       "title": "Kerzen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "plants",
       "title": "Blumen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "mosaic",
       "title": "Mosaik",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "doves",
       "title": "Tauben",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/bellavista/tiles/",

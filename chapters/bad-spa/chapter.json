@@ -7,37 +7,37 @@
     {
       "id": "loungers",
       "title": "Liegen",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "plants",
       "title": "Pflanzen",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "table",
       "title": "Teetisch",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "screen",
       "title": "Paravent",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "rug",
       "title": "Matte",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "shell",
       "title": "Muscheldeko",
-      "cost": 5
+      "cost": 6
     }
   ]
 }

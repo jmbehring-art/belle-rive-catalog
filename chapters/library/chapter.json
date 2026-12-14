@@ -7,7 +7,7 @@
     {
       "id": "shelves",
       "title": "Bücherregale aufbauen",
-      "cost": 5,
+      "cost": 7,
       "art": [
         {
           "img": "shelves.png",
@@ -31,7 +31,7 @@
     {
       "id": "fireplace",
       "title": "Kamin reinigen",
-      "cost": 5,
+      "cost": 7,
       "art": [
         {
           "img": "fireplace.png",
@@ -46,7 +46,7 @@
     {
       "id": "armchairs",
       "title": "Lesesessel aufstellen",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "armchairs.png",
@@ -61,7 +61,7 @@
     {
       "id": "globe",
       "title": "Globus aufpolieren",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "globe.png",
@@ -76,7 +76,7 @@
     {
       "id": "ladder",
       "title": "Bibliotheksleiter anbringen",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "ladder.png",
@@ -91,7 +91,7 @@
     {
       "id": "lamps",
       "title": "Leselampen aufstellen",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "lamps.png",
@@ -106,7 +106,7 @@
     {
       "id": "rug",
       "title": "Perserteppich auslegen",
-      "cost": 5,
+      "cost": 6,
       "art": [
         {
           "img": "rug.png",

@@ -7,7 +7,7 @@
     {
       "id": "stove",
       "title": "Herd",
-      "cost": 10,
+      "cost": 11,
       "art": [
         {
           "img": "stove.png",
@@ -22,7 +22,7 @@
     {
       "id": "table",
       "title": "Arbeitstisch",
-      "cost": 7,
+      "cost": 8,
       "art": [
         {
           "img": "table.png",
@@ -37,7 +37,7 @@
     {
       "id": "shelf",
       "title": "Geschirrregal",
-      "cost": 7,
+      "cost": 9,
       "art": [
         {
           "img": "shelf.png",
@@ -52,7 +52,7 @@
     {
       "id": "copper",
       "title": "Kupfertöpfe",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "copper.png",
@@ -67,7 +67,7 @@
     {
       "id": "herbs",
       "title": "Kräuter",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "herbs.png",
@@ -82,7 +82,7 @@
     {
       "id": "wine",
       "title": "Weinregal",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "wine.png",
@@ -97,7 +97,7 @@
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lamp.png",

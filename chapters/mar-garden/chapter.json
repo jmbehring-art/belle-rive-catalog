@@ -7,7 +7,7 @@
     {
       "id": "trees",
       "title": "Orangenbäume",
-      "cost": 10,
+      "cost": 11,
       "art": [
         {
           "img": "trees.png",
@@ -22,7 +22,7 @@
     {
       "id": "channel",
       "title": "Wasserlauf",
-      "cost": 7,
+      "cost": 8,
       "art": [
         {
           "img": "channel.png",
@@ -37,7 +37,7 @@
     {
       "id": "pavilion",
       "title": "Pavillon",
-      "cost": 7,
+      "cost": 9,
       "art": [
         {
           "img": "pavilion.png",
@@ -52,7 +52,7 @@
     {
       "id": "roses",
       "title": "Rosenbeet",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "roses.png",
@@ -67,7 +67,7 @@
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "bench.png",
@@ -82,7 +82,7 @@
     {
       "id": "birds",
       "title": "Vogelkäfig",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "birds.png",
@@ -97,7 +97,7 @@
     {
       "id": "lanterns",
       "title": "Laternen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lanterns.png",

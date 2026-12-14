@@ -7,7 +7,7 @@
     {
       "id": "oven",
       "title": "Backofen",
-      "cost": 10,
+      "cost": 11,
       "art": [
         {
           "img": "oven.png",
@@ -22,7 +22,7 @@
     {
       "id": "cakes",
       "title": "Torten",
-      "cost": 7,
+      "cost": 8,
       "art": [
         {
           "img": "cakes.png",
@@ -37,7 +37,7 @@
     {
       "id": "counter",
       "title": "Arbeitstisch",
-      "cost": 7,
+      "cost": 9,
       "art": [
         {
           "img": "counter.png",
@@ -52,7 +52,7 @@
     {
       "id": "moulds",
       "title": "Backformen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "moulds.png",
@@ -67,7 +67,7 @@
     {
       "id": "shelf",
       "title": "Regal",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "shelf.png",
@@ -82,7 +82,7 @@
     {
       "id": "mixer",
       "title": "Rührschüssel",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "mixer.png",
@@ -97,7 +97,7 @@
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lamp.png",

@@ -7,7 +7,7 @@
     {
       "id": "piano",
       "title": "Flügel",
-      "cost": 10,
+      "cost": 11,
       "art": [
         {
           "img": "piano.png",
@@ -22,7 +22,7 @@
     {
       "id": "harp",
       "title": "Harfe",
-      "cost": 7,
+      "cost": 8,
       "art": [
         {
           "img": "harp.png",
@@ -37,7 +37,7 @@
     {
       "id": "stands",
       "title": "Notenständer",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "stands.png",
@@ -52,7 +52,7 @@
     {
       "id": "sofa",
       "title": "Sofa",
-      "cost": 7,
+      "cost": 9,
       "art": [
         {
           "img": "sofa.png",
@@ -67,7 +67,7 @@
     {
       "id": "busts",
       "title": "Büsten",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "busts.png",
@@ -82,7 +82,7 @@
     {
       "id": "lamp",
       "title": "Leuchter",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lamp.png",
@@ -97,7 +97,7 @@
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "rug.png",

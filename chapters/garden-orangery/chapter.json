@@ -7,7 +7,7 @@
     {
       "id": "trees",
       "title": "Orangenbäume",
-      "cost": 11,
+      "cost": 12,
       "art": [
         {
           "img": "trees.png",
@@ -37,7 +37,7 @@
     {
       "id": "chairs",
       "title": "Korbstühle",
-      "cost": 4,
+      "cost": 5,
       "art": [
         {
           "img": "chairs.png",
@@ -52,7 +52,7 @@
     {
       "id": "plants",
       "title": "Pflanzen",
-      "cost": 4,
+      "cost": 5,
       "art": [
         {
           "img": "plants.png",
@@ -67,7 +67,7 @@
     {
       "id": "fountain",
       "title": "Wandbrunnen",
-      "cost": 4,
+      "cost": 5,
       "art": [
         {
           "img": "fountain.png",
@@ -82,7 +82,7 @@
     {
       "id": "cart",
       "title": "Gießkannen",
-      "cost": 4,
+      "cost": 5,
       "art": [
         {
           "img": "cart.png",
@@ -97,7 +97,7 @@
     {
       "id": "birdcage",
       "title": "Vogelkäfig",
-      "cost": 4,
+      "cost": 5,
       "art": [
         {
           "img": "birdcage.png",

@@ -7,7 +7,7 @@
     {
       "id": "tajines",
       "title": "Tajines",
-      "cost": 9,
+      "cost": 11,
       "art": [
         {
           "img": "tajines.png",
@@ -22,7 +22,7 @@
     {
       "id": "spices",
       "title": "Gewürze",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "spices.png",
@@ -37,7 +37,7 @@
     {
       "id": "table",
       "title": "Arbeitstisch",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "table.png",
@@ -52,7 +52,7 @@
     {
       "id": "copper",
       "title": "Kupfertöpfe",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "copper.png",
@@ -67,7 +67,7 @@
     {
       "id": "shelf",
       "title": "Regal",
-      "cost": 6,
+      "cost": 7,
       "art": [
         {
           "img": "shelf.png",
@@ -82,7 +82,7 @@
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lamp.png",
@@ -97,7 +97,7 @@
     {
       "id": "sacks",
       "title": "Säcke",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "sacks.png",

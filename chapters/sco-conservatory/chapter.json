@@ -7,37 +7,37 @@
     {
       "id": "plants",
       "title": "Farne",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "table",
       "title": "Teetisch",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "chairs",
       "title": "Korbstühle",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "orchids",
       "title": "Orchideen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "fountain",
       "title": "Brunnen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "birdcage",
       "title": "Vogelkäfig",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Laterne",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/glenmoor/tiles/",

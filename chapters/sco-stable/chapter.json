@@ -7,37 +7,37 @@
     {
       "id": "saddle",
       "title": "Sattel",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "hay",
       "title": "Heu",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "lantern",
       "title": "Laterne",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "bucket",
       "title": "Eimer",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "sign",
       "title": "Hufeisen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "cart",
       "title": "Wagen",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/glenmoor/tiles/",

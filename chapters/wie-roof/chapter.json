@@ -7,7 +7,7 @@
     {
       "id": "pergola",
       "title": "Pergola",
-      "cost": 10,
+      "cost": 11,
       "art": [
         {
           "img": "pergola.png",
@@ -22,7 +22,7 @@
     {
       "id": "tables",
       "title": "Tisch",
-      "cost": 7,
+      "cost": 8,
       "art": [
         {
           "img": "tables.png",
@@ -37,7 +37,7 @@
     {
       "id": "lights",
       "title": "Lichterkette",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lights.png",
@@ -52,7 +52,7 @@
     {
       "id": "plants",
       "title": "Blumenkübel",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "plants.png",
@@ -67,7 +67,7 @@
     {
       "id": "telescope",
       "title": "Fernrohr",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "telescope.png",
@@ -82,7 +82,7 @@
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 7,
+      "cost": 9,
       "art": [
         {
           "img": "bench.png",
@@ -97,7 +97,7 @@
     {
       "id": "fountain",
       "title": "Brunnen",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "fountain.png",

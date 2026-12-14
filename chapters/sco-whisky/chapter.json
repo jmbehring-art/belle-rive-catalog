@@ -7,37 +7,37 @@
     {
       "id": "bar",
       "title": "Bar",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "barrels",
       "title": "Fässer",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "armchairs",
       "title": "Sessel",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "table",
       "title": "Tischchen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "antlers",
       "title": "Geweih",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "rug",
       "title": "Fell",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/glenmoor/tiles/",

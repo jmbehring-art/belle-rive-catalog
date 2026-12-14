@@ -7,37 +7,37 @@
     {
       "id": "trees",
       "title": "Zitronenbäume",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "ladder",
       "title": "Leiter",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "cart",
       "title": "Karren",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "well",
       "title": "Brunnen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "scarecrow",
       "title": "Vogelscheuche",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "baskets",
       "title": "Körbe",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/bellavista/tiles/",

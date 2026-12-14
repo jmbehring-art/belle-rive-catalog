@@ -7,37 +7,37 @@
     {
       "id": "chandelier",
       "title": "Kronleuchter",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "bagpipes",
       "title": "Dudelsack",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "table",
       "title": "Buffet",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "banners",
       "title": "Banner",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "chairs",
       "title": "Stühle",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "piano",
       "title": "Klavier",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/glenmoor/tiles/",

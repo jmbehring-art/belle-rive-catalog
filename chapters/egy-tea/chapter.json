@@ -7,37 +7,37 @@
     {
       "id": "table",
       "title": "Teetisch",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "cushions",
       "title": "Kissen",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "fan",
       "title": "Ventilator",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "plants",
       "title": "Datteln",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "screen",
       "title": "Paravent",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "hookah",
       "title": "Wasserkrug",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/nilpalast/tiles/",

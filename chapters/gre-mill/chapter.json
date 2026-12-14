@@ -7,37 +7,37 @@
     {
       "id": "bed",
       "title": "Bett",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "chest",
       "title": "Truhe",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "plants",
       "title": "Blumen",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "stairs",
       "title": "Treppe",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "mirror",
       "title": "Spiegel",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/anemos/tiles/",

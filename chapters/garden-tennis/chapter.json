@@ -7,7 +7,7 @@
     {
       "id": "court",
       "title": "Tennisplatz",
-      "cost": 10,
+      "cost": 11,
       "art": [
         {
           "img": "court.png",
@@ -22,7 +22,7 @@
     {
       "id": "net",
       "title": "Netz",
-      "cost": 7,
+      "cost": 8,
       "art": [
         {
           "img": "net.png",
@@ -37,7 +37,7 @@
     {
       "id": "umpire",
       "title": "Schiedsrichterstuhl",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "umpire.png",
@@ -52,7 +52,7 @@
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "bench.png",
@@ -67,7 +67,7 @@
     {
       "id": "pavilion",
       "title": "Clubhaus",
-      "cost": 7,
+      "cost": 9,
       "art": [
         {
           "img": "pavilion.png",
@@ -82,7 +82,7 @@
     {
       "id": "balls",
       "title": "Ballkorb",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "balls.png",
@@ -97,7 +97,7 @@
     {
       "id": "drinks",
       "title": "Getränke",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "drinks.png",

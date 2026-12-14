@@ -7,37 +7,37 @@
     {
       "id": "mannequin",
       "title": "Schneiderpuppe",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "mirror",
       "title": "Spiegel",
-      "cost": 5
+      "cost": 7
     },
     {
       "id": "sofa",
       "title": "Sofa",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "rack",
       "title": "Kleiderstange",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "boxes",
       "title": "Hutschachteln",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "table",
       "title": "Nähtisch",
-      "cost": 5
+      "cost": 6
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 5
+      "cost": 6
     }
   ],
   "tiles": "skins/lumiere/tiles/",

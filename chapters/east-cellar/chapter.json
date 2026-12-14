@@ -7,7 +7,7 @@
     {
       "id": "racks",
       "title": "Weinregale",
-      "cost": 10,
+      "cost": 11,
       "art": [
         {
           "img": "racks.png",
@@ -33,7 +33,7 @@
     {
       "id": "barrels",
       "title": "Fässer",
-      "cost": 7,
+      "cost": 8,
       "art": [
         {
           "img": "barrels.png",
@@ -48,7 +48,7 @@
     {
       "id": "table",
       "title": "Probiertisch",
-      "cost": 7,
+      "cost": 9,
       "art": [
         {
           "img": "table.png",
@@ -63,7 +63,7 @@
     {
       "id": "chandelier",
       "title": "Leuchter",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "chandelier.png",
@@ -78,7 +78,7 @@
     {
       "id": "chairs",
       "title": "Stühle",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "chairs.png",
@@ -93,7 +93,7 @@
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "rug.png",
@@ -109,7 +109,7 @@
     {
       "id": "lamp",
       "title": "Laterne",
-      "cost": 3,
+      "cost": 4,
       "art": [
         {
           "img": "lamp.png",
