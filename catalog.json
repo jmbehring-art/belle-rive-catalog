@@ -600,10 +600,10 @@
     {
       "id": "nor-hall",
       "title": "Die Empfangshalle",
-      "version": 2,
+      "version": 3,
       "minApp": "0.23.0",
       "hotel": "nordlys",
-      "hash": "f142da9578ebaf10",
+      "hash": "58a54949eea7b996",
       "first": 1921,
       "last": 1960
     },
