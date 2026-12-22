@@ -660,20 +660,20 @@
     {
       "id": "nor-tower",
       "title": "Der Nordlicht-Turm",
-      "version": 3,
+      "version": 4,
       "minApp": "0.23.0",
       "hotel": "nordlys",
-      "hash": "b09ac3115472a7e0",
+      "hash": "c75b8a0df019d8d2",
       "first": 2161,
       "last": 2200
     },
     {
       "id": "nor-suite",
       "title": "Die Kapitänssuite",
-      "version": 2,
+      "version": 3,
       "minApp": "0.23.0",
       "hotel": "nordlys",
-      "hash": "4a06d0c0dc944b3c",
+      "hash": "cef854e7dfb40b68",
       "first": 2201,
       "last": 2240
     },

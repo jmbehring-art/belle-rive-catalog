@@ -7,37 +7,107 @@
     {
       "id": "bed",
       "title": "Himmelbett",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "bed.png",
+          "x": 0.5,
+          "y": 0.85,
+          "w": 0.56,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "chest",
       "title": "Seemannskiste",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "chest.png",
+          "x": 0.5,
+          "y": 0.95,
+          "w": 0.26,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "wardrobe",
       "title": "Schrank",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "wardrobe.png",
+          "x": 0.14,
+          "y": 0.84,
+          "w": 0.25,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "rug.png",
+          "x": 0.5,
+          "y": 0.99,
+          "w": 0.66,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "ship",
       "title": "Schiffsmodell",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "ship.png",
+          "x": 0.88,
+          "y": 0.92,
+          "w": 0.2,
+          "anchor": "bottom",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "lamp",
       "title": "Nachttischlampe",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "lamp.png",
+          "x": 0.84,
+          "y": 0.74,
+          "w": 0.1,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "curtains",
       "title": "Vorhänge",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "curtains.png",
+          "x": 0.5,
+          "y": 0.32,
+          "w": 0.42,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     }
   ],
   "tiles": "skins/nordlys/tiles/",
@@ -48,5 +118,6 @@
     "Segel",
     "Nordlicht-Kristalle",
     "Moltebeer-Herzen"
-  ]
+  ],
+  "room": "room.jpg"
 }
