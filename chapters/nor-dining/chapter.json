@@ -7,37 +7,107 @@
     {
       "id": "table",
       "title": "Tafel",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "table.png",
+          "x": 0.5,
+          "y": 0.86,
+          "w": 0.62,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "chairs",
       "title": "Stühle",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "chairs.png",
+          "x": 0.5,
+          "y": 0.95,
+          "w": 0.46,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "buffet",
       "title": "Buffet",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "buffet.png",
+          "x": 0.15,
+          "y": 0.78,
+          "w": 0.3,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "chandelier",
       "title": "Kronleuchter",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "chandelier.png",
+          "x": 0.5,
+          "y": 0.2,
+          "w": 0.36,
+          "anchor": "top",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "curtains",
       "title": "Vorhänge",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "curtains.png",
+          "x": 0.5,
+          "y": 0.37,
+          "w": 0.44,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "plants",
       "title": "Blumen",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "plants.png",
+          "x": 0.86,
+          "y": 0.8,
+          "w": 0.17,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "clock",
       "title": "Kuckucksuhr",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "clock.png",
+          "x": 0.88,
+          "y": 0.6,
+          "w": 0.1,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     }
   ],
   "tiles": "skins/nordlys/tiles/",
@@ -48,5 +118,6 @@
     "Segel",
     "Nordlicht-Kristalle",
     "Moltebeer-Herzen"
-  ]
+  ],
+  "room": "room.jpg"
 }

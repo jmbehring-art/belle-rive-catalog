@@ -7,37 +7,107 @@
     {
       "id": "stove",
       "title": "Saunaofen",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "stove.png",
+          "x": 0.72,
+          "y": 0.83,
+          "w": 0.3,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "towels",
       "title": "Handtücher",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "towels.png",
+          "x": 0.42,
+          "y": 0.8,
+          "w": 0.16,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "plants",
       "title": "Birkenzweige",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "plants.png",
+          "x": 0.58,
+          "y": 0.84,
+          "w": 0.14,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "lamp.png",
+          "x": 0.08,
+          "y": 0.3,
+          "w": 0.09,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "tub",
       "title": "Badezuber",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "tub.png",
+          "x": 0.38,
+          "y": 0.97,
+          "w": 0.42,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "rug",
       "title": "Matte",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "rug.png",
+          "x": 0.66,
+          "y": 0.99,
+          "w": 0.4,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "pitcher",
       "title": "Krug",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "pitcher.png",
+          "x": 0.86,
+          "y": 0.97,
+          "w": 0.17,
+          "anchor": "bottom",
+          "z": 6
+        }
+      ]
     }
   ],
   "tiles": "skins/nordlys/tiles/",
@@ -48,5 +118,6 @@
     "Segel",
     "Nordlicht-Kristalle",
     "Moltebeer-Herzen"
-  ]
+  ],
+  "room": "room.jpg"
 }

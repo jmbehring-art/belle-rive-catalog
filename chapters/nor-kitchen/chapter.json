@@ -7,37 +7,107 @@
     {
       "id": "stove",
       "title": "Herd",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "stove.png",
+          "x": 0.51,
+          "y": 0.79,
+          "w": 0.38,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "table",
       "title": "Arbeitstisch",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "table.png",
+          "x": 0.5,
+          "y": 0.97,
+          "w": 0.5,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "shelf",
       "title": "Geschirrregal",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "shelf.png",
+          "x": 0.13,
+          "y": 0.6,
+          "w": 0.22,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "copper",
       "title": "Kupfertöpfe",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "copper.png",
+          "x": 0.85,
+          "y": 0.36,
+          "w": 0.24,
+          "anchor": "top",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "herbs",
       "title": "Kräuter",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "herbs.png",
+          "x": 0.87,
+          "y": 0.65,
+          "w": 0.2,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "barrel",
       "title": "Heringsfass",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "barrel.png",
+          "x": 0.15,
+          "y": 0.97,
+          "w": 0.2,
+          "anchor": "bottom",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "lamp.png",
+          "x": 0.5,
+          "y": 0.0,
+          "w": 0.14,
+          "anchor": "top",
+          "z": 6
+        }
+      ]
     }
   ],
   "tiles": "skins/nordlys/tiles/",
@@ -48,5 +118,6 @@
     "Segel",
     "Nordlicht-Kristalle",
     "Moltebeer-Herzen"
-  ]
+  ],
+  "room": "room.jpg"
 }
