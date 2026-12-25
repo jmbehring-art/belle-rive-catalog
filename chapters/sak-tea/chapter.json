@@ -7,37 +7,107 @@
     {
       "id": "table",
       "title": "Teetisch",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "table.png",
+          "x": 0.5,
+          "y": 0.9,
+          "w": 0.42,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "cushions",
       "title": "Sitzkissen",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "cushions.png",
+          "x": 0.78,
+          "y": 0.965,
+          "w": 0.34,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "scroll",
       "title": "Schriftrolle",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "scroll.png",
+          "x": 0.292,
+          "y": 0.385,
+          "w": 0.115,
+          "anchor": "top",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "ikebana",
       "title": "Ikebana",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "ikebana.png",
+          "x": 0.292,
+          "y": 0.665,
+          "w": 0.17,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "kettle",
       "title": "Teekessel",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "kettle.png",
+          "x": 0.2,
+          "y": 0.93,
+          "w": 0.17,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "lamp.png",
+          "x": 0.1,
+          "y": 0.79,
+          "w": 0.15,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "shelf",
       "title": "Regal",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "shelf.png",
+          "x": 0.87,
+          "y": 0.76,
+          "w": 0.23,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     }
   ],
   "tiles": "skins/sakura/tiles/",
@@ -48,5 +118,6 @@
     "Matcha-Berge",
     "Drachen",
     "Kaki-Herzen"
-  ]
+  ],
+  "room": "room.jpg"
 }

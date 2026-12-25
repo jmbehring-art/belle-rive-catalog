@@ -680,20 +680,20 @@
     {
       "id": "sak-hall",
       "title": "Die Eingangshalle",
-      "version": 2,
+      "version": 3,
       "minApp": "0.23.0",
       "hotel": "sakura",
-      "hash": "43e14262f08a64ec",
+      "hash": "358140e5394ef4e7",
       "first": 2241,
       "last": 2280
     },
     {
       "id": "sak-tea",
       "title": "Das Teehaus",
-      "version": 2,
+      "version": 3,
       "minApp": "0.23.0",
       "hotel": "sakura",
-      "hash": "5d518659ea647d31",
+      "hash": "e0da3cd95b2d32d3",
       "first": 2281,
       "last": 2320
     },

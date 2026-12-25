@@ -7,37 +7,107 @@
     {
       "id": "desk",
       "title": "Empfang",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "desk.png",
+          "x": 0.31,
+          "y": 0.8,
+          "w": 0.4,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "lantern",
       "title": "Hängelampe",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "lantern.png",
+          "x": 0.5,
+          "y": 0.0,
+          "w": 0.25,
+          "anchor": "top",
+          "z": 6
+        }
+      ]
     },
     {
       "id": "rug",
       "title": "Läufer",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "rug.png",
+          "x": 0.5,
+          "y": 0.955,
+          "w": 0.72,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "screen",
       "title": "Paravent",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "screen.png",
+          "x": 0.765,
+          "y": 0.735,
+          "w": 0.29,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "bench.png",
+          "x": 0.755,
+          "y": 0.88,
+          "w": 0.36,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "plants",
       "title": "Bonsai",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "plants.png",
+          "x": 0.17,
+          "y": 0.965,
+          "w": 0.24,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "vase",
       "title": "Vase",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "vase.png",
+          "x": 0.9,
+          "y": 0.985,
+          "w": 0.17,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     }
   ],
   "story": [
@@ -62,5 +132,6 @@
     "Matcha-Berge",
     "Drachen",
     "Kaki-Herzen"
-  ]
+  ],
+  "room": "room.jpg"
 }
