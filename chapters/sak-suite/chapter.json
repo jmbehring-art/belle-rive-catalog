@@ -7,37 +7,107 @@
     {
       "id": "bed",
       "title": "Bett",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "bed.png",
+          "x": 0.31,
+          "y": 0.945,
+          "w": 0.58,
+          "anchor": "bottom",
+          "z": 4
+        }
+      ]
     },
     {
       "id": "vanity",
       "title": "Frisiertisch",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "vanity.png",
+          "x": 0.85,
+          "y": 0.795,
+          "w": 0.28,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "screen",
       "title": "Paravent",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "screen.png",
+          "x": 0.18,
+          "y": 0.725,
+          "w": 0.32,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "lamp",
       "title": "Lampe",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "lamp.png",
+          "x": 0.4,
+          "y": 0.725,
+          "w": 0.115,
+          "anchor": "bottom",
+          "z": 3
+        }
+      ]
     },
     {
       "id": "rug",
       "title": "Teppich",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "rug.png",
+          "x": 0.6,
+          "y": 0.9,
+          "w": 0.7,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "chest",
       "title": "Truhe",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "chest.png",
+          "x": 0.62,
+          "y": 0.725,
+          "w": 0.18,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "kimono",
       "title": "Kimono",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "kimono.png",
+          "x": 0.82,
+          "y": 0.975,
+          "w": 0.3,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     }
   ],
   "tiles": "skins/sakura/tiles/",
@@ -48,5 +118,6 @@
     "Matcha-Berge",
     "Drachen",
     "Kaki-Herzen"
-  ]
+  ],
+  "room": "room.jpg"
 }

@@ -750,10 +750,10 @@
     {
       "id": "sak-suite",
       "title": "Die Kirschblüten-Suite",
-      "version": 2,
+      "version": 3,
       "minApp": "0.23.0",
       "hotel": "sakura",
-      "hash": "358c518b054af73a",
+      "hash": "83d2b00298a51a00",
       "first": 2521,
       "last": 2560
     },
