@@ -720,20 +720,20 @@
     {
       "id": "sak-dining",
       "title": "Der Speisesaal",
-      "version": 2,
+      "version": 3,
       "minApp": "0.23.0",
       "hotel": "sakura",
-      "hash": "bb9ff5cae3a74e4c",
+      "hash": "9399ccb7e2cec94a",
       "first": 2401,
       "last": 2440
     },
     {
       "id": "sak-bridge",
       "title": "Die Lampionbrücke",
-      "version": 2,
+      "version": 3,
       "minApp": "0.23.0",
       "hotel": "sakura",
-      "hash": "12599618aa5f6933",
+      "hash": "f9260f46191c56a1",
       "first": 2441,
       "last": 2480
     },
