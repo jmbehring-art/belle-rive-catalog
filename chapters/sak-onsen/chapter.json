@@ -7,37 +7,107 @@
     {
       "id": "water",
       "title": "Wasser",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "water.png",
+          "x": 0.5,
+          "y": 0.8205,
+          "w": 0.8317,
+          "anchor": "bottom",
+          "z": 1
+        }
+      ]
     },
     {
       "id": "buckets",
       "title": "Holzeimer",
-      "cost": 7
+      "cost": 7,
+      "art": [
+        {
+          "img": "buckets.png",
+          "x": 0.83,
+          "y": 0.965,
+          "w": 0.25,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "towels",
       "title": "Tücher",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "towels.png",
+          "x": 0.13,
+          "y": 0.735,
+          "w": 0.2,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "lantern",
       "title": "Laterne",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "lantern.png",
+          "x": 0.5,
+          "y": 0.145,
+          "w": 0.12,
+          "anchor": "top",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "plants",
       "title": "Farn",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "plants.png",
+          "x": 0.14,
+          "y": 0.965,
+          "w": 0.25,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     },
     {
       "id": "screen",
       "title": "Sichtschutz",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "screen.png",
+          "x": 0.87,
+          "y": 0.722,
+          "w": 0.24,
+          "anchor": "bottom",
+          "z": 2
+        }
+      ]
     },
     {
       "id": "bench",
       "title": "Bank",
-      "cost": 6
+      "cost": 6,
+      "art": [
+        {
+          "img": "bench.png",
+          "x": 0.48,
+          "y": 0.985,
+          "w": 0.3,
+          "anchor": "bottom",
+          "z": 5
+        }
+      ]
     }
   ],
   "tiles": "skins/sakura/tiles/",
@@ -48,5 +118,6 @@
     "Matcha-Berge",
     "Drachen",
     "Kaki-Herzen"
-  ]
+  ],
+  "room": "room.jpg"
 }

@@ -700,20 +700,20 @@
     {
       "id": "sak-garden",
       "title": "Der Zen-Garten",
-      "version": 2,
+      "version": 3,
       "minApp": "0.23.0",
       "hotel": "sakura",
-      "hash": "b594315241e5af19",
+      "hash": "efc6eeb151a3c73c",
       "first": 2321,
       "last": 2360
     },
     {
       "id": "sak-onsen",
       "title": "Das Onsen-Bad",
-      "version": 2,
+      "version": 3,
       "minApp": "0.23.0",
       "hotel": "sakura",
-      "hash": "3e408dbd3df8b063",
+      "hash": "72ecf88e7cf15bdf",
       "first": 2361,
       "last": 2400
     },
