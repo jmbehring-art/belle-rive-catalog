@@ -740,10 +740,10 @@
     {
       "id": "sak-library",
       "title": "Die Bibliothek",
-      "version": 2,
+      "version": 3,
       "minApp": "0.23.0",
       "hotel": "sakura",
-      "hash": "7d6d67d0eb15a926",
+      "hash": "6c06296822c9b20a",
       "first": 2481,
       "last": 2520
     },
